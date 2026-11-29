@@ -31,7 +31,7 @@ function escapeXml(unsafe: string): string {
 }
 
 let xmlContent = `<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0">
+<rss version="2.0" xmlns:g="http://base.google.com/ns/1.0" xmlns:media="http://search.yahoo.com/mrss/">
 <channel>
 <title>Qualia Navi コスメカタログ</title>
 <link>${domain}</link>
@@ -63,6 +63,17 @@ articles.forEach(art => {
     imageUrl = `${domain}/images/products/decorte_liposome.jpg`; // デフォルトフォールバック
   }
   const image_link = escapeXml(imageUrl);
+
+  // MIMEタイプの判定 (.jpg / .jpeg -> image/jpeg, .gif -> image/gif, その他 -> image/jpeg)
+  const lowerUrl = imageUrl.toLowerCase();
+  let mimeType = 'image/jpeg';
+  if (lowerUrl.includes('.gif')) {
+    mimeType = 'image/gif';
+  } else if (lowerUrl.includes('.png')) {
+    mimeType = 'image/png';
+  } else if (lowerUrl.includes('.webp')) {
+    mimeType = 'image/webp';
+  }
   
   // 価格フォーマット（例: 2980 JPY）
   let priceStr = art.rakutenPrice || art.price || '1980';
@@ -89,6 +100,8 @@ articles.forEach(art => {
   <description>${description}</description>
   <link>${link}</link>
   <g:image_link>${image_link}</g:image_link>
+  <enclosure url="${image_link}" type="${mimeType}" />
+  <media:content url="${image_link}" type="${mimeType}" medium="image" />
   <g:price>${price}</g:price>
   <g:availability>in_stock</g:availability>
   <g:condition>new</g:condition>

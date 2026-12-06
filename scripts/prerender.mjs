@@ -225,7 +225,9 @@ function markdownToSemanticHtml(mdText) {
     } else if (stripped.startsWith('---')) {
       htmlLines.push('<hr style="border:0;border-top:1px solid #e2e8f0;margin:32px 0;" />');
     } else if (stripped.startsWith('&gt; ') || stripped.startsWith('> ')) {
-      const quote = stripped.replace(/^(&gt;|>)\s*/, '');
+      let quote = stripped.replace(/^(&gt;|>)\s*/, '');
+      quote = quote.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+      quote = quote.replace(/\[(.+?)\]\((.+?)\)/g, '<a href="$2" style="color:#e11d48;text-decoration:underline;">$1</a>');
       htmlLines.push(`<blockquote style="margin:16px 0;padding:12px 18px;background:#f8fafc;border-left:4px solid #cbd5e1;color:#475569;font-style:italic;">${quote}</blockquote>`);
     } else if (stripped.startsWith('![')) {
       const imgMatch = stripped.match(/^!\[(.*?)\]\((.*?)\)/);

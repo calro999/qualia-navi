@@ -122,6 +122,8 @@ function markdownToSemanticHtml(mdText) {
   let inTable = false;
   let tableHeaders = [];
   let tableRows = [];
+  // 見出しアンカー用カウンタ（## / ### の出現順に sec-1, sec-2... を付与。クライアント側MarkdownRenderer・TableOfContentsと採番を一致させる）
+  let headingCount = 0;
 
   const flushTable = () => {
     if (inTable && tableHeaders.length > 0) {
@@ -215,10 +217,12 @@ function markdownToSemanticHtml(mdText) {
       htmlLines.push(`<h4 style="font-size:1.15rem;font-weight:bold;margin:24px 0 10px;color:#1e293b;border-left:3px solid #e11d48;padding-left:8px;">${h}</h4>`);
     } else if (stripped.startsWith('### ')) {
       const h = stripped.slice(4).trim();
-      htmlLines.push(`<h3 style="font-size:1.3rem;font-weight:bold;margin:28px 0 12px;color:#0f172a;border-bottom:1px solid #f1f5f9;padding-bottom:6px;">${h}</h3>`);
+      headingCount++;
+      htmlLines.push(`<h3 id="sec-${headingCount}" style="font-size:1.3rem;font-weight:bold;margin:28px 0 12px;color:#0f172a;border-bottom:1px solid #f1f5f9;padding-bottom:6px;scroll-margin-top:90px;">${h}</h3>`);
     } else if (stripped.startsWith('## ')) {
       const h = stripped.slice(3).trim();
-      htmlLines.push(`<h2 style="font-size:1.5rem;font-weight:800;margin:36px 0 16px;color:#0f172a;background:#fdf2f8;padding:10px 16px;border-left:5px solid #e11d48;border-radius:4px;">${h}</h2>`);
+      headingCount++;
+      htmlLines.push(`<h2 id="sec-${headingCount}" style="font-size:1.5rem;font-weight:800;margin:36px 0 16px;color:#0f172a;background:#fdf2f8;padding:10px 16px;border-left:5px solid #e11d48;border-radius:4px;scroll-margin-top:90px;">${h}</h2>`);
     } else if (stripped.startsWith('# ')) {
       const h = stripped.slice(2).trim();
       htmlLines.push(`<h2 style="font-size:1.6rem;font-weight:800;margin:32px 0 16px;color:#0f172a;">${h}</h2>`);
@@ -249,6 +253,86 @@ function markdownToSemanticHtml(mdText) {
   if (inOl) htmlLines.push('</ol>');
   
   return htmlLines.join('\n');
+}
+
+// インライン記法をプレーンテキスト化（目次・FAQスキーマ用）
+function stripMarkdownInline(s) {
+  return String(s || '')
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, '$1')
+    .replace(/\*\*/g, '')
+    .replace(/`/g, '')
+    .trim();
+}
+
+// 目次項目の抽出（## / ### の出現順に sec-N を採番。MarkdownRenderer・TableOfContentsと一致）
+function extractTocItems(mdText) {
+  if (!mdText) return [];
+  const items = [];
+  let count = 0;
+  for (const raw of String(mdText).split('\n')) {
+    const line = raw.trim();
+    if (line.startsWith('### ')) {
+      count++;
+      items.push({ id: `sec-${count}`, text: stripMarkdownInline(line.slice(4)), level: 3 });
+    } else if (line.startsWith('## ')) {
+      count++;
+      items.push({ id: `sec-${count}`, text: stripMarkdownInline(line.slice(3)), level: 2 });
+    }
+  }
+  return items;
+}
+
+// 目次HTMLの生成（実アンカーリンク）
+function buildTocHtml(mdText) {
+  const items = extractTocItems(mdText);
+  if (items.length < 2) return '';
+  const lis = items.map(it => `          <li style="margin-bottom:6px;${it.level === 3 ? 'padding-left:16px;' : 'font-weight:700;'}"><a href="#${it.id}" style="color:#be123c;text-decoration:underline;text-underline-offset:3px;">${escapeHtml(it.text)}</a></li>`).join('\n');
+  return `
+        <nav aria-label="目次" style="background:#fff1f2;border:1px solid #fecdd3;border-radius:16px;padding:18px 20px;margin-bottom:24px;">
+          <p style="font-weight:900;color:#0f172a;margin:0 0 10px 0;font-size:0.95rem;">📖 目次（タップで各セクションへジャンプ）</p>
+          <ul style="margin:0;padding-left:18px;line-height:1.8;font-size:0.9rem;color:#334155;">
+${lis}
+          </ul>
+        </nav>`;
+}
+
+// 「**Q. 質問** / A. 回答」形式からFAQを抽出（seoGeo.tsと同一ロジック）
+function extractFaqsFromMarkdown(mdText) {
+  const faqs = [];
+  if (!mdText) return faqs;
+  const lines = String(mdText).split('\n');
+  let currentQ = null;
+  let answerLines = [];
+  const flush = () => {
+    if (currentQ) {
+      const answer = stripMarkdownInline(answerLines.join(' '));
+      if (answer) faqs.push({ question: currentQ, answer });
+    }
+    currentQ = null;
+    answerLines = [];
+  };
+  for (const raw of lines) {
+    const line = raw.trim();
+    const qm = line.match(/^\*\*Q\.\s*(.+?)\*\*$/);
+    if (qm) {
+      flush();
+      currentQ = stripMarkdownInline(qm[1]);
+      continue;
+    }
+    if (currentQ) {
+      if (/^#{1,4}\s/.test(line) || /^\*\*Q\./.test(line) || line === '---') {
+        flush();
+        continue;
+      }
+      if (line.startsWith('A. ')) {
+        answerLines.push(line.slice(3));
+      } else if (answerLines.length > 0 && line) {
+        answerLines.push(line);
+      }
+    }
+  }
+  flush();
+  return faqs;
 }
 
 // 共通PR表記バナーHTML
@@ -756,6 +840,7 @@ blogs.forEach((blog) => {
         <h1 style="font-size:1.8rem;line-height:1.4;color:#0f172a;font-weight:900;margin-bottom:12px;margin-top:16px;">${title}</h1>
         <p style="color:#475569;font-size:1rem;line-height:1.7;margin-bottom:24px;">${escapeHtml(blog.subtitle || blog.introText || '')}</p>
         ${buildThreeMallPriceBoxHtml(featurePriceBoxTarget)}
+        ${buildTocHtml(blog.contentMarkdown || '')}
         <div class="blog-body" style="line-height:1.85;color:#334155;">
           ${parsedBody}
         </div>
@@ -772,6 +857,7 @@ blogs.forEach((blog) => {
         "description": description,
         "image": image,
         "datePublished": blog.createdAt || "2026-10-01",
+        "dateModified": blog.updatedAt || blog.createdAt || "2026-10-01",
         "author": { "@type": "Person", "name": blog.authorName || "橘 えりか" },
         "mainEntityOfPage": canonicalUrl
       },
@@ -785,6 +871,19 @@ blogs.forEach((blog) => {
       }
     ]
   };
+
+  const blogFaqs = extractFaqsFromMarkdown(blog.contentMarkdown || '');
+  if (blogFaqs.length > 0) {
+    jsonLd["@graph"].push({
+      "@type": "FAQPage",
+      "@id": `${canonicalUrl}#faq`,
+      "mainEntity": blogFaqs.map(faq => ({
+        "@type": "Question",
+        "name": faq.question,
+        "acceptedAnswer": { "@type": "Answer", "text": faq.answer }
+      }))
+    });
+  }
 
   const customHtml = buildHtmlPage({ title, description, canonicalUrl, image, jsonLd, bodyHtml });
   writeRouteFiles(['features', blog.id], customHtml);

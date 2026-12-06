@@ -37,6 +37,9 @@ export function MarkdownRenderer({ content, onNavigate }: MarkdownRendererProps)
   let htmlBlockLines: string[] = [];
   let htmlDivDepth = 0;
 
+  // 見出しアンカー用カウンタ（## / ### の出現順に sec-1, sec-2... を付与。TableOfContents・prerenderと採番を一致させる）
+  let headingCount = 0;
+
   const navigateInternal = (rawHref: string) => {
     const normalized = normalizeInternalPath(rawHref);
     if (onNavigate) {
@@ -332,8 +335,9 @@ export function MarkdownRenderer({ content, onNavigate }: MarkdownRendererProps)
     if (trimmed.startsWith('## ')) {
       flushList(`h2-${index}`);
       const text = trimmed.replace(/^##\s+/, '');
+      headingCount++;
       elements.push(
-        <h2 key={`h2-${index}`} className="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4 border-b-2 border-rose-400/80 pb-2 flex items-center gap-2 font-serif-brand">
+        <h2 key={`h2-${index}`} id={`sec-${headingCount}`} className="text-xl sm:text-2xl font-black text-slate-900 mt-8 mb-4 border-b-2 border-rose-400/80 pb-2 flex items-center gap-2 font-serif-brand scroll-mt-24">
           <span className="w-2 h-6 bg-rose-500 rounded-full inline-block shrink-0"></span>
           <span>{parseInline(text)}</span>
         </h2>
@@ -345,8 +349,9 @@ export function MarkdownRenderer({ content, onNavigate }: MarkdownRendererProps)
     if (trimmed.startsWith('### ')) {
       flushList(`h3-${index}`);
       const text = trimmed.replace(/^###\s+/, '');
+      headingCount++;
       elements.push(
-        <h3 key={`h3-${index}`} className="text-lg sm:text-xl font-extrabold text-slate-900 mt-6 mb-3 bg-slate-100/80 p-3 rounded-xl border-l-4 border-rose-500 font-serif-brand">
+        <h3 key={`h3-${index}`} id={`sec-${headingCount}`} className="text-lg sm:text-xl font-extrabold text-slate-900 mt-6 mb-3 bg-slate-100/80 p-3 rounded-xl border-l-4 border-rose-500 font-serif-brand scroll-mt-24">
           {parseInline(text)}
         </h3>
       );

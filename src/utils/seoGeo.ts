@@ -239,6 +239,49 @@ export function generateProductJsonLd(
 }
 
 /**
+ * contentMarkdown内の「**Q. 質問** / A. 回答」形式からFAQを抽出する（prerender.mjsと同一ロジック）
+ */
+export function extractFaqsFromMarkdown(markdown: string): { question: string; answer: string }[] {
+  const faqs: { question: string; answer: string }[] = [];
+  if (!markdown) return faqs;
+  const lines = markdown.split('\n');
+  let currentQ: string | null = null;
+  let answerLines: string[] = [];
+  const toPlain = (s: string) =>
+    s.replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').replace(/\*\*/g, '').replace(/`/g, '').trim();
+  const flush = () => {
+    if (currentQ) {
+      const answer = toPlain(answerLines.join(' '));
+      if (answer) faqs.push({ question: currentQ, answer });
+    }
+    currentQ = null;
+    answerLines = [];
+  };
+  for (const raw of lines) {
+    const line = raw.trim();
+    const qm = line.match(/^\*\*Q\.\s*(.+?)\*\*$/);
+    if (qm) {
+      flush();
+      currentQ = toPlain(qm[1]);
+      continue;
+    }
+    if (currentQ) {
+      if (/^#{1,4}\s/.test(line) || /^\*\*Q\./.test(line) || line === '---') {
+        flush();
+        continue;
+      }
+      if (line.startsWith('A. ')) {
+        answerLines.push(line.slice(3));
+      } else if (answerLines.length > 0 && line) {
+        answerLines.push(line);
+      }
+    }
+  }
+  flush();
+  return faqs;
+}
+
+/**
  * Generate BlogPosting + ItemList JSON-LD Schema for Feature / Blog Posts
  */
 export function generateBlogJsonLd(
@@ -302,6 +345,22 @@ export function generateBlogJsonLd(
         position: idx + 1,
         name: item.productName || item.title,
         url: `${domain}/articles/${item.id}`
+      }))
+    });
+  }
+
+  const faqs = extractFaqsFromMarkdown(post.contentMarkdown || '');
+  if (faqs.length > 0) {
+    schemas.push({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faqs.map(faq => ({
+        '@type': 'Question',
+        name: faq.question,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: faq.answer
+        }
       }))
     });
   }

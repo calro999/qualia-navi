@@ -26,14 +26,14 @@ export function TableOfContents({ content }: TableOfContentsProps) {
         const text = trimmed.replace(/^##\s+/, '').replace(/[*_`#]/g, '').trim();
         if (text) {
           count++;
-          const id = `toc-heading-${count}`;
+          const id = `sec-${count}`;
           items.push({ id, text, level: 2 });
         }
       } else if (trimmed.startsWith('### ')) {
         const text = trimmed.replace(/^###\s+/, '').replace(/[*_`#]/g, '').trim();
         if (text) {
           count++;
-          const id = `toc-heading-${count}`;
+          const id = `sec-${count}`;
           items.push({ id, text, level: 3 });
         }
       }
@@ -42,15 +42,6 @@ export function TableOfContents({ content }: TableOfContentsProps) {
   }, [content]);
 
   if (tocItems.length < 2) return null;
-
-  const scrollToHeading = (text: string) => {
-    // ページ内の見出し要素を検索
-    const headings = Array.from(document.querySelectorAll('h2, h3, h4'));
-    const target = headings.find((h) => h.textContent?.includes(text.slice(0, 15)));
-    if (target) {
-      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-    }
-  };
 
   return (
     <div className="bg-gradient-to-br from-rose-50/60 to-pink-50/40 rounded-2xl p-5 border border-rose-200/80 shadow-xs my-6">
@@ -77,15 +68,16 @@ export function TableOfContents({ content }: TableOfContentsProps) {
               key={idx}
               className={`${
                 item.level === 3 ? 'pl-4 text-slate-600' : 'text-slate-800 font-semibold'
-              } flex items-start gap-1.5 hover:text-rose-600 transition-colors cursor-pointer group`}
-              onClick={() => scrollToHeading(item.text)}
+              } hover:text-rose-600 transition-colors group`}
             >
-              <span className="text-rose-400 text-xs mt-0.5 group-hover:translate-x-0.5 transition-transform">
-                {item.level === 2 ? '▶' : '・'}
-              </span>
-              <span className="underline-offset-2 group-hover:underline leading-relaxed">
-                {item.text}
-              </span>
+              <a href={`#${item.id}`} className="flex items-start gap-1.5">
+                <span className="text-rose-400 text-xs mt-0.5 group-hover:translate-x-0.5 transition-transform">
+                  {item.level === 2 ? '▶' : '・'}
+                </span>
+                <span className="underline-offset-2 group-hover:underline leading-relaxed">
+                  {item.text}
+                </span>
+              </a>
             </li>
           ))}
         </ul>

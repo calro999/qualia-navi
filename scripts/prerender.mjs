@@ -370,12 +370,15 @@ function buildHtmlPage({ title, description, canonicalUrl, image, jsonLd, bodyHt
   return templateHtml
     .replace(/<title>.*?<\/title>/, `<title>${cleanHeadTitle}</title>`)
     .replace(/<meta name="description" content=".*?"\s*\/?>/, `<meta name="description" content="${description}" />`)
+    .replace(/<link rel="canonical" href=".*?" \/>/, `<link rel="canonical" href="${canonicalUrl}" />`)
+    .replace(/<meta property="og:url" content=".*?" \/>/, `<meta property="og:url" content="${canonicalUrl}" />`)
+    .replace(/<meta property="og:title" content=".*?" \/>/, `<meta property="og:title" content="${cleanHeadTitle}" />`)
+    .replace(/<meta property="og:description" content=".*?" \/>/, `<meta property="og:description" content="${description}" />`)
+    .replace(/<meta property="og:image" content=".*?" \/>/, `<meta property="og:image" content="${image}" />`)
+    .replace(/<meta name="twitter:title" content=".*?" \/>/, `<meta name="twitter:title" content="${cleanHeadTitle}" />`)
+    .replace(/<meta name="twitter:description" content=".*?" \/>/, `<meta name="twitter:description" content="${description}" />`)
+    .replace(/<meta name="twitter:image" content=".*?" \/>/, `<meta name="twitter:image" content="${image}" />`)
     .replace('</head>', `
-      <link rel="canonical" href="${canonicalUrl}" />
-      <meta property="og:title" content="${cleanHeadTitle}" />
-      <meta property="og:description" content="${description}" />
-      <meta property="og:url" content="${canonicalUrl}" />
-      <meta property="og:image" content="${image}" />
       <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
       </head>
     `)

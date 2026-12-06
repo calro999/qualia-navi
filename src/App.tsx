@@ -329,7 +329,7 @@ export default function App() {
                   <span>🎁 2026年12月31日まで</span>
                 </div>
                 <h2 className="text-base sm:text-lg font-extrabold text-slate-900">
-                  ふるさと納税×美容アイテム特集｜実質2,000円で人気美顔器・美容家電を手に入れる
+                  ふるさと納税×美容アイテム特集｜自己負担2,000円（控除上限の範囲内なら）で選べる人気美顔器・美容家電
                 </h2>
                 <p className="text-xs sm:text-sm text-slate-600 mt-1">
                   通常26,800円の「The FACE POiNTER 7th（ポスポス）」や人気美容品20選を徹底解説。
@@ -341,7 +341,7 @@ export default function App() {
                   onClick={(e) => { e.preventDefault(); navigateTo('/features/feat-furusato-tax-beauty'); }}
                   className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-rose-600 hover:bg-rose-700 text-white text-xs sm:text-sm font-bold shadow-sm transition-colors"
                 >
-                  ふるさと納税特集ハブを見る →
+                  ふるさと納税特集を見る →
                 </a>
                 <a
                   href="/features/feat-face-pointer-7th-furusato-2026"

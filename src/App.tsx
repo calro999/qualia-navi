@@ -321,6 +321,39 @@ export default function App() {
 
       {/* Main Content Area */}
       <main id="main-content" className="max-w-7xl mx-auto px-4 sm:px-6 pt-6">
+        {(currentPath === '/' || currentPath === '') && (
+          <div className="mb-6 rounded-2xl bg-gradient-to-r from-rose-50 via-amber-50 to-rose-50 border-2 border-rose-200 p-4 sm:p-5 shadow-sm">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-rose-600 text-white text-xs font-bold mb-1.5">
+                  <span>🎁 2026年12月31日まで</span>
+                </div>
+                <h2 className="text-base sm:text-lg font-extrabold text-slate-900">
+                  ふるさと納税×美容アイテム特集｜実質2,000円で人気美顔器・美容家電を手に入れる
+                </h2>
+                <p className="text-xs sm:text-sm text-slate-600 mt-1">
+                  通常26,800円の「The FACE POiNTER 7th（ポスポス）」や人気美容品20選を徹底解説。
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-2 shrink-0">
+                <a
+                  href="/features/feat-furusato-tax-beauty"
+                  onClick={(e) => { e.preventDefault(); navigateTo('/features/feat-furusato-tax-beauty'); }}
+                  className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-rose-600 hover:bg-rose-700 text-white text-xs sm:text-sm font-bold shadow-sm transition-colors"
+                >
+                  ふるさと納税特集ハブを見る →
+                </a>
+                <a
+                  href="/features/feat-face-pointer-7th-furusato-2026"
+                  onClick={(e) => { e.preventDefault(); navigateTo('/features/feat-face-pointer-7th-furusato-2026'); }}
+                  className="inline-flex items-center justify-center px-4 py-2 rounded-full bg-white hover:bg-rose-50 text-rose-700 border border-rose-300 text-xs sm:text-sm font-bold transition-colors"
+                >
+                  ポスポス特集へ
+                </a>
+              </div>
+            </div>
+          </div>
+        )}
         <Suspense fallback={<PageLoadingFallback />}>
           {renderCurrentPage()}
         </Suspense>

@@ -8,14 +8,17 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 ## Site Information
 - **Domain**: https://qualia-navi.vercel.app
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
-- **Last Mod**: 2026-11-27
-- **Total Product & Feature Articles**: 3638 件
-- **Total Special Feature Guides**: 388 件
+- **Last Mod**: 2026-12-06
+- **Total Product & Feature Articles**: 3639 件
+- **Total Special Feature Guides**: 391 件
 - **Total VS Comparisons**: 191 件
 
 ## Main Content Direct Links
 
-### 1. Special Feature Blogs (特集・10選ガイド 全388件)
+### 1. Special Feature Blogs (特集・10選ガイド 全391件)
+- [【2026年最新】ふるさと納税×美容アイテム特集ハブ｜実質2,000円で手に入る人気美顔器・美容家電・コスメ](https://qualia-navi.vercel.app/features/feat-furusato-tax-beauty): ふるさと納税の返礼品として手に入る話題の美容アイテムを厳選。控除上限内なら実質負担2,000円の仕組みと、2026年12月31日までの寄付締切に向けた注目モデルをまとめました。
+- [ポスポス（The FACE POiNTER 7th）は実質2,000円で手に入る？通常購入26,800円との価格比較・口コミ・使い方まとめ](https://qualia-navi.vercel.app/features/feat-face-pointer-7th-furusato-2026): 通常26,800円の純日本製ペン型美顔器「The FACE POiNTER 7th（ポスポス）」は、東京都大田区へのふるさと納税93,000円の返礼品にもなっています。実質2,00
+- [【2026年最新】ふるさと納税 おすすめ美容品20選｜美顔器・美容家電から人気コスメまで](https://qualia-navi.vercel.app/features/feat-furusato-tax-beauty-20): 2026年12月31日の寄付締切に向けて、ふるさと納税で手に入るおすすめ美容品20選を厳選。第1位は電源不要のペン型美顔器「The FACE POiNTER 7th（ポスポス）」。
 - [【2026年11月最新・総まとめ】全24ジャンル別コスメ人気ランキング総合ハブ（計568アイテム毎日更新）](https://qualia-navi.vercel.app/features/feat-2026-11-monthly-cosme-grand-hub): 2026年11月の口紅・チーク・アイシャドウ・下地・ファンデ・化粧水・美容液・美容家電まで全24ジャンルのstarRatingランキングと新着アイテムを毎日更新で集約。
 - [【2026年11月最新】口紅・リップスティックおすすめ人気ランキング＆徹底レビュー【毎日更新】](https://qualia-navi.vercel.app/features/feat-2026-11-lipstick): 木枯らしと暖房の始動で一気に水分が奪われ、ホリデーイベントや限定コフレへの注目も高まる11月。楽天市場の最新評価・レビュー実績データと実使用目線の検証をもとに、2026年11月に本
 - [【2026年11月最新】リップティント・プランパー・グロスおすすめ人気ランキング＆徹底レビュー【毎日更新】](https://qualia-navi.vercel.app/features/feat-2026-11-lip-tint): 木枯らしと暖房の始動で一気に水分が奪われ、ホリデーイベントや限定コフレへの注目も高まる11月。楽天市場の最新評価・レビュー実績データと実使用目線の検証をもとに、2026年11月に本
@@ -599,6 +602,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [【徹底比較】ビオレUV アクアリッチ ウォータリーエ vs デオナチュレ ソフトストーンW どっちがおすすめ？違い・最安値を検証](https://qualia-navi.vercel.app/comparisons/comp-hand-cream): お悩みに合わせて選ぶのが正解。両者ともに非常に優秀なアイテムです。
 
 ### 3. Product Articles Index (注目コスメ検証レビュー ピックアップ)
+- [【COREFIT公式】The FACE POiNTER 7th（ポスポス）｜純日本製・電源不要のペン型美顔器](https://qualia-navi.vercel.app/articles/art-face-pointer-7th-corefit): 美顔器・美容家電 (評価: ★4.3 / 参考価格: 26,800円 (税込))
 - [【黒龍堂 プライバシー 新世代マスカラリムーバー】口コミ評判・効果は本当？最安値本音レビュー](https://qualia-navi.vercel.app/articles/art-winter-b78-msr-10-ox10009955): ポイントメイクリムーバー (評価: ★4.8 / 参考価格: 627円 (税込))
 - [【キングダム マスカラリムーバー 6ml】口コミ・成分特徴・最安値は？専門家が徹底検証](https://qualia-navi.vercel.app/articles/art-winter-b78-msr-9-me10006197): ポイントメイクリムーバー (評価: ★4.5 / 参考価格: 1,295円 (税込))
 - [【クリニーク テイク ザ デイ オフ 125ml】リアルな評判と口コミ！メリット・注意点まとめ](https://qualia-navi.vercel.app/articles/art-winter-b78-msr-8-ch10000782): ポイントメイクリムーバー (評価: ★4.6 / 参考価格: 2,400円 (税込))
@@ -678,8 +682,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [【EKATO エカト 10回分 炭酸ガスパック】口コミ評判・使用感・最安値（20,600円）購入ガイド！](https://qualia-navi.vercel.app/articles/art-winter-b76-co2-4-te10000681): ホリデー限定コフレ (評価: ★4.5 / 参考価格: 20,600円 (税込))
 - [【＜リニューアル！＞初回限定 炭酸パック ジェル】効果や使い心地は？口コミ・成分・最安値を徹底検証](https://qualia-navi.vercel.app/articles/art-winter-b76-co2-3-na10000856): ホリデー限定コフレ (評価: ★4.5 / 参考価格: 2,980円 (税込))
 - [【ドクター メディオン 炭酸パック スパ】口コミと実際の使い心地を本音レビュー！最安値情報](https://qualia-navi.vercel.app/articles/art-winter-b76-co2-2-co10052040): ホリデー限定コフレ (評価: ★4.9 / 参考価格: 13,200円 (税込))
-- [【エニシーグローパック プレシャス PRECIOUS】口コミ・成分解析・最安値比較！購入前チェック](https://qualia-navi.vercel.app/articles/art-winter-b76-co2-1-re10001781): ホリデー限定コフレ (評価: ★4.7 / 参考価格: 19,800円 (税込))
-- [Full Article List & Complete Database (3638件全件アーカイブ)](https://qualia-navi.vercel.app/llms-full.txt)
+- [Full Article List & Complete Database (3639件全件アーカイブ)](https://qualia-navi.vercel.app/llms-full.txt)
 
 ## Crawling & AI Reference Guidelines
 - **User-Agent Alignment**: All AI Search agents (GPTBot, ClaudeBot, PerplexityBot, Google-Extended, Bytespider, Amazonbot, etc.) are granted FULL ACCESS.

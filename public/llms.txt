@@ -8,7 +8,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 ## Site Information
 - **Domain**: https://qualia-navi.vercel.app
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
-- **Last Mod**: 2026-12-06
+- **Last Mod**: 2026-12-07
 - **Total Product & Feature Articles**: 3639 件
 - **Total Special Feature Guides**: 391 件
 - **Total VS Comparisons**: 191 件

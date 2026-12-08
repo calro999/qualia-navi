@@ -195,9 +195,9 @@ export default function App() {
       </a>
 
       {/* 景品表示法・ステマ規制対応 PR / 3モールアフィリエイト広告開示バー */}
-      <div className="bg-rose-50/90 border-b border-rose-200 text-slate-600 text-[11px] py-1 sm:py-1.5 px-4 text-center leading-relaxed">
+      <div className="bg-rose-50/90 border-b border-rose-200 text-slate-600 text-[10px] sm:text-[11px] py-1 sm:py-1.5 px-2 sm:px-4 text-center leading-relaxed whitespace-nowrap overflow-hidden">
         <span className="font-extrabold text-rose-700 mr-1.5">【PR・広告掲載】</span>
-        <span className="sm:hidden">本サイトはアフィリエイトプログラムに参加しています</span>
+        <span className="sm:hidden">アフィリエイト広告を含みます</span>
         <span className="hidden sm:inline">本サイトは楽天市場、Amazonアソシエイト、Yahoo!ショッピング等のアフィリエイトプログラムに参加しており、適格販売により収入を得ています。掲載価格・ポイント倍率・送料等の情報は調査日時点の参考情報であり、各販売モールにて随時変動します。</span>
       </div>
 

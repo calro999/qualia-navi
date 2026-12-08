@@ -337,10 +337,10 @@ function extractFaqsFromMarkdown(mdText) {
 
 // 共通PR表記バナーHTML
 const prBannerHtml = `
-  <div style="background:#fff1f2;border-bottom:1px solid #fecdd3;padding:10px 16px;text-align:center;font-size:0.75rem;color:#475569;line-height:1.6;">
+  <div style="background:#fff1f2;border-bottom:1px solid #fecdd3;padding:6px 10px;text-align:center;font-size:0.7rem;color:#475569;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
     <span style="background:#e11d48;color:#fff;font-weight:900;padding:2px 8px;border-radius:6px;margin-right:6px;font-size:0.7rem;">PR</span>
     <strong style="color:#0f172a;">本記事はプロモーションを含みます</strong>
-    <span style="color:#64748b;margin-left:6px;">（当サイトは楽天市場、Amazonアソシエイト、Yahoo!ショッピング等のアフィリエイトプログラムに参加しており、適格販売により収入を得ています。価格・送料・ポイント還元率は調査日時点のものであり各モールにて変動します）</span>
+    
   </div>
 `;
 
@@ -934,7 +934,7 @@ writeRouteFiles(['features'], featuresIndexHtml);
 writeRouteFiles(['blogs'], featuresIndexHtml);
 
 const comparisonsIndexHtml = buildHtmlPage({
-  title: '【2026年最新】人気コスメVS対決・徹底比較記事一覧（全229件） | Qualia Navi',
+  title: `【2026年最新】人気コスメVS対決・徹底比較記事一覧（全${comparisons.length}件） | Qualia Navi`,
   description: 'お悩みや目的別に人気コスメをガチンコ比較！成分・使用感・コスパの違いを多角的に分析し、あなたにピッタリの1本を見つけます。',
   canonicalUrl: 'https://qualia-navi.vercel.app/comparisons',
   image: 'https://qualia-navi.vercel.app/images/og-default.svg',

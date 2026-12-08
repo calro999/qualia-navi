@@ -76,7 +76,7 @@ export function MarkdownRenderer({ content, onNavigate }: MarkdownRendererProps)
       if (part.startsWith('**') && part.endsWith('**') && part.length > 4) {
         const boldText = part.slice(2, -2);
         return (
-          <strong key={pIdx} className="font-extrabold text-slate-900 bg-rose-100/80 px-1.5 py-0.5 rounded mx-0.5 border-b border-rose-300">
+          <strong key={pIdx} className="font-extrabold text-slate-900">
             {boldText}
           </strong>
         );
@@ -173,7 +173,7 @@ export function MarkdownRenderer({ content, onNavigate }: MarkdownRendererProps)
               target={isInternal ? '_self' : '_blank'}
               rel={isInternal ? undefined : 'noopener noreferrer'}
               onClick={(e) => handleLinkClick(e, href)}
-              className="inline-flex items-center gap-1 font-extrabold text-rose-600 hover:text-rose-800 hover:underline bg-rose-50 px-2 py-0.5 rounded my-0.5 border border-rose-200 transition-colors cursor-pointer"
+              className="font-extrabold text-rose-600 hover:text-rose-800 underline decoration-rose-300 underline-offset-2 transition-colors cursor-pointer"
             >
               <span>{anchorText}</span>
             </a>
@@ -190,7 +190,7 @@ export function MarkdownRenderer({ content, onNavigate }: MarkdownRendererProps)
       elements.push(
         <ul key={`ul-${key}`} className="my-4 space-y-2 text-slate-800 font-sans">
           {listItems.map((item, idx) => (
-            <li key={idx} className="flex items-start gap-2 bg-rose-50/50 p-3 rounded-xl border border-rose-100/80 text-sm leading-relaxed">
+            <li key={idx} className="flex items-start gap-2 px-1 text-sm leading-relaxed">
               <span className="text-rose-500 font-extrabold flex-shrink-0">✦</span>
               <span>{item}</span>
             </li>
@@ -351,7 +351,7 @@ export function MarkdownRenderer({ content, onNavigate }: MarkdownRendererProps)
       const text = trimmed.replace(/^###\s+/, '');
       headingCount++;
       elements.push(
-        <h3 key={`h3-${index}`} id={`sec-${headingCount}`} className="text-lg sm:text-xl font-extrabold text-slate-900 mt-6 mb-3 bg-slate-100/80 p-3 rounded-xl border-l-4 border-rose-500 font-serif-brand scroll-mt-24">
+        <h3 key={`h3-${index}`} id={`sec-${headingCount}`} className="text-lg sm:text-xl font-extrabold text-slate-900 mt-6 mb-3 border-l-4 border-rose-500 pl-3 font-serif-brand scroll-mt-24">
           {parseInline(text)}
         </h3>
       );
@@ -463,7 +463,7 @@ export function MarkdownRenderer({ content, onNavigate }: MarkdownRendererProps)
     if (trimmed.startsWith('> ')) {
       flushList(`blockquote-${index}`);
       let text = trimmed.replace(/^>\s*/, '');
-      let alertClass = "border-l-4 border-slate-300 bg-slate-50 text-slate-700 p-4 rounded-r-xl italic";
+      let alertClass = "border-l-4 border-slate-300 text-slate-800 p-4";
       let icon = "";
 
       if (text.startsWith('[!TIP]')) {

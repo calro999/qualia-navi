@@ -195,9 +195,10 @@ export default function App() {
       </a>
 
       {/* 景品表示法・ステマ規制対応 PR / 3モールアフィリエイト広告開示バー */}
-      <div className="bg-rose-50/90 border-b border-rose-200 text-slate-600 text-[11px] py-1.5 px-4 text-center leading-relaxed">
+      <div className="bg-rose-50/90 border-b border-rose-200 text-slate-600 text-[11px] py-1 sm:py-1.5 px-4 text-center leading-relaxed">
         <span className="font-extrabold text-rose-700 mr-1.5">【PR・広告掲載】</span>
-        <span>本サイトは楽天市場、Amazonアソシエイト、Yahoo!ショッピング等のアフィリエイトプログラムに参加しており、適格販売により収入を得ています。掲載価格・ポイント倍率・送料等の情報は調査日時点の参考情報であり、各販売モールにて随時変動します。</span>
+        <span className="sm:hidden">本サイトはアフィリエイトプログラムに参加しています</span>
+        <span className="hidden sm:inline">本サイトは楽天市場、Amazonアソシエイト、Yahoo!ショッピング等のアフィリエイトプログラムに参加しており、適格販売により収入を得ています。掲載価格・ポイント倍率・送料等の情報は調査日時点の参考情報であり、各販売モールにて随時変動します。</span>
       </div>
 
       {/* 読了プログレスバー */}
@@ -205,13 +206,13 @@ export default function App() {
 
       {/* Header */}
       <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-rose-100 shadow-2xs">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
+        <div className="max-w-7xl mx-auto px-3 sm:px-6 h-14 sm:h-16 flex items-center justify-between gap-4">
           {/* Logo / Brand */}
           <div 
             onClick={() => navigateTo('/')}
             className="flex items-center gap-2 cursor-pointer select-none group shrink-0"
           >
-            <div className="w-10 h-10 rounded-2xl bg-gradient-to-tr from-rose-500 via-rose-600 to-pink-500 flex items-center justify-center text-white shadow-md shadow-rose-200 group-hover:scale-105 transition-transform duration-300">
+            <div className="w-9 h-9 sm:w-10 sm:h-10 rounded-2xl bg-gradient-to-tr from-rose-500 via-rose-600 to-pink-500 flex items-center justify-center text-white shadow-md shadow-rose-200 group-hover:scale-105 transition-transform duration-300">
               <Sparkles className="w-5 h-5 text-amber-200" />
             </div>
             <div>
@@ -320,7 +321,7 @@ export default function App() {
       </header>
 
       {/* Main Content Area */}
-      <main id="main-content" className="max-w-7xl mx-auto px-4 sm:px-6 pt-6">
+      <main id="main-content" className="max-w-7xl mx-auto px-3 sm:px-6 pt-4 sm:pt-6">
         {(currentPath === '/' || currentPath === '') && (
           <div className="mb-6 rounded-2xl bg-gradient-to-r from-rose-50 via-amber-50 to-rose-50 border-2 border-rose-200 p-4 sm:p-5 shadow-sm">
             <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">

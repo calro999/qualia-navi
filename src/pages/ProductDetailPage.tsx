@@ -105,7 +105,7 @@ function convertMixedContentToHtml(content: string): string {
     }
     if (trimmed.startsWith('### ')) {
       const text = trimmed.replace(/^###\s+/, '');
-      result.push(`<h4 style="font-size:1.15rem;font-weight:700;color:#1e293b;margin:1.5rem 0 0.75rem;background:#fff1f2;padding:8px 14px;border-radius:10px;border-left:4px solid #f43f5e;">${inlineMarkdown(text)}</h4>`);
+      result.push(`<h4 style="font-size:1.15rem;font-weight:700;color:#1e293b;margin:1.5rem 0 0.75rem;padding:2px 0 2px 12px;border-left:4px solid #f43f5e;">${inlineMarkdown(text)}</h4>`);
       continue;
     }
     if (trimmed.startsWith('#### ')) {
@@ -129,13 +129,13 @@ function convertMixedContentToHtml(content: string): string {
 
     if (trimmed.startsWith('- ') || trimmed.startsWith('* ') || trimmed.startsWith('・')) {
       const text = trimmed.replace(/^[-*・]\s*/, '');
-      result.push(`<div style="display:flex;gap:8px;align-items:flex-start;padding:8px 12px;margin:4px 0;background:#fff1f2;border-radius:10px;border:1px solid #fecdd3;font-size:0.9rem;"><span style="color:#f43f5e;font-weight:800;flex-shrink:0;">✦</span><span style="color:#334155;line-height:1.6;">${inlineMarkdown(text)}</span></div>`);
+      result.push(`<div style="display:flex;gap:8px;align-items:flex-start;padding:4px 4px;margin:4px 0;font-size:0.9rem;"><span style="color:#f43f5e;font-weight:800;flex-shrink:0;">✦</span><span style="color:#334155;line-height:1.6;">${inlineMarkdown(text)}</span></div>`);
       continue;
     }
 
     if (trimmed.startsWith('> ')) {
       const text = trimmed.replace(/^>\s*/, '');
-      result.push(`<blockquote style="border-left:4px solid #cbd5e1;background:#f8fafc;padding:12px 16px;margin:12px 0;border-radius:0 10px 10px 0;font-style:italic;color:#475569;font-size:0.9rem;">${inlineMarkdown(text)}</blockquote>`);
+      result.push(`<blockquote style="border-left:4px solid #cbd5e1;padding:12px 16px;margin:12px 0;color:#334155;font-size:0.9rem;">${inlineMarkdown(text)}</blockquote>`);
       continue;
     }
 
@@ -167,7 +167,7 @@ function inlineMarkdown(text: string): string {
       const targetAttr = isInternal ? '' : 'target="_blank" rel="noopener noreferrer"';
       return `<a href="${href}" ${targetAttr} style="color:#e11d48;font-weight:700;text-decoration:underline;">${label}</a>`;
     })
-    .replace(/\*\*(.*?)\*\*/g, '<strong style="font-weight:800;color:#0f172a;background:#ffe4e6;padding:1px 4px;border-radius:4px;">$1</strong>')
+    .replace(/\*\*(.*?)\*\*/g, '<strong style="font-weight:800;color:#0f172a;">$1</strong>')
     .replace(/`(.*?)`/g, '<code style="font-family:monospace;font-size:0.85em;color:#e11d48;background:#fff1f2;padding:2px 6px;border-radius:4px;">$1</code>');
 }
 
@@ -321,17 +321,17 @@ export function ProductDetailPage({ articleId, articles, onNavigate }: ProductDe
       .slice(0, 5);
 
     return (
-      <div className="py-6 px-4 sm:px-6">
-        <div className="max-w-4xl mx-auto space-y-6">
+      <div className="py-4 sm:py-6 px-0 sm:px-6">
+        <div className="max-w-4xl mx-auto space-y-4 sm:space-y-6">
           <button
             onClick={() => onNavigate(article.id.includes('10sen') || article.title.includes('10選') ? '/features' : '/')}
-            className="flex items-center gap-1.5 text-xs font-bold text-rose-600 hover:text-rose-800 transition cursor-pointer"
+            className="hidden sm:flex items-center gap-1.5 text-xs font-bold text-rose-600 hover:text-rose-800 transition cursor-pointer"
           >
             <ArrowLeft className="w-4 h-4" />
             <span>{article.id.includes('10sen') || article.title.includes('10選') ? '特集記事一覧へ戻る' : 'コスメ図鑑へ戻る'}</span>
           </button>
 
-          <article className="qualia-glass-card rounded-3xl p-6 sm:p-10 space-y-8 border border-rose-100">
+          <article className="qualia-glass-card rounded-2xl sm:rounded-3xl p-4 sm:p-10 space-y-6 sm:space-y-8 border border-rose-100">
             {/* Breadcrumb & Favorite */}
             <div className="flex items-center justify-between gap-4 flex-wrap">
               <nav className="flex items-center gap-2 text-xs sm:text-sm text-slate-500 flex-wrap">
@@ -345,8 +345,8 @@ export function ProductDetailPage({ articleId, articles, onNavigate }: ProductDe
                 >
                   {ca.categoryLabel || ca.category || 'コスメ特集'}
                 </button>
-                <span>/</span>
-                <span className="text-slate-800 font-bold truncate max-w-[200px]">{ca.title}</span>
+                <span className="hidden sm:inline">/</span>
+                <span className="hidden sm:inline text-slate-800 font-bold truncate max-w-[200px]">{ca.title}</span>
               </nav>
 
               <button
@@ -373,22 +373,22 @@ export function ProductDetailPage({ articleId, articles, onNavigate }: ProductDe
                   2026年10月 最新検証・価格情報更新
                 </span>
               </div>
-              <h1 className="text-2xl sm:text-4xl font-extrabold text-slate-900 leading-tight font-serif-brand">
+              <h1 className="text-[1.4rem] leading-snug sm:text-4xl sm:leading-tight font-extrabold text-slate-900 font-serif-brand">
                 {ca.title}
               </h1>
-              <p className="text-sm text-slate-600 leading-relaxed">{ca.description || ca.introText}</p>
+              <p className="text-[13px] sm:text-base text-slate-600 leading-relaxed">{ca.description || ca.introText}</p>
             </div>
 
             {/* Reviewer Meta */}
             <div
               onClick={() => onNavigate(`/authors/${reviewer2.id}`)}
-              className="bg-rose-50/70 p-4 rounded-2xl border border-rose-100 flex items-center justify-between cursor-pointer hover:bg-rose-100/80 transition"
+              className="bg-rose-50/70 p-3 sm:p-4 rounded-2xl border border-rose-100 flex items-center justify-between cursor-pointer hover:bg-rose-100/80 transition"
             >
               <div className="flex items-center gap-3">
                 <img
                   src={reviewer2.avatarUrl}
                   alt={reviewer2.name}
-                  className="w-12 h-12 rounded-xl object-cover border border-rose-300 shadow-xs"
+                  className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl object-cover border border-rose-300 shadow-xs"
                 />
                 <div>
                   <p className="text-xs font-extrabold text-slate-900 flex items-center gap-1">
@@ -452,7 +452,7 @@ export function ProductDetailPage({ articleId, articles, onNavigate }: ProductDe
                             className="max-h-full max-w-full object-contain bg-white group-hover:scale-105 transition-transform"
                           />
                         </div>
-                        <div className="text-xs text-slate-900 font-extrabold group-hover:text-rose-600 transition line-clamp-2 font-serif-brand">
+                        <div className="text-xs text-slate-900 font-extrabold group-hover:text-rose-600 transition sm:line-clamp-2 font-serif-brand">
                           {rel.productName || rel.title}
                         </div>
                         <div className="text-xs font-black text-rose-600">
@@ -525,17 +525,17 @@ export function ProductDetailPage({ articleId, articles, onNavigate }: ProductDe
   const bodyMarkdown = article.reviewBody || article.content || article.introText || '';
 
   return (
-    <div className="py-6 px-4 sm:px-6">
-      <div className="max-w-4xl mx-auto space-y-6">
+    <div className="py-4 sm:py-6 px-0 sm:px-6">
+      <div className="max-w-4xl mx-auto space-y-4 sm:space-y-6">
         <button
           onClick={() => onNavigate('/')}
-          className="flex items-center gap-1.5 text-xs font-bold text-rose-600 hover:text-rose-800 transition cursor-pointer"
+          className="hidden sm:flex items-center gap-1.5 text-xs font-bold text-rose-600 hover:text-rose-800 transition cursor-pointer"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>コスメ一覧へ戻る</span>
         </button>
 
-        <article className="qualia-glass-card rounded-3xl p-6 sm:p-10 space-y-8 border border-rose-100">
+        <article className="qualia-glass-card rounded-2xl sm:rounded-3xl p-4 sm:p-10 space-y-6 sm:space-y-8 border border-rose-100">
           {/* Breadcrumb & Favorite */}
           <div className="flex items-center justify-between gap-4 flex-wrap">
             <nav className="flex items-center gap-2 text-xs sm:text-sm text-slate-500 flex-wrap">
@@ -549,8 +549,8 @@ export function ProductDetailPage({ articleId, articles, onNavigate }: ProductDe
               >
                 {article.categoryLabel || article.category}
               </button>
-              <span>/</span>
-              <span className="text-slate-800 font-bold truncate max-w-[200px]">
+              <span className="hidden sm:inline">/</span>
+              <span className="hidden sm:inline text-slate-800 font-bold truncate max-w-[200px]">
                 {article.productName || article.title}
               </span>
             </nav>
@@ -586,7 +586,7 @@ export function ProductDetailPage({ articleId, articles, onNavigate }: ProductDe
                 2026年10月 検証・最新価格チェック済
               </span>
             </div>
-            <h1 className="text-2xl sm:text-4xl font-extrabold text-slate-900 leading-tight font-serif-brand">
+            <h1 className="text-[1.4rem] leading-snug sm:text-4xl sm:leading-tight font-extrabold text-slate-900 font-serif-brand">
               {article.title}
             </h1>
           </div>
@@ -594,13 +594,13 @@ export function ProductDetailPage({ articleId, articles, onNavigate }: ProductDe
           {/* Reviewer Meta Banner */}
           <div 
             onClick={() => onNavigate(`/authors/${reviewer.id}`)}
-            className="bg-rose-50/70 p-4 rounded-2xl border border-rose-100 flex items-center justify-between cursor-pointer hover:bg-rose-100/80 transition"
+            className="bg-rose-50/70 p-3 sm:p-4 rounded-2xl border border-rose-100 flex items-center justify-between cursor-pointer hover:bg-rose-100/80 transition"
           >
             <div className="flex items-center gap-3">
               <img
                 src={reviewer.avatarUrl}
                 alt={reviewer.name}
-                className="w-12 h-12 rounded-xl object-cover border border-rose-300 shadow-xs"
+                className="w-10 h-10 sm:w-12 sm:h-12 rounded-xl object-cover border border-rose-300 shadow-xs"
               />
               <div>
                 <p className="text-xs font-extrabold text-slate-900 flex items-center gap-1">
@@ -616,14 +616,14 @@ export function ProductDetailPage({ articleId, articles, onNavigate }: ProductDe
           <TableOfContents content={article.reviewBody || ''} />
 
           {/* Intro Block */}
-          <div className="bg-slate-900 text-white p-6 sm:p-8 rounded-3xl shadow-md space-y-2">
+          <div className="bg-slate-900 text-white p-4 sm:p-8 rounded-2xl sm:rounded-3xl shadow-md space-y-2">
             <p className="text-xs sm:text-sm text-slate-100 leading-relaxed font-normal">
               {article.introText}
             </p>
           </div>
 
           {/* 【CTA 1（冒頭）】Product Visual & Buy Box */}
-          <div className="grid grid-cols-1 md:grid-cols-12 gap-8 items-start bg-slate-50 p-6 rounded-2xl border border-slate-200">
+          <div className="grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-8 items-start bg-slate-50 p-4 sm:p-6 rounded-2xl border border-slate-200">
             <div className="col-span-1 md:col-span-5 rounded-2xl overflow-hidden border border-slate-200 shadow-sm aspect-square bg-white relative">
               <img
                 src={getRakutenOptimizedImageUrl(article.imageUrl)}
@@ -691,7 +691,7 @@ export function ProductDetailPage({ articleId, articles, onNavigate }: ProductDe
 
           {/* Pros & Savvy Solution Tips Section */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-8">
-            <div className="bg-rose-50/50 p-6 rounded-2xl border border-rose-100">
+            <div className="bg-rose-50/50 p-4 sm:p-6 rounded-2xl border border-rose-100">
               <h3 className="text-rose-700 font-bold mb-4 flex items-center gap-2">
                 <span className="w-6 h-6 rounded-full bg-rose-100 flex items-center justify-center text-rose-600 text-sm">✓</span>
                 編集部が実感した際立つ魅力・推しポイント
@@ -705,7 +705,7 @@ export function ProductDetailPage({ articleId, articles, onNavigate }: ProductDe
                 ))}
               </ul>
             </div>
-            <div className="bg-emerald-50/50 p-6 rounded-2xl border border-emerald-100">
+            <div className="bg-emerald-50/50 p-4 sm:p-6 rounded-2xl border border-emerald-100">
               <h3 className="text-emerald-800 font-bold mb-4 flex items-center gap-2">
                 <span className="w-6 h-6 rounded-full bg-emerald-100 flex items-center justify-center text-emerald-600 text-sm">★</span>
                 賢く満足度を最大化するプロの使いこなし技
@@ -743,7 +743,7 @@ export function ProductDetailPage({ articleId, articles, onNavigate }: ProductDe
                 <h3 className="text-sm sm:text-base font-extrabold text-slate-900 group-hover:text-rose-600 transition-colors leading-snug font-serif-brand">
                   {parentFeatureBlog.title}
                 </h3>
-                <p className="text-xs text-slate-600 line-clamp-2">
+                <p className="text-xs text-slate-600 sm:line-clamp-2">
                   このアイテムと他の人気ライバル商品を横並びで徹底比較した「厳選10選ガイド」はこちら
                 </p>
               </div>
@@ -798,7 +798,7 @@ export function ProductDetailPage({ articleId, articles, onNavigate }: ProductDe
                   {relatedComparison.title}
                 </span>
               </div>
-              <p className="text-xs text-slate-600 line-clamp-2">{relatedComparison.subtitle}</p>
+              <p className="text-xs text-slate-600 sm:line-clamp-2">{relatedComparison.subtitle}</p>
             </div>
           )}
 

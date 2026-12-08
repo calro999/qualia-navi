@@ -130,17 +130,17 @@ export function ProductComparisonPage({ compareId, onNavigate }: ProductComparis
   const nameB = itemB.productName || itemB.title;
 
   return (
-    <div className="py-6 px-4 sm:px-6">
-      <div className="max-w-4xl mx-auto space-y-6">
+    <div className="py-4 sm:py-6 px-0 sm:px-6">
+      <div className="max-w-4xl mx-auto space-y-4 sm:space-y-6">
         <button
           onClick={() => onNavigate('/comparisons')}
-          className="flex items-center gap-1.5 text-xs font-bold text-rose-600 hover:text-rose-800 transition cursor-pointer"
+          className="hidden sm:flex items-center gap-1.5 text-xs font-bold text-rose-600 hover:text-rose-800 transition cursor-pointer"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>VS比較対決一覧へ戻る</span>
         </button>
 
-        <article className="qualia-glass-card rounded-3xl p-6 sm:p-10 space-y-8 border border-rose-100">
+        <article className="qualia-glass-card rounded-2xl sm:rounded-3xl p-4 sm:p-10 space-y-6 sm:space-y-8 border border-rose-100">
           {/* Breadcrumb Navigation */}
           <nav className="flex items-center gap-2 text-xs sm:text-sm text-slate-500 flex-wrap">
             <button onClick={() => onNavigate('/')} className="hover:text-rose-600 transition cursor-pointer">
@@ -150,8 +150,8 @@ export function ProductComparisonPage({ compareId, onNavigate }: ProductComparis
             <button onClick={() => onNavigate('/comparisons')} className="hover:text-rose-600 transition cursor-pointer">
               VS対決比較
             </button>
-            <span>/</span>
-            <span className="text-slate-800 font-bold truncate max-w-[200px]">
+            <span className="hidden sm:inline">/</span>
+            <span className="hidden sm:inline text-slate-800 font-bold truncate max-w-[200px]">
               {comparison.title}
             </span>
           </nav>
@@ -166,7 +166,7 @@ export function ProductComparisonPage({ compareId, onNavigate }: ProductComparis
                 {promo.badge}
               </span>
             </div>
-            <h1 className="text-2xl sm:text-4xl font-extrabold text-slate-900 leading-tight font-serif-brand">
+            <h1 className="text-[1.4rem] leading-snug sm:text-4xl sm:leading-tight font-extrabold text-slate-900 font-serif-brand">
               {comparison.title}
             </h1>
             <p className="text-xs sm:text-sm text-slate-600 font-normal leading-relaxed">
@@ -175,7 +175,7 @@ export function ProductComparisonPage({ compareId, onNavigate }: ProductComparis
           </div>
 
           {/* Verdict Summary Block */}
-          <div className="bg-slate-900 text-white p-6 sm:p-8 rounded-3xl shadow-md space-y-3">
+          <div className="bg-slate-900 text-white p-4 sm:p-8 rounded-2xl sm:rounded-3xl shadow-md space-y-3">
             <div className="text-amber-300 font-bold text-xs uppercase tracking-wider flex items-center gap-1.5 font-serif-brand">
               <ShieldCheck className="w-4 h-4" />
               <span>QUALIA BEAUTY VERDICT (3秒でわかる対決結論)</span>
@@ -188,7 +188,7 @@ export function ProductComparisonPage({ compareId, onNavigate }: ProductComparis
           {/* 【CTA 1（冒頭）】VS 2 Item Match Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
             {/* Item A */}
-            <div className="bg-white p-6 rounded-2xl border-2 border-rose-200 shadow-xs space-y-4 flex flex-col justify-between">
+            <div className="bg-white p-4 sm:p-6 rounded-2xl border-2 border-rose-200 shadow-xs space-y-4 flex flex-col justify-between">
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <span className="px-2.5 py-0.5 bg-rose-600 text-white font-black text-[11px] rounded-full">
@@ -217,7 +217,7 @@ export function ProductComparisonPage({ compareId, onNavigate }: ProductComparis
                 >
                   {nameA}
                 </h3>
-                <p className="text-xs text-slate-600 line-clamp-2 leading-relaxed">{itemA.introText}</p>
+                <p className="text-xs text-slate-600 sm:line-clamp-2 leading-relaxed">{itemA.introText}</p>
               </div>
               <div className="space-y-2 pt-2 border-t border-slate-100">
                 <div className="flex items-center justify-between text-xs">
@@ -266,7 +266,7 @@ export function ProductComparisonPage({ compareId, onNavigate }: ProductComparis
             </div>
 
             {/* Item B */}
-            <div className="bg-white p-6 rounded-2xl border-2 border-indigo-200 shadow-xs space-y-4 flex flex-col justify-between">
+            <div className="bg-white p-4 sm:p-6 rounded-2xl border-2 border-indigo-200 shadow-xs space-y-4 flex flex-col justify-between">
               <div className="space-y-3">
                 <div className="flex items-center justify-between">
                   <span className="px-2.5 py-0.5 bg-indigo-600 text-white font-black text-[11px] rounded-full">
@@ -295,7 +295,7 @@ export function ProductComparisonPage({ compareId, onNavigate }: ProductComparis
                 >
                   {nameB}
                 </h3>
-                <p className="text-xs text-slate-600 line-clamp-2 leading-relaxed">{itemB.introText}</p>
+                <p className="text-xs text-slate-600 sm:line-clamp-2 leading-relaxed">{itemB.introText}</p>
               </div>
               <div className="space-y-2 pt-2 border-t border-slate-100">
                 <div className="flex items-center justify-between text-xs">
@@ -347,7 +347,79 @@ export function ProductComparisonPage({ compareId, onNavigate }: ProductComparis
           {/* 【CTA 2（中盤）】High-Quality Spec Comparison Table (with CTA Row) */}
           <div className="space-y-4 pt-8 border-t border-slate-200">
             <h3 className="text-xl font-extrabold text-slate-900 font-serif-brand text-center">スペック＆特徴 徹底比較表</h3>
-            <div className="overflow-x-auto border border-slate-200 rounded-2xl shadow-xs">
+            {/* モバイル表示：スペック表はカード形式（横スクロールなし） */}
+            <div className="sm:hidden space-y-4">
+              <div className="border-2 border-rose-200 rounded-2xl p-4 space-y-3 bg-white">
+                <h4 className="font-extrabold text-slate-900 text-sm font-serif-brand leading-snug">{nameA}</h4>
+                <dl className="text-xs space-y-2.5">
+                  <div className="flex justify-between gap-3">
+                    <dt className="text-slate-500 font-bold shrink-0">参考価格</dt>
+                    <dd className="font-black text-rose-600 text-right">{itemA.rakutenPrice || 'オープン価格'}</dd>
+                  </div>
+                  <div className="flex justify-between gap-3">
+                    <dt className="text-slate-500 font-bold shrink-0">ユーザー評価</dt>
+                    <dd className="text-amber-500 font-bold text-right">★ {(itemA.starRating || 4.8).toFixed(1)}（{itemA.reviewCount || 120}件）</dd>
+                  </div>
+                  <div>
+                    <dt className="text-slate-500 font-bold mb-1">主な特徴</dt>
+                    <dd>
+                      <ul className="list-disc pl-4 text-slate-600 space-y-1">
+                        {itemA.features?.map((f: string, i: number) => <li key={i}>{f}</li>) || <li>{itemA.introText}</li>}
+                      </ul>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="text-slate-500 font-bold mb-1">強み・メリット</dt>
+                    <dd className="text-rose-700 font-semibold leading-relaxed">{itemA.pros?.join(' / ') || '高い保湿力と肌なじみの良さ'}</dd>
+                  </div>
+                </dl>
+                <a
+                  href={cleanUrlA}
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                  className="flex items-center justify-center gap-1 w-full py-2.5 px-3 bg-rose-600 hover:bg-rose-700 text-white font-black text-xs rounded-xl shadow-xs transition"
+                >
+                  <ShoppingCart className="w-3.5 h-3.5" />
+                  <span>楽天で見る ↗</span>
+                </a>
+              </div>
+              <div className="border-2 border-indigo-200 rounded-2xl p-4 space-y-3 bg-white">
+                <h4 className="font-extrabold text-slate-900 text-sm font-serif-brand leading-snug">{nameB}</h4>
+                <dl className="text-xs space-y-2.5">
+                  <div className="flex justify-between gap-3">
+                    <dt className="text-slate-500 font-bold shrink-0">参考価格</dt>
+                    <dd className="font-black text-indigo-600 text-right">{itemB.rakutenPrice || 'オープン価格'}</dd>
+                  </div>
+                  <div className="flex justify-between gap-3">
+                    <dt className="text-slate-500 font-bold shrink-0">ユーザー評価</dt>
+                    <dd className="text-amber-500 font-bold text-right">★ {(itemB.starRating || 4.8).toFixed(1)}（{itemB.reviewCount || 120}件）</dd>
+                  </div>
+                  <div>
+                    <dt className="text-slate-500 font-bold mb-1">主な特徴</dt>
+                    <dd>
+                      <ul className="list-disc pl-4 text-slate-600 space-y-1">
+                        {itemB.features?.map((f: string, i: number) => <li key={i}>{f}</li>) || <li>{itemB.introText}</li>}
+                      </ul>
+                    </dd>
+                  </div>
+                  <div>
+                    <dt className="text-slate-500 font-bold mb-1">強み・メリット</dt>
+                    <dd className="text-indigo-700 font-semibold leading-relaxed">{itemB.pros?.join(' / ') || '優れたコスパと続けやすい使用感'}</dd>
+                  </div>
+                </dl>
+                <a
+                  href={cleanUrlB}
+                  target="_blank"
+                  rel="noopener noreferrer sponsored"
+                  className="flex items-center justify-center gap-1 w-full py-2.5 px-3 bg-indigo-600 hover:bg-indigo-700 text-white font-black text-xs rounded-xl shadow-xs transition"
+                >
+                  <ShoppingCart className="w-3.5 h-3.5" />
+                  <span>楽天で見る ↗</span>
+                </a>
+              </div>
+            </div>
+
+            <div className="overflow-x-auto border border-slate-200 rounded-2xl shadow-xs hidden sm:block">
               <table className="w-full text-sm text-left border-collapse min-w-[520px]">
                 <thead>
                   <tr>

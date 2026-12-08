@@ -44,7 +44,7 @@ export function TableOfContents({ content }: TableOfContentsProps) {
   if (tocItems.length < 2) return null;
 
   return (
-    <div className="bg-gradient-to-br from-rose-50/60 to-pink-50/40 rounded-2xl p-5 border border-rose-200/80 shadow-xs my-6">
+    <div className="bg-gradient-to-br from-rose-50/60 to-pink-50/40 rounded-2xl p-4 sm:p-5 border border-rose-200/80 shadow-xs my-6">
       <div
         onClick={() => setIsOpen(!isOpen)}
         className="flex items-center justify-between cursor-pointer select-none"

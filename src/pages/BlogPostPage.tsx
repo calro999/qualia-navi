@@ -113,17 +113,17 @@ export function BlogPostPage({ postId, onNavigate }: BlogPostPageProps) {
   const coverImageSrc = Array.isArray(post.coverImage) ? post.coverImage[0] : post.coverImage;
 
   return (
-    <div className="py-6 px-4 sm:px-6">
-      <div className="max-w-4xl mx-auto space-y-6">
+    <div className="py-4 sm:py-6 px-0 sm:px-6">
+      <div className="max-w-4xl mx-auto space-y-4 sm:space-y-6">
         <button
           onClick={() => onNavigate('/features')}
-          className="flex items-center gap-1.5 text-xs font-bold text-rose-600 hover:text-rose-800 transition cursor-pointer"
+          className="hidden sm:flex items-center gap-1.5 text-xs font-bold text-rose-600 hover:text-rose-800 transition cursor-pointer"
         >
           <ArrowLeft className="w-4 h-4" />
           <span>記事特集一覧へ戻る</span>
         </button>
 
-        <article className="qualia-glass-card rounded-3xl p-6 sm:p-10 space-y-8 border border-rose-100">
+        <article className="qualia-glass-card rounded-2xl sm:rounded-3xl p-4 sm:p-10 space-y-6 sm:space-y-8 border border-rose-100">
           {/* Breadcrumb */}
           <nav className="flex items-center gap-2 text-xs sm:text-sm text-slate-500 flex-wrap">
             <button onClick={() => onNavigate('/')} className="hover:text-rose-600 transition cursor-pointer">
@@ -133,8 +133,8 @@ export function BlogPostPage({ postId, onNavigate }: BlogPostPageProps) {
             <button onClick={() => onNavigate('/features')} className="hover:text-rose-600 transition cursor-pointer">
               記事特集
             </button>
-            <span>/</span>
-            <span className="text-slate-800 font-bold truncate max-w-[200px]">
+            <span className="hidden sm:inline">/</span>
+            <span className="hidden sm:inline text-slate-800 font-bold truncate max-w-[200px]">
               {post.title}
             </span>
           </nav>
@@ -152,17 +152,17 @@ export function BlogPostPage({ postId, onNavigate }: BlogPostPageProps) {
                 {promo.badge}
               </span>
             </div>
-            <h1 className="text-2xl sm:text-4xl font-black text-slate-900 leading-tight font-serif-brand">
+            <h1 className="text-[1.4rem] leading-snug sm:text-4xl sm:leading-tight font-black text-slate-900 font-serif-brand">
               {post.title}
             </h1>
-            <p className="text-sm sm:text-base text-slate-600 leading-relaxed font-medium">
+            <p className="text-[13px] sm:text-base text-slate-600 leading-relaxed font-medium">
               {post.subtitle}
             </p>
 
             {/* Author Tag */}
             <div 
               onClick={() => onNavigate(`/authors/${author.id}`)}
-              className="bg-rose-50/70 p-4 rounded-2xl border border-rose-100 flex items-center justify-between cursor-pointer hover:bg-rose-100/80 transition group"
+              className="bg-rose-50/70 p-3 sm:p-4 rounded-2xl border border-rose-100 flex items-center justify-between cursor-pointer hover:bg-rose-100/80 transition group"
             >
               <div className="flex items-center gap-3">
                 <img
@@ -170,7 +170,7 @@ export function BlogPostPage({ postId, onNavigate }: BlogPostPageProps) {
                   alt={post.authorName}
                   referrerPolicy="no-referrer"
                   onError={handleImageError}
-                  className="w-11 h-11 rounded-xl border border-rose-300 object-cover group-hover:scale-105 transition-transform shadow-xs"
+                  className="w-9 h-9 sm:w-11 sm:h-11 rounded-xl border border-rose-300 object-cover group-hover:scale-105 transition-transform shadow-xs"
                 />
                 <div>
                   <div className="text-xs font-bold text-slate-900 flex items-center gap-1">
@@ -188,7 +188,7 @@ export function BlogPostPage({ postId, onNavigate }: BlogPostPageProps) {
           </div>
 
           {/* Cover Image */}
-          <div className="relative aspect-video rounded-2xl overflow-hidden shadow-sm bg-slate-100 border border-slate-200">
+          <div className="relative aspect-video rounded-xl sm:rounded-2xl overflow-hidden shadow-sm bg-slate-100 border border-slate-200">
             <img
               src={coverImageSrc}
               alt={post.title}
@@ -211,13 +211,13 @@ export function BlogPostPage({ postId, onNavigate }: BlogPostPageProps) {
           )}
 
           {/* Article Body Content（【CTA 2（中盤）】各商品の直行ボタンを含む） */}
-          <div className="prose max-w-none text-slate-800 leading-relaxed border-t border-slate-200 pt-8">
+          <div className="prose max-w-none text-slate-800 leading-relaxed border-t border-slate-200 pt-6 sm:pt-8">
             <MarkdownRenderer content={post.contentMarkdown || ''} onNavigate={onNavigate} />
           </div>
 
           {/* 【CTA 3（終盤）】記事最下部の「紹介している注目コスメ」購入＆詳細レビューカード */}
           {recommendedItems.length > 0 && (
-            <div className="bg-gradient-to-br from-rose-50/70 via-white to-pink-50/60 p-6 sm:p-8 rounded-3xl border-2 border-rose-200 space-y-5 mt-12">
+            <div className="bg-gradient-to-br from-rose-50/70 via-white to-pink-50/60 p-4 sm:p-8 rounded-2xl sm:rounded-3xl border-2 border-rose-200 space-y-5 mt-8 sm:mt-12">
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-rose-200 pb-4">
                 <div>
                   <span className="text-[11px] font-extrabold text-rose-600">
@@ -263,7 +263,7 @@ export function BlogPostPage({ postId, onNavigate }: BlogPostPageProps) {
                             className="w-16 h-16 rounded-xl object-contain p-1 bg-slate-50 border border-slate-100 shrink-0 group-hover:scale-105 transition-transform"
                           />
                           <div className="flex-1 min-w-0">
-                            <div className="text-xs font-extrabold text-slate-900 group-hover:text-rose-600 line-clamp-2 font-serif-brand transition-colors">
+                            <div className="text-xs font-extrabold text-slate-900 group-hover:text-rose-600 sm:line-clamp-2 font-serif-brand transition-colors">
                               {item.productName || item.title}
                             </div>
                             <div className="text-xs text-rose-600 font-black mt-1">

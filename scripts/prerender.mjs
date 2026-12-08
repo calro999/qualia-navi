@@ -635,9 +635,9 @@ articles.forEach((art, index) => {
     </section>
   ` : '';
   const bodyHtml = `
-    <div style="min-height:100vh;background-color:#fdfaf8;font-family:sans-serif;color:#0f172a;padding:24px 16px;">
+    <div style="min-height:100vh;background-color:#fdfaf8;font-family:sans-serif;color:#0f172a;padding:16px 8px;">
       <div style="max-width:896px;margin:0 auto;">
-        <article style="background:#ffffff;border:1px solid #ffe4e6;border-radius:24px;padding:32px 24px;">
+        <article style="background:#ffffff;border:1px solid #ffe4e6;border-radius:24px;padding:20px 14px;">
           <nav style="display:flex;align-items:center;gap:8px;font-size:0.8rem;color:#64748b;margin-bottom:20px;flex-wrap:wrap;">
             <a href="/" style="color:#64748b;text-decoration:none;">コスメTOP</a>
             <span>/</span>
@@ -647,7 +647,7 @@ articles.forEach((art, index) => {
           </nav>
           ${prBannerHtml}
           <header style="margin-bottom:24px;margin-top:16px;">
-            <h1 style="font-size:1.75rem;line-height:1.4;color:#0f172a;font-weight:900;margin:0 0 12px 0;">${h1Text}</h1>
+            <h1 style="font-size:1.45rem;line-height:1.4;color:#0f172a;font-weight:900;margin:0 0 12px 0;">${h1Text}</h1>
             <p style="color:#475569;font-size:0.95rem;line-height:1.7;margin:0;">${escapeHtml(baseIntro || fullDescText)}</p>
           </header>
           ${buildThreeMallPriceBoxHtml(art)}
@@ -748,8 +748,8 @@ comparisons.forEach((comp) => {
     </div>`;
 
   const bodyHtml = `
-    <div style="min-height:100vh;background-color:#fdfaf8;font-family:sans-serif;color:#0f172a;padding:24px 16px;">
-      <article style="max-width:860px;margin:0 auto;background:#fff;padding:32px 24px;border-radius:24px;border:1px solid #ffe4e6;">
+    <div style="min-height:100vh;background-color:#fdfaf8;font-family:sans-serif;color:#0f172a;padding:16px 8px;">
+      <article style="max-width:860px;margin:0 auto;background:#fff;padding:20px 14px;border-radius:24px;border:1px solid #ffe4e6;">
         <nav style="font-size:0.8rem;color:#64748b;margin-bottom:16px;">
           <a href="/">コスメTOP</a> / <a href="/comparisons">VS比較対決一覧</a> / <span>${title}</span>
         </nav>
@@ -831,8 +831,8 @@ blogs.forEach((blog) => {
   }
 
   const bodyHtml = `
-    <div style="min-height:100vh;background-color:#fdfaf8;font-family:sans-serif;color:#0f172a;padding:24px 16px;">
-      <article style="max-width:860px;margin:0 auto;background:#fff;padding:32px 24px;border-radius:24px;border:1px solid #ffe4e6;">
+    <div style="min-height:100vh;background-color:#fdfaf8;font-family:sans-serif;color:#0f172a;padding:16px 8px;">
+      <article style="max-width:860px;margin:0 auto;background:#fff;padding:20px 14px;border-radius:24px;border:1px solid #ffe4e6;">
         <nav style="font-size:0.8rem;color:#64748b;margin-bottom:16px;">
           <a href="/">コスメTOP</a> / <a href="/features">特集記事一覧</a> / <span>${title}</span>
         </nav>
@@ -1106,7 +1106,7 @@ const topArticlesCards = topFeaturedArticles.map(a => `
 `).join('');
 
 const topBodyHtml = `
-  <div style="min-height:100vh;background-color:#fdfaf8;font-family:sans-serif;color:#0f172a;padding:24px 16px;">
+  <div style="min-height:100vh;background-color:#fdfaf8;font-family:sans-serif;color:#0f172a;padding:16px 8px;">
     <header style="max-width:1100px;margin:0 auto 32px;text-align:center;">
       <h1 style="font-size:2rem;font-weight:900;color:#0f172a;margin-bottom:12px;">${topTitle}</h1>
       <p style="color:#475569;font-size:1.05rem;line-height:1.7;max-width:800px;margin:0 auto;">${topDesc}</p>

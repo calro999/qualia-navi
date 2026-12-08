@@ -21,7 +21,7 @@ export function AuthorListPage({ onNavigate }: AuthorListPageProps) {
   const collectors = AUTHOR_PROFILES.filter((a) => a.authorType === 'collector');
 
   return (
-    <div className="py-6 px-4 sm:px-6 space-y-10">
+    <div className="py-4 sm:py-6 px-0 sm:px-6 space-y-10">
       <div className="max-w-5xl mx-auto space-y-10">
         {/* Hero Header */}
         <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-rose-500 via-pink-600 to-rose-600 text-white p-8 sm:p-10 shadow-lg space-y-3">

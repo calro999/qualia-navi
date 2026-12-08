@@ -205,7 +205,7 @@ export function FeatureListPage({ articles, onNavigate }: FeatureListPageProps) 
   const hasMore = visibleCount < filteredFeatures.length;
 
   return (
-    <div className="py-6 px-4 sm:px-6 space-y-8 pb-16">
+    <div className="py-4 sm:py-6 px-0 sm:px-6 space-y-8 pb-16">
       {/* Header Hero */}
       <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-rose-600 via-pink-600 to-purple-700 text-white p-8 sm:p-10 shadow-lg space-y-3">
         <div className="relative z-10 max-w-3xl space-y-2">

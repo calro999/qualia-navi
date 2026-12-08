@@ -80,7 +80,7 @@ export function InlineProductCtaBox({ article, variant = 'mid' }: InlineProductC
               <div className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-rose-100 text-rose-800 text-[11px] font-extrabold">
                 <span>{promo.badge}</span>
               </div>
-              <h4 className="text-sm sm:text-base font-extrabold text-slate-900 line-clamp-1 font-serif-brand">
+              <h4 className="text-sm sm:text-base font-extrabold text-slate-900 sm:line-clamp-1 font-serif-brand">
                 {productName}
               </h4>
               <div className="flex items-center gap-3 text-xs">

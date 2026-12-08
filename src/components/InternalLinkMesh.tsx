@@ -179,7 +179,7 @@ export function InternalLinkMesh({ currentArticleId, category, onNavigate }: Int
                     <span className="text-[10px] font-bold text-purple-700 bg-purple-50 px-2 py-0.5 rounded-full inline-block mb-1">
                       {comp.targetUserCategory}
                     </span>
-                    <h4 className="text-xs sm:text-sm font-bold text-slate-900 line-clamp-2 leading-snug group-hover:text-purple-600 transition-colors font-serif-brand">
+                    <h4 className="text-xs sm:text-sm font-bold text-slate-900 sm:line-clamp-2 leading-snug group-hover:text-purple-600 transition-colors font-serif-brand">
                       {comp.title}
                     </h4>
                   </div>
@@ -244,10 +244,10 @@ export function InternalLinkMesh({ currentArticleId, category, onNavigate }: Int
                   <span className="text-[10px] font-extrabold text-amber-800 bg-amber-50 px-2 py-0.5 rounded-full">
                     厳選特集10選
                   </span>
-                  <h4 className="text-xs sm:text-sm font-bold text-slate-900 line-clamp-2 leading-snug group-hover:text-amber-700 transition-colors font-serif-brand">
+                  <h4 className="text-xs sm:text-sm font-bold text-slate-900 sm:line-clamp-2 leading-snug group-hover:text-amber-700 transition-colors font-serif-brand">
                     {feat.title}
                   </h4>
-                  <p className="text-[11px] text-slate-500 line-clamp-1">
+                  <p className="text-[11px] text-slate-500 sm:line-clamp-1">
                     {feat.subtitle}
                   </p>
                 </div>
@@ -302,7 +302,7 @@ export function InternalLinkMesh({ currentArticleId, category, onNavigate }: Int
                     <span className="text-[10px] font-bold text-rose-600 bg-rose-50 px-1.5 py-0.5 rounded-md">
                       {art.categoryLabel || art.category}
                     </span>
-                    <h4 className="text-xs font-bold text-slate-900 line-clamp-2 leading-snug group-hover:text-rose-600 transition-colors mt-1">
+                    <h4 className="text-xs font-bold text-slate-900 sm:line-clamp-2 leading-snug group-hover:text-rose-600 transition-colors mt-1">
                       {art.productName || art.title}
                     </h4>
                   </div>

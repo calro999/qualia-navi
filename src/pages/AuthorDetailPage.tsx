@@ -61,7 +61,7 @@ export function AuthorDetailPage({ authorId, onNavigate }: AuthorDetailPageProps
   }
 
   return (
-    <div className="py-6 px-4 sm:px-6">
+    <div className="py-4 sm:py-6 px-0 sm:px-6">
       <div className="max-w-4xl mx-auto space-y-6">
         <button
           onClick={() => onNavigate('/authors')}

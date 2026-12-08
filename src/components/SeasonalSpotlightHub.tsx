@@ -375,7 +375,7 @@ export const SeasonalSpotlightHub: React.FC<SeasonalSpotlightHubProps> = ({
                           {(item.starRating || 4.8).toFixed(1)}
                         </span>
                       </div>
-                      <h5 className="text-xs font-extrabold text-slate-900 group-hover:text-rose-600 line-clamp-2 leading-snug">
+                      <h5 className="text-xs font-extrabold text-slate-900 group-hover:text-rose-600 sm:line-clamp-2 leading-snug">
                         {item.productName || item.title}
                       </h5>
                       <div className="text-[11px] font-black text-rose-600">

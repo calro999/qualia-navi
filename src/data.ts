@@ -5246,7 +5246,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     "id": "feat-winter-heat-brush-straightener-hair-iron-2026",
     "slug": "winter-heat-brush-straightener-hair-iron-2026",
-    "title": "【ヒートブラシ＆ストレートヘアアイロンブラシおすすめ人気10選！ブラッシング感覚で熱ダメージ軽減・マイナスイオン・急速加熱など忙しい冬の朝にうるツヤ美髪を仕込む時短神ギア徹底比較 おすすめ2026】2026冬・寒さで固まる頑固な寝癖＆パサつき広がり髪を秒速リセット・徹底本音レビュー",
+    "title": "ヒートブラシおすすめ10選｜ストレートアイロンブラシ人気比較",
     "subtitle": "11〜12月の寒さで頑固に固まった冬の寝癖やパサつき広がりを、普通のブラッシング感覚で熱ダメージを抑えつつマイナスイオンで一瞬のうるツヤストレートに整える！サロニア、アゲツヤ、ルピリーナなど朝の時短神ヒートブラシ10選！",
     "targetGender": "unisex",
     "authorId": "author-tachibana",
@@ -7943,7 +7943,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     "id": "feat-winter-holiday-coffret-makeup-collection-2026",
     "slug": "winter-holiday-coffret-makeup-collection-2026",
-    "title": "【クリスマスコフレ＆ホリデーメイクアップキットおすすめ人気10選！年に一度の豪華デパコス限定セット徹底比較 おすすめ2026】2026冬ホリデー・即完売必至の限定コフレ・徹底本音レビュー",
+    "title": "クリスマスコフレ2026おすすめ10選｜デパコス限定セット比較",
     "subtitle": "11〜12月の街が輝くホリデーシーズン！コスメデコルテ、ジルスチュアート、エレガンス、ルナソル、Dior、SUQQU、アディクション、RMK、YSL、MACなど即完売する憧れブランドの限定パレット・リップ・バニティポーチをプロが徹底比較！楽天市場でお得に確実にゲットする攻略法も公開！",
     "targetGender": "unisex",
     "authorId": "author-tachibana",
@@ -8407,7 +8407,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     "id": "feat-winter-hydrating-eyeshadow-base-primer-2026",
     "slug": "winter-hydrating-eyeshadow-base-primer-2026",
-    "title": "【高保湿アイシャドウベース＆アイシャドウプライマーおすすめ人気10選！ホリデーシャドウの高発色と夜までの高密着を叶える神下地決定版 おすすめ2026】2026冬・乾燥まぶたの粉飛び＆二重幅溜まりゼロ・徹底本音レビュー",
+    "title": "アイシャドウベースおすすめ10選｜高保湿で粉飛びしない下地",
     "subtitle": "冬の暖房乾燥によるまぶたのカサつき・ラメ落ち・夕方のくすみを徹底防止！パウダーを磁石のように吸着させ、二重の溝に線を作らせない高密着アイプライマーを徹底比較。キャンメイク、エクセル、NARS、M・A・C、ルナソル、エレガンス、セザンヌ、アーバンディケイ、ケイトなど厳選10選！",
     "targetGender": "unisex",
     "authorId": "author-tachibana",
@@ -9132,7 +9132,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     "id": "feat-winter-holiday-christmas-cosmetics-gift-guide-2026",
     "slug": "winter-holiday-christmas-cosmetics-gift-guide-2026",
-    "title": "【予算別（3,000円〜1万円）クリスマス＆ホリデーコスメギフトおすすめ人気10選！絶対に外さない失敗ゼロの鉄板名品決定版 おすすめ2026】2026冬・女友達＆自分へのご褒美・徹底本音レビュー",
+    "title": "クリスマスコスメギフト10選｜予算別・失敗しないプレゼント",
     "subtitle": "クリスマスプレゼントや女子会交換、1年のご褒美に迷ったらコレ！パーソナルカラーや肌質を問わず誰に贈っても100%喜ばれる上質パーツケア＆香りアイテムを予算別に網羅。ディオール（ル ボーム）、シャネル（ラ クレーム マン）、イソップ、SHIRO、ジルスチュアート、ビュリー、ジョーマローン、uka、サボン、ロクシタンなど、失敗しない本命10選！",
     "targetGender": "unisex",
     "authorId": "author-tachibana",
@@ -10205,7 +10205,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     "id": "feat-winter-holiday-coffret-makeup-kit-2026",
     "slug": "winter-holiday-coffret-makeup-kit-2026",
-    "title": "【クリスマスコフレ＆限定メイクアップキット人気おすすめ10選！年に一度の特別な輝きをまとう豪華コスメセット徹底比較 おすすめ2026】2026ホリデー限定・徹底本音レビュー",
+    "title": "クリスマスコフレ2026｜限定メイクキット10選の中身と価格",
     "subtitle": "11〜12月最大の美容イベント！コスメデコルテ、ジルスチュアート、ディオール、RMK、ルナソル、シュウウエムラなど、憧れデパコスからバズりプチプラまで、年に一度の贅沢な限定カラー＆豪華パレット・ポーチ付きコフレを徹底比較。プロ直伝の普段使い着回しメイク術も大公開！",
     "targetGender": "unisex",
     "authorId": "author-tachibana",
@@ -10988,7 +10988,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     "id": "blog-holiday-christmas-coffret-2026",
     "slug": "holiday-christmas-coffret-2026",
-    "title": "【冬のご褒美コスメ＆限定メイクパレット・スキンケアセット人気10選！絶対損しない選び方と楽天お得購入ガイド おすすめ2026】2026最新ホリデーコフレ決定版・徹底本音レビュー",
+    "title": "クリスマスコフレ2026決定版｜限定パレット＆ケアセット10選",
     "subtitle": "11月〜12月限定！ディオール、ジルスチュアート、ルナソル、シャネルなど即完売必至の名品コフレをプロが徹底比較。単品買いとのコスパ差やギフト選びの正解を完全網羅。",
     "targetGender": "unisex",
     "coverImage": "https://shop.r10s.jp/alice00/cabinet/cosme/bpdio2a001-z0400_0b.jpg",

@@ -1,0 +1,345 @@
+// titleDesc.mjs — Qualia Navi タイトル＆ディスクリプション生成（表示幅に収まる高品質版 v3）
+// 方針: タイトルはサイト名込みで幅72以内、定型の煽り文を排し、検索語を前半に置く。
+// ディスクリプションは完結した文で110〜150字、商品名・価格など固有情報を含める。
+
+export function dispWidth(s) {
+  let w = 0;
+  for (const ch of String(s)) {
+    const c = ch.codePointAt(0);
+    if (c < 0x80 || (c >= 0xff61 && c <= 0xff9f)) w += 1;
+    else w += 2;
+  }
+  return w;
+}
+
+function hashStr(s) {
+  let h = 0;
+  const str = String(s || '');
+  for (let i = 0; i < str.length; i++) h = (h * 31 + str.charCodeAt(i)) >>> 0;
+  return h;
+}
+
+// 幅予算に収める。トークン境界を優先しつつ、単語の途中で予算が余る場合は文字単位で詰める。
+export function truncateWidth(s, budget, tol = 6) {
+  s = String(s || '').trim();
+  if (dispWidth(s) <= budget) return s;
+  const parts = s.split(/(?<=[\s・／/｜|（）()「」『』【】、,＆&])/);
+  let out = '';
+  for (const p of parts) {
+    if (dispWidth(out + p) > budget) {
+      const rest = budget - dispWidth(out);
+      if (rest >= 4) {
+        let filled = '';
+        for (const ch of p) {
+          if (dispWidth(out + filled + ch) > budget) break;
+          filled += ch;
+        }
+        const coreW = dispWidth(p.replace(/[\s・／/｜|、,＆&]+$/, ''));
+        // 単語の途中で切れる場合、残りが小さければ単語を完成させる（tol幅までのはみ出しを許容）
+        if (filled && coreW - dispWidth(filled) <= tol) filled = p;
+        // ほんの断片しか残らない場合は、その単語ごと落とす
+        else if (filled && dispWidth(filled) < 6 && dispWidth(filled) * 2 < coreW) filled = '';
+        out += filled;
+      }
+      break;
+    }
+    out += p;
+  }
+  out = out.replace(/[\s・／/｜|、,＆&（(「『【]+$/, '').trim();
+  // 閉じていない括弧が残ったら、その手前で切る
+  for (const [open, close] of [['（', '）'], ['(', ')'], ['［', '］'], ['「', '」']]) {
+    if (out.split(open).length > out.split(close).length) {
+      out = out.slice(0, out.lastIndexOf(open)).replace(/[\s・／/｜|、,＆&]+$/, '').trim();
+    }
+  }
+  return out;
+}
+
+const PROMO_BRACKET = /送料無料|ポイント|クーポン|公式|最安|セール|ランキング|NO\.?1|受賞|限定価格|今だけ|お得|買い得|半額|%/i;
+
+export function shortName(raw, budget, tol) {
+  const n = String(raw || '')
+    .replace(/＼[^／]*／/g, ' ')
+    .replace(/★[^★]*★/g, ' ')
+    .replace(/【([^】]*)】/g, (m, inner) => (PROMO_BRACKET.test(inner) ? ' ' : ' ' + inner + ' '))
+    .replace(/《([^》]*)》/g, (m, inner) => (PROMO_BRACKET.test(inner) ? ' ' : ' ' + inner + ' '))
+    .replace(/【[^】]*$/, ' ')
+    .replace(/《[^》]*$/, ' ')
+    .replace(/\[[^\]]*公式[^\]]*\]\s*/g, ' ')
+    .replace(/^[A-Za-z0-9_]+\]\s*/, '')
+    .replace(/^「[^」]*(ポイント|倍)[^」]*」\s*/, '')
+    .replace(/^(ポイント[\d０-９]+倍\s*)+/, '')
+    .replace(/^[\d０-９]+点購入で\s*/, '')
+    .replace(/^選べる\s+/, '')
+    .replace(/^約[\d０-９]+ヶ?月分\s*/, '')
+    .replace(/^\s*公式\s*/, '')
+    .replace(/\s*公式\s*$/, '')
+    .replace(/\s*公式(?=[\s（(]|$)/g, '')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .replace(/[・／/｜|、,＆&]+$/, '');
+  return truncateWidth(n, budget, tol);
+}
+
+const TEMPLATE_MARK = /徹底本音レビュー|おすすめ2026|秒速|神ギア|神アイテム|口コミ評判・効果|口コミ評判・仕上がり|徹底本音|本音レビュー/;
+
+export function keepableTitle(rawTitle) {
+  const t = String(rawTitle || '').trim();
+  return !!t && dispWidth(t) <= 58 && !TEMPLATE_MARK.test(t) && !t.startsWith('【ポイント');
+}
+
+export function buildArticleTitle({ id, rawTitle, cleanProdName, categoryLabel, categorySub, isContentArticle }) {
+  const raw = String(rawTitle || '').trim();
+  if (isContentArticle) return buildFeatureTitle({ rawTitle: raw, subtitle: '', slug: id });
+  if (keepableTitle(raw)) return raw;
+  const hooks = [
+    'の口コミ｜使い心地と最安値',
+    'の口コミと評判｜注意点と最安値',
+    'の口コミ｜メリット・注意点と最安値',
+    'の口コミ｜成分・使用感と最安値',
+  ];
+  const hook = hooks[hashStr(id || raw) % hooks.length];
+  let name = shortName(cleanProdName || raw, 34);
+  let title = name + hook;
+  if (dispWidth(title) > 58) {
+    name = shortName(cleanProdName || raw, Math.max(14, 58 - dispWidth(hook)));
+    title = name + hook;
+  }
+  if (dispWidth(title) > 58) {
+    title = name + 'の口コミ｜使い心地と最安値';
+  }
+  if (dispWidth(title) > 58) {
+    title = name + 'の口コミと最安値';
+  }
+  if (dispWidth(title) > 58) title = truncateWidth(title, 58, 0);
+  return title;
+}
+
+const CATEGORY_NOUN = /洗顔|クリーム|美容液|アイシャドウ|リップ|マスク|パウダー|オイル|ミルク|シャンプー|化粧水|下地|ファンデ|コンシーラー|チーク|入浴剤|バーム|ソープ|コーム|アイロン|美顔器|美容器|ジェル|ローション|トナー|セラム|クレンジング|ネイル|ハイライト|ミスト|スプレー|スティック|パック|乳液|グロス|ティント|プランパー|スクラブ|マッサージャー|キャップ|ハンド|フット|スカルプ|トリートメント|エマルジョン|ホイップ|フォーム|バター|日焼け止め|香水|フレグランス|コフレ|ギフト|ボディ|ヘア|まつ毛|アイブロウ|マスカラ|ライナー|カラー|パレット|クッション|ベース|プライマー|フィクサー|おしろい|シェーディング|ブラッシュ|口紅|エッセンス|アンプル|ピーリング|シート|パフ|ブラシ|ドライヤー|家電|サプリ|デバイス/;
+const DATE_STUB = /^20\d\d年?(\d+月)?(最新|秋|冬|春|夏|ホリデー)?(・総まとめ|・決定版|版)?$/;
+const SEASON_PREFIX = /^20\d\d(年|秋|冬|春|夏)(\d+月)?(最新|ホリデー)?[・\s]*/;
+
+function cleanThemeText(t) {
+  return String(t || '')
+    .replace(/\d+選$/, '')
+    .replace(/[・、\s]+$/, '')
+    .replace(/を$/, '')
+    .trim();
+}
+
+export function extractTheme(rawTitle) {
+  const raw = String(rawTitle || '').trim();
+  const m = raw.match(/【([^】]*)】/);
+  if (!m) return cleanThemeText(raw.split('｜')[0].split(/おすすめ|人気|徹底比較|完全ガイド|決定版|ランキング|特集|！|!/)[0]);
+  const inner = m[1];
+  const after = raw.slice(m.index + m[0].length);
+  if (DATE_STUB.test(inner.trim())) {
+    const t = after.split(/おすすめ|人気ランキング|ランキング|徹底|【/)[0];
+    return cleanThemeText(t.replace(/（[^）]*）/g, '').replace(/\s+/g, ''));
+  }
+  const segments = inner.split(/！|!/);
+  let chosen = null;
+  for (const seg of segments) {
+    const head = seg.split(/おすすめ|人気/)[0];
+    if (CATEGORY_NOUN.test(head)) { chosen = head; break; }
+  }
+  if (!chosen) chosen = segments[0].split(/おすすめ|人気|徹底比較|完全ガイド|決定版|ランキング|特集/)[0];
+  chosen = chosen.replace(SEASON_PREFIX, '');
+  const parts = chosen.split(/[＆&]/).map((s) => s.trim()).filter(Boolean);
+  let theme = parts[0] || chosen;
+  if (parts.length > 1) {
+    const p2 = parts[1];
+    const shared = [...p2].filter((ch) => theme.includes(ch)).length;
+    const share = shared / Math.max(1, p2.length);
+    if (share < 0.45 && dispWidth(theme) + 2 + dispWidth(p2) <= 32) theme = theme + '＆' + p2;
+  }
+  return cleanThemeText(theme);
+}
+
+export function extractCount(rawTitle, subtitle) {
+  const src = String(rawTitle || '');
+  let m = src.match(/おすすめ[^0-9】]*?(\d+)選/) || src.match(/(\d+)選\s*おすすめ/);
+  let n = m ? Number(m[1]) : null;
+  if (!n) {
+    const m2 = String(subtitle || '').match(/(\d+)選/);
+    if (m2) n = Number(m2[1]);
+  }
+  if (!n) {
+    const m3 = src.match(/(\d+)選/);
+    if (m3) n = Number(m3[1]);
+  }
+  return n && n >= 3 && n <= 100 ? String(n) : null;
+}
+
+const TITLE_OVERRIDES = {
+  'feat-furusato-tax-beauty': 'ふるさと納税の美容返礼品ガイド｜美顔器・コスメの選び方',
+  'feat-furusato-tax-beauty-20': 'ふるさと納税で美容品おすすめ20選｜美顔器・コスメ返礼品',
+  'feat-face-pointer-7th-furusato-2026': 'ポスポス（FACE POiNTER 7th）は実質2,000円？｜価格比較',
+  '2026-11-monthly-cosme-grand-hub': 'コスメ人気ランキング総合ハブ｜全24ジャンル【2026年11月】',
+  'autumn-cosmetics-guide-45-series-hub': '秋コスメ特集87選｜乾燥・寒暖差の悩み別ガイド【2026】',
+  'winter-beauty-advent-calendar-holiday-2026': 'アドベントカレンダーおすすめ10選｜デパコス豪華コフレ比較',
+  'autumn-hydrating-cleansing-milk-barrier-10': '高保湿クレンジングミルクおすすめ10選｜秋のバリアケア',
+  'winter-hydrating-cleansing-milk-cream-dry-skin-2026': 'クリームクレンジングおすすめ10選｜摩擦レスで落とす冬ケア',
+  'autumn-moist-makeup-setting-spray-dry-skin-10': 'メイクキープミストおすすめ10選｜高保湿で乾燥崩れを防ぐ',
+  'winter-hydrating-makeup-setting-spray-fix-mist-2026': '高保湿メイクキープミストおすすめ10選｜暖房乾燥でもヨレない',
+  'autumn-body-milk-butter-flaky-skin-10': '高保湿ボディミルク＆濃厚バターおすすめ10選｜粉吹き乾燥対策',
+  'winter-deep-moisture-body-milk-ceramide-lotion-2026': '高保湿ボディミルクおすすめ10選｜セラミド配合ローション比較',
+  'winter-body-cream-butter-heel-repair-balm-2026': 'ボディバターおすすめ10選｜かかとの粉吹き・ひび割れケア',
+  'winter-hydrating-lip-plumper-serum-2026': '高保湿リッププランパーおすすめ10選｜デパコス・プチプラ比較',
+  'winter-lip-plumper-volume-gloss-serum-2026': 'リッププランパーおすすめ10選｜ボリュームグロスでぷっくり唇',
+  'winter-medicinal-bicarbonate-bath-milk-warmth-moist-2026': '重炭酸入浴剤＆バスミルクおすすめ10選｜温活と保湿を両立',
+  'winter-warming-bath-salt-epsom-bicarbonate-2026': 'エプソムソルト入浴剤おすすめ10選｜発汗・快眠のおうちスパ',
+  'winter-hydrating-setting-loose-face-powder-2026': '高保湿フェイスパウダーおすすめ10選｜毛穴落ちしない名品比較',
+  'winter-hydrating-moist-loose-face-powder-2026': '高保湿ルースパウダーおすすめ10選｜粉吹きしない透明美肌',
+  'winter-hair-oil-milk-anti-static-leave-in-treatment-2026': '高保湿ヘアオイル＆ミルクおすすめ10選｜静電気・広がり対策',
+  'winter-deep-moist-hair-oil-anti-static-2026': '高保湿ヘアオイルおすすめ10選｜枝毛・パサつき集中補修',
+  'winter-stick-serum-moisturizing-balm-2026': '高保湿スティック美容液おすすめ10選｜メイクの上から塗れる',
+  'winter-hydrating-moisture-stick-rescue-balm-2026': 'マルチバームスティックおすすめ10選｜外出先の乾燥レスキュー',
+  'winter-hand-cream-nail-oil-repair-2026': '高保湿ハンドクリームおすすめ10選｜あかぎれ・ささくれ対策',
+  'winter-handcream-nail-care-2026': '高保湿ハンドクリームおすすめ10選｜デパコスギフトにも',
+  'winter-ultrasonic-treatment-hair-iron-repair-2026': '超音波アイロンおすすめ10選｜トリートメント浸透力を高める',
+  'winter-ultrasonic-hair-treatment-iron-care-2026': '超音波浸透美髪器おすすめ10選｜冬の集中ヘアパック格上げ',
+  'autumn-facial-oil-post-bath-dehydration-10': '先行フェイシャルオイルおすすめ10選｜入浴後の乾燥対策',
+};
+
+export function buildFeatureTitle({ rawTitle, subtitle, slug }) {
+  const raw = String(rawTitle || '').trim();
+  if (slug && TITLE_OVERRIDES[slug]) return TITLE_OVERRIDES[slug];
+  if (keepableTitle(raw)) return raw;
+  const hasBracket = /【[^】]*】/.test(raw);
+  if (!hasBracket) {
+    const segs = raw.split('｜');
+    let t = segs[0].trim();
+    if (segs[1] && dispWidth(t) <= 38 && dispWidth(t) + 2 + dispWidth(segs[1].trim()) <= 58) {
+      t = t + '｜' + segs[1].trim();
+    }
+    if (dispWidth(t) > 58) t = truncateWidth(t, 58, 0);
+    return t;
+  }
+  const theme0 = extractTheme(raw);
+  const n = extractCount(raw, subtitle);
+  const src = raw + ' ' + (subtitle || '');
+  const bm = raw.match(/【(20\d\d年\d+月)最新】/);
+  if (bm && /ランキング/.test(raw)) {
+    const suffixes = [
+      `おすすめ人気ランキング｜${bm[1]}最新`,
+      `おすすめ人気ランキング｜${bm[1].slice(5)}最新`,
+      `ランキング｜${bm[1].slice(5)}最新`,
+    ];
+    for (const suffix of suffixes) {
+      if (dispWidth(theme0) + dispWidth(suffix) <= 58) return theme0 + suffix;
+    }
+    const suffix = suffixes[suffixes.length - 1];
+    let theme = theme0;
+    const budget = 58 - dispWidth(suffix);
+    if (dispWidth(theme) > budget) theme = truncateWidth(theme, budget);
+    const composed = theme + suffix;
+    return dispWidth(composed) > 58 ? truncateWidth(composed, 58, 0) : composed;
+  }
+  let hook = '価格と口コミを比較';
+  if (/ギフト|プレゼント|贈り物/.test(src)) hook = '失敗しない選び方';
+  else if (/予算/.test(src)) hook = '予算別のおすすめ';
+  else if (/初心者|選び方/.test(src)) hook = '選び方と人気アイテム';
+  const hookChain = [hook, '徹底比較', '人気アイテムを比較'];
+  for (const h of hookChain) {
+    const suffix = n ? `おすすめ${n}選｜${h}` : `ガイド｜${h}`;
+    if (dispWidth(theme0) + dispWidth(suffix) <= 58) return theme0 + suffix;
+  }
+  const suffix = n ? `おすすめ${n}選｜徹底比較` : 'ガイド｜徹底比較';
+  let theme = theme0;
+  const budget = 58 - dispWidth(suffix);
+  if (dispWidth(theme) > budget) theme = truncateWidth(theme, budget);
+  let title = theme + suffix;
+  if (dispWidth(title) > 58) title = truncateWidth(title, 58, 0);
+  return title;
+}
+
+export function parseComparisonPair(rawTitle) {
+  const t = String(rawTitle || '').trim().replace(/^【[^】]*】\s*/, '');
+  const idx = t.indexOf(' vs ');
+  if (idx === -1) return null;
+  const a = t.slice(0, idx).trim();
+  let b = t.slice(idx + 4).trim();
+  b = b.split(/どっち|違い|、|！|!|｜/)[0].trim();
+  b = b.split(/乾燥せず|落ちない|崩れない|ヨレない|色持ちが/)[0].trim();
+  return { a, b };
+}
+
+export function buildComparisonTitle({ rawTitle, nameA, nameB }) {
+  const raw = String(rawTitle || '').trim();
+  if (keepableTitle(raw)) return raw;
+  let a0 = nameA || '';
+  let b0 = nameB || '';
+  if (!a0 || !b0) {
+    const pair = parseComparisonPair(raw);
+    if (!pair) return truncateWidth(raw.replace(/^【[^】]*】\s*/, ''), 58);
+    a0 = pair.a;
+    b0 = pair.b;
+  }
+  const hooks = ['｜どっちがおすすめ？違いと最安値', '｜どっちがおすすめ？', '｜違いと最安値を比較', '｜違いを比較'];
+  for (const budget of [26, 22, 18]) {
+    const a = shortName(a0, budget);
+    const b = shortName(b0, budget);
+    if (!a || !b) continue;
+    const base = `${a} vs ${b}`;
+    for (const h of hooks) {
+      if (dispWidth(base + h) <= 58) return base + h;
+    }
+  }
+  const a = shortName(a0, 16);
+  const b = shortName(b0, 16);
+  return truncateWidth(`${a} vs ${b}｜違いを比較`, 58, 0);
+}
+
+export function buildArticleDescription({ id, rawTitle, cleanProdName, categoryLabel, categorySub, priceStr, isContentArticle }) {
+  if (isContentArticle) {
+    return buildFeatureDescription({ theme: extractTheme(rawTitle), n: extractCount(rawTitle, ''), topNames: [], subtitle: '' });
+  }
+  const name = shortName(cleanProdName || rawTitle, 44, 14);
+  const sub = String(categorySub || '').split('・')[0].trim();
+  const cat = categoryLabel || 'コスメ';
+  const patterns = [
+    `${name}の口コミ・評判を検証しました。${cat}としての使用感や注意点を整理し、最安値情報もまとめています。`,
+    `${sub ? sub + 'が気になる方に人気の' : '人気の'}${name}。実際の口コミと使用感、メリット・注意点、最安値ショップを比較しました。`,
+    `${name}の成分・使用感・口コミを詳しく解説します。${cat}選びで失敗しないための注意点と最安値も紹介します。`,
+  ];
+  let d = patterns[hashStr(id || rawTitle) % patterns.length];
+  if (priceStr && !/オープン価格/.test(priceStr) && d.length < 105) {
+    d += `参考価格は${priceStr}です。`;
+  }
+  return d;
+}
+
+export function buildFeatureDescription({ theme, n, topNames, subtitle }) {
+  const names = (topNames || []).map((x) => shortName(x, 16)).filter(Boolean).slice(0, 3);
+  const head = n ? `${theme}のおすすめ${n}選を徹底比較しました。` : `${theme}の人気アイテムを徹底比較しました。`;
+  const mid = names.length
+    ? `${names.join('、')}など、人気アイテムの価格・口コミを検証しています。`
+    : '人気アイテムの価格・口コミ・選び方を検証しています。';
+  return head + mid + '失敗しない選び方のポイントもまとめました。';
+}
+
+export function buildComparisonDescription({ rawTitle, verdictSummary, nameA, nameB }) {
+  const v = String(verdictSummary || '').replace(/\s+/g, ' ').trim();
+  if (v) {
+    const sentences = v.match(/[^。！？]*[。！？]/g) || [];
+    let d = '';
+    for (const s of sentences) {
+      if ((d + s).length > 140) break;
+      d += s;
+    }
+    if (d.length >= 40) return d;
+  }
+  let a0 = nameA || '';
+  let b0 = nameB || '';
+  if (!a0 || !b0) {
+    const pair = parseComparisonPair(rawTitle);
+    if (pair) { a0 = pair.a; b0 = pair.b; }
+  }
+  if (a0 && b0) {
+    const a = shortName(a0, 26);
+    const b = shortName(b0, 26);
+    return `${a}と${b}の違いを、価格・成分・使用感で比較しました。肌悩みや使うシーン別に、どちらがおすすめかを検証しています。`;
+  }
+  return '価格・成分・使用感を徹底比較し、どちらがおすすめかを検証しました。';
+}

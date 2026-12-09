@@ -53,6 +53,20 @@ articles.forEach(a => {
   }
 });
 
+// 生成済みカタログのタイトル／ディスクリプションを優先する（生データの長いタイトル・切り捨て説明文を使わない）
+const catalogJsonPath = path.join(projectRoot, 'src', 'data', 'catalog.json');
+if (fs.existsSync(catalogJsonPath)) {
+  const catalogEntries = JSON.parse(fs.readFileSync(catalogJsonPath, 'utf8'));
+  const catalogById = new Map(catalogEntries.map((c) => [c.id, c]));
+  articles.forEach((a) => {
+    const gen = catalogById.get(a.id);
+    if (gen) {
+      if (gen.title) a.title = gen.title;
+      if (gen.description) a.description = gen.description;
+    }
+  });
+}
+
 const REVERSE_FEATURE_ALIASES = {
   'feat-winter-holiday-coffret-makeup-collection-2026': ['/features/feat-winter-holiday-coffret-gift-guide-2026', '/features/winter-holiday-coffret-gift-guide-2026'],
   'feat-winter-holiday-coffret-makeup-kit-2026': ['/features/feat-winter-holiday-makeup-coffret-2026', '/features/winter-holiday-makeup-coffret-2026'],
@@ -510,7 +524,7 @@ articles.forEach((art, index) => {
   const rawPrice = art.rakutenPrice ? `参考価格: ${art.rakutenPrice}。` : '';
   const rawPros = art.pros && art.pros.length > 0 ? `注目特徴: ${art.pros.slice(0, 2).join('・')}。` : '';
   const baseIntro = (art.introText || art.description || '').replace(/\s+/g, ' ').trim();
-  const fullDescText = (baseIntro ? `${baseIntro} ${rawPrice}${rawPros}` : `${rawName}の処方設計・使用感・メリットと注意点を徹底検証。${rawPros}${rawPrice}`).slice(0, 155);
+  const fullDescText = (art.description ? String(art.description) : (baseIntro ? `${baseIntro} ${rawPrice}${rawPros}` : `${rawName}の処方設計・使用感・メリットと注意点を徹底検証。${rawPros}${rawPrice}`)).slice(0, 155);
   const description = escapeHtml(fullDescText);
   const image = normalizeImageUrl(art.imageUrl || art.thumbnail || art.image);
   const categoryLabel = escapeHtml(art.categoryLabel || art.category || '美容・コスメ特集');
@@ -690,8 +704,8 @@ articles.forEach((art, index) => {
 comparisons.forEach((comp) => {
   if (!comp.id) return;
   const canonicalUrl = `https://qualia-navi.vercel.app/comparisons/${comp.id}`;
-  const title = escapeHtml(comp.title.includes('【') ? comp.title : `【2026最新比較】${comp.title} どっちがおすすめ？違いを徹底検証`);
-  const description = escapeHtml((comp.verdictSummary || comp.subtitle || `${comp.title}の価格、成分、使用感、どちらが買いかを徹底比較評価。`).slice(0, 155));
+  const title = escapeHtml(comp.title);
+  const description = escapeHtml((comp.description || comp.verdictSummary || comp.subtitle || `${comp.title}の価格、成分、使用感、どちらが買いかを徹底比較評価。`).slice(0, 155));
   const image = normalizeImageUrl(comp.coverImage);
   const parsedBody = markdownToSemanticHtml(comp.contentMarkdown || '');
 
@@ -803,7 +817,7 @@ blogs.forEach((blog) => {
   if (!blog.id) return;
   const canonicalUrl = `https://qualia-navi.vercel.app/features/${blog.id}`;
   const title = escapeHtml(blog.title);
-  const description = escapeHtml((blog.introText || blog.subtitle || `${blog.title}の特選ガイド。`).slice(0, 155));
+  const description = escapeHtml((blog.description || blog.introText || blog.subtitle || `${blog.title}の特選ガイド。`).slice(0, 155));
   const image = normalizeImageUrl(blog.coverImage);
   const parsedBody = markdownToSemanticHtml(blog.contentMarkdown || '');
 
@@ -923,7 +937,7 @@ blogs.forEach((blog) => {
 
 // 4. インデックス一覧ページ（/features, /comparisons, /sitemap）のプリレンダリング
 const featuresIndexHtml = buildHtmlPage({
-  title: '【2026年最新】コスメ・美容 特集記事一覧（10選・お悩み別ガイド） | Qualia Navi',
+  title: 'コスメ・美容 特集記事一覧｜10選・お悩み別ガイド | Qualia Navi',
   description: 'プロ厳選10選や悩み別・成分別・パーソナルカラー別の特集記事全315本以上を網羅。Qualia 美容分析室による徹底検証レポート一覧。',
   canonicalUrl: 'https://qualia-navi.vercel.app/features',
   image: 'https://qualia-navi.vercel.app/images/og-default.svg',
@@ -934,7 +948,7 @@ writeRouteFiles(['features'], featuresIndexHtml);
 writeRouteFiles(['blogs'], featuresIndexHtml);
 
 const comparisonsIndexHtml = buildHtmlPage({
-  title: `【2026年最新】人気コスメVS対決・徹底比較記事一覧（全${comparisons.length}件） | Qualia Navi`,
+  title: `人気コスメVS比較記事一覧（全${comparisons.length}件） | Qualia Navi`,
   description: 'お悩みや目的別に人気コスメをガチンコ比較！成分・使用感・コスパの違いを多角的に分析し、あなたにピッタリの1本を見つけます。',
   canonicalUrl: 'https://qualia-navi.vercel.app/comparisons',
   image: 'https://qualia-navi.vercel.app/images/og-default.svg',
@@ -1007,25 +1021,25 @@ const seasonalRankingRoutes = [
   {
     path: ['ranking', 'autumn-cosme'],
     blogId: 'feat-autumn-cosmetics-guide-45-series-hub',
-    title: '【2026秋コスメ総まとめ】乾燥・寒暖差・パーツケア悩みを全方位解決する45大特集・450選コンプリートガイド | Qualia Navi',
+    title: '秋コスメ特集まとめ｜乾燥・寒暖差・パーツケア悩み別45特集 | Qualia Navi',
     desc: '秋の急な乾燥や寒暖差ゆらぎに負けない秋コスメ45大特集・450選を完全網羅。楽天市場の最新価格・レビュー徹底比較。'
   },
   {
     path: ['ranking', 'holiday-coffret'],
     blogId: 'feat-winter-holiday-coffret-makeup-collection-2026',
-    title: '【2026冬ホリデー・即完売必至の限定コフレ】クリスマスコフレ＆ホリデーメイクアップキット人気おすすめ10選 | Qualia Navi',
+    title: 'クリスマスコフレ2026おすすめ10選｜限定メイクキット比較 | Qualia Navi',
     desc: '年に一度の豪華デパコス限定クリスマスコフレ＆ホリデーメイクアップキットを徹底比較！完売前に手に入れるべき限定名品。'
   },
   {
     path: ['ranking', 'gift-selection'],
     blogId: 'feat-winter-holiday-cosmetics-gift-guide-2026',
-    title: '【2026冬・絶対外さないホリデーギフト】予算別（3,000円/5,000円/1万円）人気プレゼントコスメ10選 | Qualia Navi',
+    title: 'ホリデーギフトコスメ10選｜予算3,000円〜1万円 | Qualia Navi',
     desc: '女友達や大切な人へ、または1年頑張った自分へのご褒美に。予算別に失敗しない冬のホリデーギフト名品を徹底比較。'
   },
   {
     path: ['ranking', 'winter-skincare'],
     blogId: 'feat-winter-sheet-mask-face-pack-2026',
-    title: '【冬の乾燥くすみ＆ゴワつき一掃】高保湿フェイスパック＆濃密シートマスクおすすめ人気10選 | Qualia Navi',
+    title: '高保湿フェイスパック＆シートマスクおすすめ10選 | Qualia Navi',
     desc: '真冬の過酷な乾燥・暖房ダメージを救う高保湿シートマスク＆フェイスパック名品10選。ぷるぷる水光肌を取り戻す決定版。'
   }
 ];
@@ -1054,7 +1068,7 @@ seasonalRankingRoutes.forEach(r => {
 
 // 5. トップページの静的セマンティックHTML＆WebSite/Organization構造化データ
 const topCanonicalUrl = "https://qualia-navi.vercel.app";
-const topTitle = "【2026年最新】Qualia Navi (クオリア・ナビ) - プチプラ・デパコス・韓国コスメのリアル比較検証メディア";
+const topTitle = "Qualia Navi｜プチプラ・デパコス・韓国コスメの比較検証メディア";
 const topDesc = "透明感引き立つ最新スキンケア、デパコス・プチプラ、話題の韓国コスメをQualia美容分析室が徹底検証！楽天市場の最安値・口コミ情報をリアルタイムナビゲート。";
 const topJsonLd = {
   "@context": "https://schema.org",

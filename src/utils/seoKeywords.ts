@@ -4,6 +4,10 @@ import { RakutenProductArticle, BlogPost, ProductComparison } from '../types';
  * コスメ商品の特徴やカテゴリから、検索流入（ロングテールSEO）に最適なタイトルを生成
  */
 export function generateOptimizedProductTitle(article: RakutenProductArticle): string {
+  // 生成済みの正規タイトル（タイトルビルダーで最適化済み）をそのまま使う
+  if (article.title) {
+    return article.title.includes('Qualia Navi') ? article.title : `${article.title} | Qualia Navi`;
+  }
   const name = article.productName || article.title;
   const category = article.categoryLabel || article.category || '';
   
@@ -32,6 +36,9 @@ export function generateOptimizedProductTitle(article: RakutenProductArticle): s
  * 検索クリック率（CTR）を高めるメタディスクリプションを生成
  */
 export function generateOptimizedProductDescription(article: RakutenProductArticle): string {
+  // 生成済みの正規ディスクリプション（完結した文）をそのまま使う
+  const generated = (article as unknown as { description?: string }).description;
+  if (generated) return generated;
   const name = article.productName || article.title;
   const price = article.rakutenPrice ? `参考価格: ${article.rakutenPrice}。` : '';
   const pros = article.pros && article.pros.length > 0 ? `注目ポイント: ${article.pros.slice(0, 2).join('、')}。` : '';
@@ -44,8 +51,6 @@ export function generateOptimizedProductDescription(article: RakutenProductArtic
  * 比較記事（VS対決）のロングテール最適化タイトル
  */
 export function generateOptimizedComparisonTitle(comp: ProductComparison): string {
-  if (comp.title.includes('【') && comp.title.includes('】')) {
-    return `${comp.title} | Qualia Navi`;
-  }
-  return `【2026最新比較】${comp.title} どっちがおすすめ？違い・成分・コスパを徹底検証 | Qualia Navi`;
+  // 生成済みの正規タイトル（タイトルビルダーで最適化済み）をそのまま使う
+  return comp.title.includes('Qualia Navi') ? comp.title : `${comp.title} | Qualia Navi`;
 }

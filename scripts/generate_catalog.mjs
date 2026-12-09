@@ -1,6 +1,7 @@
 import fs from 'fs';
 import path from 'path';
 import vm from 'vm';
+import { buildArticleTitle, buildFeatureTitle, buildComparisonTitle, buildArticleDescription, buildFeatureDescription, buildComparisonDescription, extractTheme, extractCount } from './titleDesc.mjs';
 
 console.log('⚡ [Catalog Generator] 2,700+件の秋冬記事を2,000文字超の本格E-E-A-Tレビューへ拡充し、カタログ＆全JSONを生成します...');
 
@@ -92,17 +93,14 @@ function cleanRakutenItemName(rawName, fallbackText = '') {
  * タイトルを整理する（すでにブラッシュアップされている場合はそのまま活かす）
  */
 function buildCleanTitle(art, cleanProdName, isContentArticle) {
-  const rawTitle = art.title ? String(art.title).trim() : '';
-  if (rawTitle && !rawTitle.startsWith('【ポイント') && rawTitle.length >= 12) {
-    return rawTitle;
-  }
-  if (isContentArticle && rawTitle) return rawTitle;
-
-  const isAutumn = (art.id && art.id.includes('autumn')) || rawTitle.includes('2026秋') || (art.category && art.category.includes('2026秋'));
-  const seasonPrefix = isAutumn ? '【2026秋最新】' : '【2026冬最新】';
-  const suffix = isAutumn ? 'の口コミ評判・仕上がり・最安値比較' : 'の口コミ評判・効果・最安値比較';
-
-  return `${seasonPrefix}${cleanProdName}${suffix}`;
+  return buildArticleTitle({
+    id: String(art.id || ''),
+    rawTitle: art.title ? String(art.title) : '',
+    cleanProdName,
+    categoryLabel: art.categoryLabel || '',
+    categorySub: art.categorySub || '',
+    isContentArticle
+  });
 }
 
 /**
@@ -326,10 +324,11 @@ articles.forEach(art => {
   const id = String(art.id || '');
   const rawTitle = String(art.title || '');
   const isContentArticle =
-    id.includes('10sen') ||
+    (id.includes('10sen') ||
     id.startsWith('feat-') ||
     id.startsWith('blog-') ||
-    /10選|総まとめ|完全ガイド/.test(rawTitle);
+    /10選|総まとめ|完全ガイド/.test(rawTitle)) &&
+    !rawTitle.includes('価格スペック総まとめ');
 
   const rawBody = art.reviewBody || art.content || art.introText || art.description || '';
   const cleanProdName = art.productName && !art.productName.startsWith('【')
@@ -411,6 +410,15 @@ articles.forEach(art => {
     starRating,
     reviewCount,
     introText: cleanIntro,
+    description: buildArticleDescription({
+      id,
+      rawTitle,
+      cleanProdName,
+      categoryLabel: normCatLabel,
+      categorySub: art.categorySub || '',
+      priceStr,
+      isContentArticle
+    }),
     features: features.slice(0, 2),
     pros: pros.slice(0, 2),
     cons: cons.slice(0, 1),
@@ -514,6 +522,22 @@ if (fs.existsSync(dataTsPath)) {
           }
         });
       }
+
+      const catalogById = new Map(catalog.map((c) => [c.id, c]));
+      blogs.forEach((b) => {
+        const theme = extractTheme(b.title || '');
+        const n = extractCount(b.title || '', b.subtitle || '');
+        const topNames = (b.recommendedItemCodes || []).slice(0, 3).map((code) => {
+          const hit = catalogById.get(code);
+          return hit ? hit.productName : '';
+        }).filter(Boolean);
+        b.description = buildFeatureDescription({ theme, n, topNames, subtitle: b.subtitle || '' });
+        b.title = buildFeatureTitle({ rawTitle: b.title || '', subtitle: b.subtitle || '', slug: b.slug || b.id || '' });
+      });
+      comparisons.forEach((c) => {
+        c.description = buildComparisonDescription({ rawTitle: c.title || '', verdictSummary: c.verdictSummary || '' });
+        c.title = buildComparisonTitle({ rawTitle: c.title || '' });
+      });
 
       fs.writeFileSync(path.join(publicDataDir, 'blogs.json'), JSON.stringify(blogs), 'utf8');
       fs.writeFileSync(path.join(publicDataDir, 'comparisons.json'), JSON.stringify(comparisons), 'utf8');

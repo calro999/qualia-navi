@@ -1,5 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /*?*
 
 # Explicit AI Search & LLM Crawler Clearances
 User-agent: DuckDuckBot

@@ -15,6 +15,27 @@ if (!fs.existsSync(articlesJsonPath)) {
 
 const articles = JSON.parse(fs.readFileSync(articlesJsonPath, 'utf8'));
 
+// [2026-12-10] itemCode重複の再発防止: 有効itemCodeが重複する後発エントリを除外する
+{
+  const seenCodes = new Map();
+  const dupSkipped = [];
+  const deduped = [];
+  for (const art of articles) {
+    const aid = art.id || art.slug;
+    const code = art.itemCode && art.itemCode !== aid ? art.itemCode : null;
+    if (code) {
+      if (seenCodes.has(code)) { dupSkipped.push(`${code} (${aid})`); continue; }
+      seenCodes.set(code, aid);
+    }
+    deduped.push(art);
+  }
+  if (dupSkipped.length > 0) {
+    console.warn(`⚠️ [Catalog Generator] itemCode重複 ${dupSkipped.length} 件を除外しました: ${dupSkipped.slice(0, 20).join(', ')}`);
+  }
+  articles.length = 0;
+  articles.push(...deduped);
+}
+
 const yahooMapPath = path.join(projectRoot, 'src', 'data', 'yahooAffiliateMap.json');
 const yahooAffiliateMap = fs.existsSync(yahooMapPath) ? JSON.parse(fs.readFileSync(yahooMapPath, 'utf8')) : {};
 const a8MapPath = path.join(projectRoot, 'src', 'data', 'a8AffiliateMap.json');

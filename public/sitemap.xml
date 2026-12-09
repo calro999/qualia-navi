@@ -3669,24 +3669,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b78-msr-3-2410205815</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b78-msr-2-2410922661</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b78-msr-1-2411234829</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b78-drs-10-an10004914</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -3706,12 +3688,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b78-drs-7-2411403515</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b78-drs-6-al10001411</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -3777,12 +3753,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b78-cnp-5-2410316263</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b78-cnp-4-2410637641</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -3790,12 +3760,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b78-cnp-3-me10000316</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b78-cnp-2-le10040318</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -3885,12 +3849,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b77-csh-7-op10001599</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b77-csh-6-fe10104239</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -3909,31 +3867,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b77-csh-3-ng10000149</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b77-csh-2-ue10000145</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b77-csh-1-fe10104240</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b77-nhd-10-yo10192390</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b77-nhd-9-fe10026619</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -3969,25 +3909,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b77-nhd-3-op10002933</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b77-nhd-2-na10018064</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b77-nhd-1-ru10006562</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b76-wip-10-ue10000165</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4017,12 +3939,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b76-wip-5-be10000548</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b76-wip-4-2310000569</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -4030,12 +3946,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b76-wip-3-2410587706</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b76-wip-2-bo10000519</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4059,12 +3969,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b76-co2-8-cs10000078</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b76-co2-7-ue10000996</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -4078,12 +3982,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b76-co2-5-zu10000319</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b76-co2-4-te10000681</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4119,12 +4017,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b76-wtr-8-rt10034709</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b76-wtr-7-op10000000</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -4132,12 +4024,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b76-wtr-6-ru10000367</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b76-wtr-5-cs10033681</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4173,67 +4059,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-har-9-cs10001346</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-har-8-ne10091639</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-har-7-te10000006</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-har-6-ya10001427</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-har-5-ui12123640</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-har-4-ox10000392</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-har-3-at10000000</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-har-2-ie10000005</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-har-1-od10021282</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-blk-10-ue10000007</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-blk-9-va10002495</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4251,43 +4077,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-blk-6-an10000007</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-blk-5-2410139349</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-blk-4-ui12195476</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-blk-3-ri10012437</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-blk-2-ry10002392</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-blk-1-in10189576</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-hol-10-wn10000798</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4323,43 +4113,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-hol-4-me10003299</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-hol-3-an10002499</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-hol-2-ol10000285</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b75-hol-1-nk10069844</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-lip-10-ne10003354</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-lip-9-ty10000085</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-lip-8-op10000138</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4372,12 +4132,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-lip-6-ya10000103</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-lip-5-op10001570</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4413,12 +4167,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-mst-9-ry10001752</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-mst-8-ra10000342</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -4431,25 +4179,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-mst-6-2410929577</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-mst-5-do10000555</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-mst-4-ns10000013</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-mst-3-me10009188</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4461,97 +4191,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-mst-1-va10007183</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-bst-10-ty10000346</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-bst-9-bo10000244</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-bst-8-me10002143</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-bst-7-in10007319</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-bst-6-do10000627</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-bst-5-al10001390</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-bst-4-me10000136</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-bst-3-bo10000519</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-bst-2-2411228057</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b74-bst-1-us10008517</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-glt-10-os10000697</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-glt-9-rm10000227</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-glt-8-va10005933</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-glt-7-un10003024</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-glt-6-me10007025</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4569,19 +4209,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-glt-3-rm10000085</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-glt-2-va10008394</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-glt-1-an10002499</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4617,12 +4245,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-cln-5-ui11829154</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-cln-4-fe10012009</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -4630,18 +4252,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-cln-3-us10010419</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-cln-2-al10021490</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-cln-1-re10015643</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4665,31 +4275,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-crm-7-oh10000003</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-crm-6-me10011355</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-crm-5-re10001109</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-crm-4-ay10000116</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-crm-3-us10000903</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4701,19 +4287,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b73-crm-1-ls10000021</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b72-bth-10-ui12218810</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b72-bth-9-na10033298</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4738,30 +4312,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b72-bth-5-ha10006534</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b72-bth-4-lt10000002</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b72-bth-3-rt10016361</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b72-bth-2-ra10000774</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b72-bth-1-ys10000012</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4839,12 +4389,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b72-wrk-8-8810000061</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b72-wrk-7-fe12266014</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -4870,12 +4414,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b72-wrk-3-ou10000822</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b72-wrk-2-me10007466</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -4929,18 +4467,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b71-hfg-3-rt10018712</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b71-hfg-2-na10033228</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b71-hfg-1-ll10017362</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -4948,18 +4474,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b71-fnd-10-in10166564</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b71-fnd-9-va10009734</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b71-fnd-8-ha10004014</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -5031,43 +4545,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b71-lbm-6-ll10017775</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b71-lbm-5-al10000168</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b71-lbm-4-bo10000475</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b71-lbm-3-us10110872</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b71-lbm-2-er10000019</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b71-lbm-1-me10000073</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-ghb-10-ju10002073</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -5079,49 +4557,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-ghb-8-ui12481469</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-ghb-7-ba10002629</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-ghb-6-vo10007484</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-ghb-5-ai10809245</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-ghb-4-ui12195476</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-ghb-3-ll10018627</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-ghb-2-an10000007</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-ghb-1-in10152736</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -5145,12 +4587,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-sml-7-ct10000127</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-sml-6-op10001598</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -5169,19 +4605,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-sml-3-te10003938</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-sml-2-fa10006198</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-sml-1-2410516374</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -5236,12 +4660,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-hcb-2-ra10000214</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b70-hcb-1-ng10000210</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -5415,18 +4833,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b69-uti-2-an10002464</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b69-uti-1-1710001889</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b68-ebl-10-na10000322</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -5505,12 +4911,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b68-oil-7-on10002807</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b68-oil-6-me10002180</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -5530,18 +4930,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b68-oil-3-dy10001080</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b68-oil-2-na10007361</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b68-oil-1-ta10001348</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -5679,12 +5067,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b67-brs-8-er10000884</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b67-brs-7-re10002173</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -5709,19 +5091,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b67-brs-3-an10002463</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b67-brs-2-ow10000558</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b67-brs-1-bo10002321</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -5937,12 +5307,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b66-adv-5-8810004553</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b66-adv-4-3410012640</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -5956,12 +5320,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b66-adv-2-in10001794</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b66-adv-1-3410017056</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -6208,12 +5566,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b64-hcl-10-ty10000472</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b64-hcl-9-ab10000368</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -7041,12 +6393,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b60-wat-1-ab10000367</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b59-soc-10-ox10003706</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -7377,18 +6723,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b58-car-5-co10052040</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b58-car-4-na10000856</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b58-car-3-y210003937</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -7401,12 +6735,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b58-car-1-re10001781</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b57-foo-10-se10000097</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -7414,12 +6742,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b57-foo-9-ce11032318</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b57-foo-8-ow10000443</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -7611,19 +6933,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b56-eye-6-re10002064</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b56-eye-5-us10001732</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b56-eye-4-us10000237</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -7642,12 +6952,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b56-eye-1-an10002181</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b56-sak-10-2410310556</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -7684,12 +6988,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b56-sak-4-ne10128317</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b56-sak-3-ne10021640</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -7875,25 +7173,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b55-txa-2-us10010354</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b55-txa-1-me10013910</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b55-ems-10-op10000039</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b55-ems-9-ow10000558</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -7917,31 +7197,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b55-ems-5-ec10000058</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b55-ems-4-re10000593</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b55-ems-3-an10002463</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b55-ems-2-bo10002321</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b55-ems-1-op10000038</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -7984,12 +7240,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b54-glt-4-ru10001623</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b54-glt-3-an10000282</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -8193,12 +7443,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b53-ult-9-8310000538</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b53-ult-8-oo10009255</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -8218,18 +7462,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b53-ult-5-op10000016</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b53-ult-4-ox10071056</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b53-ult-3-op10000076</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -8313,12 +7545,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b52-scb-9-al10000000</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b52-scb-8-ld10000027</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -8337,12 +7563,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b52-scb-5-al10000000</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b52-scb-4-8810003328</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -8356,12 +7576,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b52-scb-2-ty10002061</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b52-scb-1-al10000000</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -8451,12 +7665,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b52-hqw-6-me10000022</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b52-hqw-5-me10013910</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -8523,25 +7731,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-hrg-4-ie10000155</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-hrg-3-us10000591</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-hrg-2-2310000472</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-hrg-1-ya10001192</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -8619,12 +7809,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-bdp-8-ug10069743</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-bdp-7-ne10009550</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -8637,25 +7821,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-bdp-5-rg10007662</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-bdp-4-ug10081847</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-bdp-3-cs10001735</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-bdp-2-on10000001</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -8733,12 +7899,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b51-co2-9-me10000194</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b51-co2-8-al10000040</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -8758,24 +7918,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b51-co2-5-me10005489</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b51-co2-4-te10000681</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b51-co2-3-co10052040</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b51-co2-2-re10001781</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -8811,25 +7953,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b51-pat-6-er10053851</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b51-pat-5-an10002490</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b51-pat-4-rt10012803</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b51-pat-3-im10002703</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -8871,12 +7995,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-har-6-te10000006</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-har-5-ya10001427</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -8889,19 +8007,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-har-3-od10021282</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-har-2-sa10000110</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-har-1-cs10033911</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -8943,12 +8049,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-pwd-4-us10011008</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-pwd-3-ri10012506</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -8979,31 +8079,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-bdy-8-rg10007662</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-bdy-7-rg10013770</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-bdy-6-op10014045</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-bdy-5-ug10069743</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-bdy-4-ay10000666</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -9015,43 +8091,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-bdy-2-op10011705</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b50-bdy-1-ne10000566</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b49-scp-10-ng10000149</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b49-scp-9-0010036199</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b49-scp-8-ne10000686</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b49-scp-7-us10000105</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b49-scp-6-al10000012</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -9099,19 +8145,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b49-cly-8-bo10002178</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b49-cly-7-re10000329</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b49-cly-6-nk10078053</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -9123,25 +8157,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b49-cly-4-2411116306</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b49-cly-3-2411117509</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b49-cly-2-re10002970</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b49-cly-1-us10010335</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -9273,12 +8289,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b48-fndn-9-nd10000030</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b48-fndn-8-un10000147</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -9298,12 +8308,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b48-fndn-5-wn10001263</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b48-fndn-4-in10166564</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -9411,12 +8415,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b47-wreye-6-fe11862358</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b47-wreye-5-me10009529</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -9424,12 +8422,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b47-wreye-4-so10000093</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b47-wreye-3-op10002080</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -9453,12 +8445,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b47-mlip-9-us10000618</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b47-mlip-8-ta10084255</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -9477,12 +8463,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b47-mlip-5-ty10001233</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b47-mlip-4-me10005173</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -9490,12 +8470,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b47-mlip-3-co10113391</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b47-mlip-2-nc10000224</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -9627,12 +8601,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b46-ferm-10-me10000136</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b46-ferm-9-2410310556</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -9664,12 +8632,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b46-ferm-4-ay10000499</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b46-ferm-3-nk10066101</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -9855,19 +8817,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b45-emul-2-us10008517</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b45-emul-1-us10008721</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b45-ndl-10-re10000296</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -9975,12 +8925,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b44-gelpack-2-ty10001414</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b44-gelpack-1-ty10001697</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -10029,12 +8973,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b44-wash-3-me10000194</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b44-wash-2-op10000567</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -10059,25 +8997,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b44-vitac-8-al10000202</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b44-vitac-7-al10001647</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b44-vitac-6-ha10004065</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b44-vitac-5-re10062698</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -10101,12 +9021,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b44-vitac-1-me10000022</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b43-booster-10-op10000141</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -10114,12 +9028,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b43-booster-9-no10000436</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b43-booster-7-in10007319</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -10144,12 +9052,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b43-booster-3-us10000953</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b43-booster-2-2411228057</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -10180,12 +9082,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b43-scalp-6-al10000012</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b43-scalp-5-ne10000686</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -10263,18 +9159,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b43-plumper-1-us10000618</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b42-setmist-10-me10009188</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b42-setmist-9-cs10047974</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -10312,12 +9196,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b42-setmist-2-va10007183</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b42-setmist-1-ix10001136</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -10377,12 +9255,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b42-salonhair-1-ie10000005</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b42-oilcleanse-10-fe10000072</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -10425,12 +9297,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b42-oilcleanse-3-ir10000250</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b42-oilcleanse-2-n210001147</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -10467,18 +9333,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b41-cushion-6-me10006658</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b41-cushion-5-in10166564</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b41-cushion-4-co10000281</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -10497,25 +9351,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b41-cushion-1-nd10000030</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b41-handcare-10-ha10002083</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b41-handcare-9-ha10052609</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b41-handcare-8-ug10069743</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -10534,12 +9370,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b41-handcare-5-ll10016969</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b41-handcare-4-na10030714</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -10575,12 +9405,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b41-eyeshadow-7-an10002499</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b41-eyeshadow-6-nk10077234</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -10588,18 +9412,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b41-eyeshadow-5-me10037396</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b41-eyeshadow-4-ty10000000</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b41-eyeshadow-3-ol10000285</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -10665,12 +9477,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b40-bathcare-2-ys10000012</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b40-bathcare-1-ra10000774</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -10683,19 +9489,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b40-nightcream-9-rg10000088</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b40-nightcream-8-me10000215</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b40-nightcream-7-mh10000387</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -10708,24 +9502,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b40-nightcream-4-va10006136</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b40-nightcream-1-us10009668</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b40-highlighter-10-ui12481469</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b40-highlighter-9-ui11395737</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -10744,24 +9520,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b40-highlighter-6-nk10066539</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b40-highlighter-5-vo10007484</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b40-highlighter-4-ai10809245</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b40-highlighter-3-an10000007</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -10786,12 +9544,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b39-nailcare-9-mi10000488</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b39-nailcare-8-ne10000567</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -10839,12 +9591,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b39-lipmask-10-ll10017519</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b39-lipmask-8-to10005933</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -10863,25 +9609,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b39-lipmask-5-al10000168</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b39-lipmask-4-bo10000475</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b39-lipmask-3-us10110872</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b39-lipmask-2-me10000073</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -10917,12 +9645,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b39-fragrance-6-ll10017362</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b39-fragrance-5-rt10018712</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -10936,18 +9658,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b39-fragrance-3-ur10000167</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b39-fragrance-2-ri10052703</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b39-fragrance-1-va10000676</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11019,18 +9729,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b38-blush-9-an10000003</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b38-blush-8-va10002311</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b38-blush-7-us10011967</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -11055,12 +9753,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b38-blush-1-ll10018627</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b38-best-10-8810000093</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -11073,19 +9765,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b38-best-7-er10000717</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b38-best-4-me10006048</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b38-best-3-ty10001223</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11127,19 +9807,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b37-keratin-4-ru10000567</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b37-keratin-3-en10000007</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b37-keratin-2-cs10033681</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11175,31 +9843,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b37-prime-6-ay10000014</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b37-prime-5-ba10000072</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b37-prime-3-va10001416</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b37-prime-2-me10004331</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b37-prime-1-no10000018</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11290,12 +9940,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b36-bodycoffret-6-8810005126</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b36-bodycoffret-5-da10000425</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11415,12 +10059,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b36-white-1-me10013910</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b35-hairoil-10-te10148009</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -11434,12 +10072,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b35-hairoil-8-2411062854</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b35-hairoil-7-re10001189</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11475,37 +10107,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b35-hairoil-1-sa10000110</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b35-powder-10-ol10000652</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b35-powder-9-ui12217803</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b35-powder-8-op10009958</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b35-powder-7-na10003763</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b35-powder-6-nk10072586</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11530,12 +10138,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b35-powder-2-in10004070</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b35-powder-1-va10004004</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11571,19 +10173,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b35-coffret-4-va10010904</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b35-coffret-3-8810007488</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b35-coffret-2-ea10006367</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11638,18 +10228,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b34-cica-3-oh10000195</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b34-cica-2-op10000025</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b34-cica-1-ay10000116</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11715,18 +10293,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b34-hot-7-ta10003816</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b34-hot-6-ir10013398</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b34-hot-5-bo10000074</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -11739,19 +10305,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b34-hot-3-ng10000210</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b34-hot-2-ug10137230</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b34-hot-1-ra10000214</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11775,19 +10329,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b33-bts-6-2410800392</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b33-bts-2-c712451572</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b33-bts-1-ys10000012</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11805,12 +10347,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b33-eye-8-an10010790</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b33-eye-7-nk10006389</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -11823,19 +10359,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b33-eye-4-fe11862358</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b33-eye-2-8810000061</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b33-eye-1-me10014729</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11848,12 +10372,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b33-hmk-9-ms10001439</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b33-hmk-7-as10000438</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11872,12 +10390,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b33-hmk-3-sa10000040</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b33-hmk-2-od10021282</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -11973,19 +10485,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b32-cc-5-co10115273</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b32-cc-4-va10003345</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b32-cc-3-me10006072</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -12009,25 +10509,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b32-adv-9-ge10008576</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b32-adv-8-3410006033</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b32-adv-7-8810004553</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b32-adv-6-re10001258</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -12040,12 +10522,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b32-adv-4-8810004537</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b32-adv-3-8810009100</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -12153,12 +10629,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b31-mb-3-do10000450</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b31-mb-2-2410113914</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -12213,12 +10683,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b31-glt-3-gn10000690</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b31-glt-2-rm10000089</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -12232,12 +10696,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b30-ptc-9-er10044367</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b30-ptc-8-ap10001267</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -12262,12 +10720,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b30-ptc-4-im10002703</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b30-ptc-3-do10000229</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -12561,12 +11013,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b28-shd-6-os10000791</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b28-shd-5-na10000413</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -12580,12 +11026,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b28-shd-2-2410075258</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b28-shd-1-st10000058</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -12628,12 +11068,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b28-ssb-4-ba10046997</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b28-ssb-2-ne10009550</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -12747,12 +11181,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b27-nck-1-nk10083834</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b27-nol-10-ro10000933</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -12825,12 +11253,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b27-stk-2-al10000002</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b27-stk-1-ry10001752</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -12856,12 +11278,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b26-frg-5-ty10000000</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b26-frg-4-me10001708</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -12934,12 +11350,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b26-ibm-1-cs10006053</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b26-hsr-10-rt10035797</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -13071,25 +11481,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b25-hst-10-fe12001408</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b25-hst-9-ui11939359</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b25-hst-8-cs10000387</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b25-hst-7-op10000024</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -13102,42 +11494,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b25-hst-5-ag10097974</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b25-hst-3-in10008515</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b25-hst-1-me10005578</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b24-tbm-10-ty10001233</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b24-tbm-8-op10000138</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b24-tbm-7-nc10000224</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b24-tbm-6-wn10001450</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -13156,12 +11512,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b24-tbm-3-ng10002896</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b24-tbm-2-ll10015399</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -13191,31 +11541,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b24-cbn-5-me10000000</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b24-cbn-4-te10000681</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b24-cbn-2-co10052040</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b24-hpv-10-le10000003</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b24-hpv-9-rg10013770</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -13269,12 +11595,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b23-stk-8-ia10000211</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b23-stk-7-op10000347</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -13293,12 +11613,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b23-stk-1-wn10000798</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b23-scb-8-al10000483</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -13306,12 +11620,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b23-scb-4-y210052025</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b23-scb-3-sh10000096</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -13383,18 +11691,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b22-gft-9-ll10012650</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b22-gft-8-ll10018419</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b22-gft-7-le10008995</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -13402,12 +11698,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b22-gft-6-le10024901</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b22-gft-5-al10000000</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -13450,18 +11740,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b22-oil-2-ll10019023</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b22-plt-10-nk10077234</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b22-plt-6-2411241913</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -13605,12 +11883,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b20-scp-8-fa10006198</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b20-scp-6-cj10008358</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -13618,12 +11890,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b20-scp-4-nk10037927</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b20-glw-10-ju10002073</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -13642,12 +11908,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b20-glw-3-an10000007</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b20-tnt-10-nd10000052</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -13689,12 +11949,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b20-tnt-1-2411310814</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b19-mst-10-cs10033911</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -13708,18 +11962,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b19-mst-5-na10033228</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b19-mst-3-ox10000392</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b19-mst-2-ll10017362</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -13785,19 +12027,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b19-plp-8-nd10000119</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b19-plp-6-cy10031109</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b19-plp-5-ns10000022</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -13911,12 +12141,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b18-prm-9-va10005517</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b18-prm-7-2410675426</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -13953,12 +12177,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b17-eyb-8-em10000286</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b17-eyb-7-vo10004541</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -13978,12 +12196,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b17-eyb-4-na10016085</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b17-eyb-2-fe13502846</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -14097,31 +12309,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b17-nal-1-al10000049</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b16-gft-10-ty10002009</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b16-gft-8-ng10003454</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b16-gft-7-on10000023</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b16-gft-4-rt10023625</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -14151,18 +12345,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b16-uvc-7-ay10000014</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b16-uvc-6-me10000366</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b16-uvc-5-2411254138</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -14182,12 +12364,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b16-eye-10-ty10000000</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b16-eye-8-an10000211</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -14283,12 +12459,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b15-hnd-1-le10003229</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b14-hsp-10-us10000337</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -14356,12 +12526,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b14-bcr-6-ta10000253</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b14-bcr-5-oh10000003</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -14607,12 +12771,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b12-hbm-8-hi10001146</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b12-hbm-7-op10050423</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -14655,12 +12813,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b12-ccl-10-2410637641</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b12-ccl-9-ol10000097</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -14697,25 +12849,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b12-ccl-3-me10000532</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b12-ccl-2-le10002339</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b11-mlk-10-ed10000265</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b11-mlk-8-ta10000402</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -14811,12 +12945,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b11-mrn-10-op10010057</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b11-mrn-8-3410000518</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -14883,12 +13011,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b10-csh-6-in10166564</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b10-csh-5-al10000000</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -14908,12 +13030,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b10-csh-2-st10002788</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b10-csh-1-ir10000184</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -15045,12 +13161,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b9-slp-1-op10000598</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b9-ftc-10-2410208445</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -15094,12 +13204,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b9-ftc-3-0710001377</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b9-ftc-2-ug10000350</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -15189,24 +13293,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b8-lsh-3-ne10002071</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b8-lsh-2-ne10000005</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b8-lsh-1-1810000125</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b8-bwo-10-rg10000210</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -15262,12 +13348,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b8-bwo-1-fe12008547</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b8-chk-10-an10000007</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -15363,12 +13443,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b7-sclp-2-ya10001192</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b7-sclp-1-op10000000</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -15418,12 +13492,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b7-hdev-3-bo10002527</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b7-hdev-1-re10000005</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -15495,18 +13563,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b6-dev-4-bo10002321</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b6-dev-3-on10002147</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b6-dev-2-in10003505</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -15537,19 +13593,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b6-tone-7-ba10000072</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b6-boost-10-2110000192</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b6-boost-9-st10000058</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -15669,12 +13713,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b5-eye-8-ay10000033</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b5-eye-7-co10079136</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -15688,12 +13726,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b5-eye-5-nk10074059</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b5-eye-1-me10014729</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -15753,19 +13785,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b4-cleansing-1-ra10000214</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b4-mist-10-ba10000544</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b4-mist-9-ix10001136</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -15795,19 +13815,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b4-mist-1-ns10000013</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter3-calendar-1</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter3-calendar-2</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -15873,18 +13881,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter3-glitter-3</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter3-glitter-4</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter3-glitter-5</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -15897,25 +13893,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter3-glitter-7</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter3-glitter-8</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter3-glitter-9</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter3-glitter-10</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -15928,12 +13906,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter3-bath-2</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter3-bath-3</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -15952,18 +13924,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter3-bath-6</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter3-bath-7</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter3-bath-8</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -15993,31 +13953,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter2-hand-3</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter2-hand-4</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter2-hand-5</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter2-hand-6</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter2-hand-7</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -16041,19 +13983,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter2-lip-1</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter2-lip-2</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter2-lip-3</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -16096,12 +14026,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter2-lip-10</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter2-hair-1</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -16179,12 +14103,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-coffret-4</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-coffret-5</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -16210,12 +14128,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-coffret-9</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-moisture-1</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -16263,19 +14175,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-base-1</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-base-3</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-base-4</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -17673,24 +15573,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/raku-trend-2026-azelaic-3</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/raku-trend-2026-azelaic-5</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/raku-trend-2026-azelaic-6</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/raku-trend-2026-azelaic-7</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -17967,24 +15849,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/raku-trend-2026-scalp_serum-2</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/raku-trend-2026-scalp_serum-3</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/raku-trend-2026-scalp_serum-4</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/raku-trend-2026-scalp_serum-5</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -17998,12 +15862,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/raku-trend-2026-scalp_serum-7</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/raku-trend-2026-niacinamide-1</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -18028,12 +15886,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/raku-trend-2026-niacinamide-8</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/raku-trend-2026-niacinamide-9</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -18099,42 +15951,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b16-fdn-1-10011812</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-pwd-1-va10004004</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-pwd-2-ep10000079</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-pwd-3-me10002249</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-pwd-4-ry10001882</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-pwd-5-nk10072586</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-pwd-6-op10009958</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -18159,37 +15975,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-pwd-10-us10011008</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-prm-1-ay10000014</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-prm-2-me10006072</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-prm-3-ry10002547</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-prm-4-va10005517</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-prm-5-ba10000072</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -18201,19 +15987,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-prm-7-va10001416</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-prm-8-ui12040129</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-prm-9-ne10004224</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -18232,12 +16006,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-eyl-2-ne10000005</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b79-eyl-3-fa10008937</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -18285,12 +16053,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b80-plp-1-us10000618</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b80-plp-2-ri10010315</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -18315,31 +16077,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b80-plp-6-ns10000022</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b80-plp-7-im10001719</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b80-plp-8-nd10000119</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b80-plp-9-bo10000022</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b80-plp-10-me10000073</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -18352,12 +16090,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b80-msk-2-ma10000015</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b80-msk-3-re10000026</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -18471,31 +16203,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-hlg-2-an10000007</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-hlg-3-ll10018627</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-hlg-4-no10000045</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-hlg-5-ui11395737</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-hlg-6-ui12481469</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -18531,12 +16239,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-hst-2-op10000024</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-hst-3-te10000178</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -18544,12 +16246,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-hst-4-ui11939359</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-hst-5-ab10006365</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -18585,43 +16281,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-prm-1-me10006072</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-prm-2-in10001188</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-prm-3-va10005517</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-prm-4-ri10000014</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-prm-5-va10001416</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-prm-6-no10000018</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b81-prm-7-ay10000014</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -18645,19 +16311,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b82-eye-1-os10011054</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b82-eye-2-wn10000798</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b82-eye-3-rm10000085</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -18694,12 +16348,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b82-eye-9-ag10086966</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b82-eye-10-gn10000690</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -18777,12 +16425,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b82-brw-3-ro10045594</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b82-brw-4-fe13502846</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -18820,12 +16462,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b82-brw-10-nd10000120</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b83-oil-1-bo10000026</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19011,24 +16647,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-balm-2-yo10201367</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-balm-3-ri10003740</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-balm-4-ms10000922</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-balm-5-ta10223868</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -19059,36 +16677,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-balm-10-wa10001302</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-emul-1-us10008721</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-emul-2-0410001229</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-emul-3-cs10047965</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-emul-4-ha10096236</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-emul-5-ex10014685</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -19113,12 +16701,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-emul-9-va10006136</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-emul-10-al10000381</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -19126,18 +16708,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-lip-1-nc10000224</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-lip-2-2411310814</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-lip-3-ui12481467</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19167,12 +16737,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-lip-8-2411179857</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b84-lip-9-us10000618</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -19185,37 +16749,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b85-clean-1-bo10000017</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b85-clean-2-fe10000405</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b85-clean-3-op10000567</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b85-clean-4-ha10089839</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b85-clean-5-me10000194</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b85-clean-6-fe10078451</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19251,12 +16791,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b85-lip-2-us10000618</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b85-lip-3-ll10015399</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -19269,25 +16803,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b85-lip-5-cs10039785</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b85-lip-6-2410981646</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b85-lip-7-ui12481467</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b85-lip-8-ty10001233</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19318,12 +16834,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-winter-b85-body-3-ay10000666</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-winter-b85-body-4-ug10075401</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19365,25 +16875,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn-2026-lip-1-2411310814</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn-2026-lip-2-ia10000418</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn-2026-lip-3-op10000138</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn-2026-lip-4-cs10001118</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19401,25 +16893,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn-2026-lip-7-ui12481467</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn-2026-lip-8-2411179857</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn-2026-lip-9-rt10024155</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn-2026-lip-10-ty10001233</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19438,12 +16912,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn-2026-chk-3-ue10000007</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn-2026-chk-4-2410139349</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19545,24 +17013,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-eye-1-ol10000285</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-eye-2-me10003299</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-eye-3-nk10069844</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-eye-4-me10004315</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -19575,55 +17025,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-eye-6-an10000211</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-eye-7-ia10000543</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-eye-8-an10002499</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-eye-9-2210000327</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-eye-10-nk10077234</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-base-1-va10001416</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-base-2-no10000018</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-base-3-me10006072</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-base-4-ir10000184</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19665,19 +17073,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-acc-1-on10003526</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-acc-2-me10006878</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-acc-3-ui11312777</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19701,49 +17097,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-acc-7-nc10000243</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-acc-8-vo10004541</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-acc-9-do10000450</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn2-2026-acc-10-op10003095</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-hl-1-ll10018627</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-hl-2-in10152736</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-hl-3-no10000045</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-hl-4-ui11395737</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19761,18 +17115,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-hl-7-an10000007</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-hl-8-cs10000299</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-hl-9-me10000669</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -19780,12 +17122,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-hl-10-vo10007484</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-frg-1-8810004776</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19809,19 +17145,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-frg-5-te10013350</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-frg-6-ne10000881</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-frg-7-me10001708</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19851,12 +17175,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-msk-2-al10001951</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-msk-3-re10001113</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -19881,19 +17199,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-msk-7-em10000873</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-msk-8-al10000584</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn3-2026-msk-9-ma10000005</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19905,25 +17211,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-hnd-1-le10003229</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-hnd-2-va10004854</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-hnd-3-ri10005156</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-hnd-4-na10030714</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19941,43 +17229,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-hnd-7-ha10052609</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-hnd-8-al10000013</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-hnd-9-rt10035797</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-hnd-10-ll10012650</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-har-1-sa10000110</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-har-2-op10000246</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-har-3-od10021282</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -19989,79 +17241,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-har-5-ya10001427</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-har-6-et10001588</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-har-7-ie10000003</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-har-8-ne10091639</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-har-9-re10001189</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-har-10-sa10000040</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-lpc-1-er10000019</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-lpc-2-on10000136</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-lpc-3-al10000168</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-lpc-4-me10000073</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-lpc-5-ns10000022</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-lpc-6-us10110872</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-lpc-7-bo10000475</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20073,19 +17253,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-lpc-9-ll10017775</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn4-2026-lpc-10-2310004895</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-cln-1-ra10000214</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20103,79 +17271,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-cln-4-ir10000252</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-cln-5-op10009421</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-cln-6-op10000050</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-cln-7-op10000909</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-cln-8-ku10000478</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-cln-9-3410000518</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-cln-10-bo10000009</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-bst-1-us10008517</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-bst-2-bo10000519</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-bst-3-2411228057</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-bst-4-me10000143</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-bst-5-al10001390</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-bst-6-do10000627</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20199,43 +17301,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-bst-10-no10000436</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-bth-1-ys10000012</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-bth-2-rt10016361</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-bth-3-ra10000774</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-bth-4-lt10000002</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-bth-5-nd10013828</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn5-2026-bth-6-ha10006534</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20265,49 +17337,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-eyc-1-me10014729</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-eyc-2-me10000946</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-eyc-3-8810000093</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-eyc-4-fe11862358</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-eyc-5-ns10000046</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-eyc-6-nk10012143</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-eyc-7-ir10000546</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-eyc-8-ms10000922</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20325,12 +17361,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-scp-1-al10000000</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-scp-2-ya10001192</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -20343,19 +17373,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-scp-4-fa10006198</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-scp-5-ie10000155</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-scp-6-op10001599</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20373,19 +17391,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-scp-9-on10000055</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-scp-10-yo10565439</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-scb-1-on10000001</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20403,12 +17409,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-scb-4-ui13053569</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-scb-5-nk10054130</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -20416,12 +17416,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-scb-6-et10064738</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-scb-7-0710001377</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20439,31 +17433,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn6-2026-scb-10-ne10009550</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-vtc-1-th10000000</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-vtc-2-me10000022</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-vtc-3-re10000850</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-vtc-4-bo10000244</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20493,12 +17463,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-vtc-9-cs10015633</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-vtc-10-ue10000165</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -20506,42 +17470,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-stg-1-st10002735</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-stg-2-va10004004</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-stg-3-ns10000013</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-stg-4-me10002249</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-stg-5-nk10085440</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-stg-6-na10003763</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-stg-7-ui12217812</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20559,12 +17487,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-stg-10-ry10001882</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-slp-1-va10006452</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -20572,12 +17494,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-slp-2-rd10001355</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn7-2026-slp-3-me10005587</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20625,12 +17541,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-clm-1-gn10001185</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-clm-2-ay10000116</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -20655,12 +17565,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-clm-6-op10000371</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-clm-7-al10000040</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -20673,19 +17577,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-clm-9-yo10201367</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-clm-10-kk10003121</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-cnc-1-me10000532</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20709,12 +17601,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-cnc-5-2410637641</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-cnc-6-en10000377</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -20722,18 +17608,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-cnc-7-ui11463001</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-cnc-8-do10000660</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-cnc-9-me10000316</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20751,19 +17625,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-tnt-2-ri10012437</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-tnt-3-2410139349</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-tnt-4-an10000007</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20787,12 +17649,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-tnt-8-ui12195476</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-tnt-9-op10004684</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -20800,18 +17656,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn8-2026-tnt-10-me10000300</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-hrs-1-me10005578</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-hrs-2-in10008515</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20853,19 +17697,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-hrs-9-3310000011</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-hrs-10-ne10154947</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-sgl-1-an10002499</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -20907,12 +17739,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-sgl-8-gn10000690</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-sgl-9-an10000015</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -20925,48 +17751,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-lsh-1-1810000125</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-lsh-2-fa10008937</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-lsh-3-rt10000341</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-lsh-4-me10009419</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-lsh-5-ui11395739</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-lsh-6-2410113914</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-lsh-7-1810002372</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-lsh-8-0210003776</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -20974,24 +17758,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-lsh-9-op10003504</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn9-2026-lsh-10-ne10002071</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn10-2026-blm-1-al10000002</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn10-2026-blm-2-ry10001752</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -21057,25 +17823,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn10-2026-sct-3-va10000676</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn10-2026-sct-4-mo11920962</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn10-2026-sct-5-8810004776</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn10-2026-sct-6-ll10019075</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -21117,12 +17865,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn10-2026-nlo-3-ru10008068</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn10-2026-nlo-4-ee10005508</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -21141,43 +17883,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn10-2026-nlo-7-na10030714</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn10-2026-nlo-8-ri10005156</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn10-2026-nlo-9-2410569847</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn10-2026-nlo-10-fe10026619</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-lpo-1-ns10000022</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-lpo-2-us10000618</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-lpo-3-ri10010315</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -21195,18 +17901,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-lpo-6-an10000176</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-lpo-7-bo10000022</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-lpo-8-2411179857</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -21214,12 +17908,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-lpo-9-al10000002</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-lpo-10-ui12075527</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -21255,12 +17943,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-wms-6-ma10000015</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-wms-7-co10000016</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -21279,43 +17961,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-wms-10-op10000875</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-hmk-1-ui12123640</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-hmk-2-od10021282</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-hmk-3-ya10001230</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-hmk-4-il10000009</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-hmk-5-hi10001296</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-hmk-6-sa10000040</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -21334,12 +17980,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-hmk-9-as10000438</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn11-2026-hmk-10-bo10002193</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -21375,12 +18015,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn12-2026-bdm-6-nk10035566</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn12-2026-bdm-7-re10000120</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -21388,18 +18022,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn12-2026-bdm-8-cs10037199</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn12-2026-bdm-9-op10011705</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn12-2026-bdm-10-pp10002303</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -21453,12 +18075,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn12-2026-rmv-9-op10009421</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn12-2026-rmv-10-in10138037</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -21472,12 +18088,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn12-2026-bdw-2-un10000904</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn12-2026-bdw-3-rg10000210</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -21526,24 +18136,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn13-2026-hnd-1-bo10000000</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn13-2026-hnd-2-op10009950</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn13-2026-hnd-3-ap10000423</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn13-2026-hnd-4-en10002895</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -21765,19 +18357,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn14-2026-bst-1-ir10000557</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn14-2026-bst-2-me10000396</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn14-2026-bst-3-al10001364</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -21802,18 +18382,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn14-2026-bst-7-te10000022</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn14-2026-bst-8-ka10000048</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn14-2026-bst-9-ra10000169</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -21885,12 +18453,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn15-2026-eye-1-ir10000546</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn15-2026-eye-2-re10005032</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -21951,12 +18513,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn15-2026-oil-2-on10002781</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn15-2026-oil-3-ya10002830</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -21987,12 +18543,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn15-2026-oil-8-rd10001512</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn15-2026-oil-9-on10002807</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -22012,18 +18562,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn15-2026-cca-2-re10000002</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn15-2026-cca-3-gn10001510</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn15-2026-cca-4-ow10000005</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -22227,12 +18765,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-gen-us10008517</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-gen-ne10009047</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -22252,12 +18784,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-gen-ii10003011</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-gen-8810000061</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -22323,12 +18849,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-gen-mh10000279</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-gen-2411082211</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -22359,12 +18879,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-gen-me10002143</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-gen-le10002675</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -22372,18 +18886,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-gen-nc10000079</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-gen-ri10012437</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-gen-rm10000077</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -22420,18 +18922,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-gen-ch10224288</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-gen-bo10000519</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-gen-ri10010455</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -22480,12 +18970,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-gen-me10009812</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-gen-me10000136</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -22677,12 +19161,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn17-2026-msg-1-en10000268</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn17-2026-msg-2-re10071343</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
@@ -22816,12 +19294,6 @@
   </url>
   <url>
     <loc>https://qualia-navi.vercel.app/articles/art-autumn17-2026-fot-4-re10016461</loc>
-    <lastmod>2026-12-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/articles/art-autumn17-2026-fot-5-0710001377</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>

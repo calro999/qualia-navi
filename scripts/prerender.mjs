@@ -513,6 +513,20 @@ function writeRouteFiles(routeParts, html) {
   }
 }
 
+// [2026-12-10] 順位8-20位ページへの内部リンク（linkBoost.json: 送信元パス -> リンク先一覧）
+let linkBoostMap = {};
+try {
+  linkBoostMap = JSON.parse(fs.readFileSync(path.join(projectRoot, 'src', 'data', 'linkBoost.json'), 'utf8'));
+} catch (e) {
+  console.warn('linkBoost.json not loaded:', e.message);
+}
+function buildLinkBoostHtml(pagePath) {
+  const items = linkBoostMap[pagePath];
+  if (!items || items.length === 0) return '';
+  const lis = items.map(i => '<li style="margin-bottom:6px;"><a href="' + i.href + '" style="color:#be123c;font-weight:700;text-decoration:none;">' + escapeHtml(i.title) + '</a></li>').join('');
+  return '<section style="margin-top:32px;background:#fff7ed;border:1px solid #fed7aa;border-radius:16px;padding:20px;"><h2 style="font-size:1.05rem;font-weight:800;color:#0f172a;margin:0 0 12px 0;">あわせて読みたい注目ページ</h2><ul style="margin:0;padding-left:18px;line-height:1.8;">' + lis + '</ul></section>';
+}
+
 // Build category map for rich internal linking
 const categoryMap = new Map();
 articles.forEach((art) => {
@@ -688,6 +702,7 @@ articles.forEach((art, index) => {
           </div>
           ${faqHtml}
           ${(art.category === 'device' && articleId !== 'art-face-pointer-7th-corefit') ? facePointerLinkHtml : ''}
+          ${buildLinkBoostHtml('/articles/' + articleId)}
           ${related.length ? `
           <section style="margin-top:40px;border-top:1px solid #f1f5f9;padding-top:28px;">
             <h3 style="font-size:1.25rem;margin:0 0 16px 0;color:#0f172a;font-weight:800;">✨ 関連おすすめコスメ</h3>
@@ -797,6 +812,7 @@ comparisons.forEach((comp) => {
         <div class="comparison-body" style="line-height:1.85;color:#334155;">
           ${parsedBody}
         </div>
+        ${buildLinkBoostHtml('/comparisons/' + comp.id)}
       </article>
     </div>
   `;
@@ -826,7 +842,6 @@ comparisons.forEach((comp) => {
 
   const customHtml = buildHtmlPage({ title, description, canonicalUrl, image, jsonLd, bodyHtml });
   writeRouteFiles(['comparisons', comp.id], customHtml);
-  writeRouteFiles(['compare', comp.id], customHtml);
   prerenderedCount++;
 });
 
@@ -877,6 +892,7 @@ blogs.forEach((blog) => {
           ${parsedBody}
         </div>
         ${(/美顔器|美容家電|EMS|スチーマー|ウォーターピーリング|マッサージガン|リフトブラシ|電気バリブラシ|ヘッドスパ|ドライヤー|ヘアアイロン|ヒートブラシ|超音波アイロン/.test(`${blog.title || ''} ${blog.subtitle || ''}`) && !['feat-face-pointer-7th-furusato-2026', 'feat-furusato-tax-beauty', 'feat-furusato-tax-beauty-20'].includes(blog.id)) ? facePointerLinkHtml : ''}
+        ${buildLinkBoostHtml('/features/' + blog.id)}
       </article>
     </div>
   `;
@@ -920,14 +936,7 @@ blogs.forEach((blog) => {
 
   const customHtml = buildHtmlPage({ title, description, canonicalUrl, image, jsonLd, bodyHtml });
   writeRouteFiles(['features', blog.id], customHtml);
-  writeRouteFiles(['blogs', blog.id], customHtml);
-  writeRouteFiles(['blog', blog.id], customHtml);
-
-  if (blog.slug && blog.slug !== blog.id) {
-    writeRouteFiles(['features', blog.slug], customHtml);
-    writeRouteFiles(['blogs', blog.slug], customHtml);
-    writeRouteFiles(['blog', blog.slug], customHtml);
-  }
+  // [2026-12-10] blogs/blog/slug形式のエイリアス書き出しを停止（vercel.jsonの301で正規URLへ寄せる）
 
   // 特集エイリアスマッピング（Yahooアフィリ指示ファイル記載の別名スラッグ対応）
   const FEATURE_ALIASES = {
@@ -944,12 +953,7 @@ blogs.forEach((blog) => {
     'feat-winter-hydrating-tone-up-cc-serum-bb-cream-2026': ['feat-winter-hydrating-tone-up-cc-serum-bb-2026', 'winter-hydrating-tone-up-cc-serum-bb-2026']
   };
 
-  const aliases = FEATURE_ALIASES[blog.id] || [];
-  aliases.forEach(aliasSlug => {
-    writeRouteFiles(['features', aliasSlug], customHtml);
-    writeRouteFiles(['blogs', aliasSlug], customHtml);
-    writeRouteFiles(['blog', aliasSlug], customHtml);
-  });
+  // [2026-12-10] FEATURE_ALIASES のエイリアス書き出しを停止（301は vercel.json 側）
 
   prerenderedCount++;
 });
@@ -964,7 +968,6 @@ const featuresIndexHtml = buildHtmlPage({
   bodyHtml: `<main style="max-width:1000px;margin:0 auto;padding:24px;"><h1>コスメ・美容 特集記事一覧</h1><ul>${blogs.map(b => `<li><a href="/features/${b.id}">${escapeHtml(b.title)}</a></li>`).join('')}</ul></main>`
 });
 writeRouteFiles(['features'], featuresIndexHtml);
-writeRouteFiles(['blogs'], featuresIndexHtml);
 
 const comparisonsIndexHtml = buildHtmlPage({
   title: `人気コスメVS比較記事一覧（全${comparisons.length}件） | Qualia Navi`,
@@ -975,7 +978,6 @@ const comparisonsIndexHtml = buildHtmlPage({
   bodyHtml: `<main style="max-width:1000px;margin:0 auto;padding:24px;"><h1>人気コスメVS対決・徹底比較記事一覧</h1><ul>${comparisons.map(c => `<li><a href="/comparisons/${c.id}">${escapeHtml(c.title)}</a></li>`).join('')}</ul></main>`
 });
 writeRouteFiles(['comparisons'], comparisonsIndexHtml);
-writeRouteFiles(['compare'], comparisonsIndexHtml);
 
 // 4.1. サイトマップ（/sitemap）のプリレンダリング
 const sitemapHtml = buildHtmlPage({

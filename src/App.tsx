@@ -458,6 +458,11 @@ export default function App() {
                     サイトマップ・全記事インデックス
                   </button>
                 </li>
+                <li>
+                  <a href="https://www.instagram.com/qualia_navi/" target="_blank" rel="noopener noreferrer" className="hover:text-rose-400 transition cursor-pointer">
+                    Instagram @qualia_navi
+                  </a>
+                </li>
               </ul>
             </div>
           </div>

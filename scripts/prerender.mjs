@@ -358,6 +358,23 @@ const prBannerHtml = `
   </div>
 `;
 
+// 全ページ共通フッター（Instagram導線）
+const instagramFooterHtml = `
+  <footer style="max-width:896px;margin:24px auto 0;padding:16px;text-align:center;font-size:0.85rem;color:#475569;">
+    <a href="https://www.instagram.com/qualia_navi/" target="_blank" rel="noopener noreferrer" style="color:#be123c;font-weight:700;text-decoration:underline;">Instagram @qualia_navi をフォローする</a>
+    <span style="display:block;margin-top:6px;font-size:0.75rem;color:#94a3b8;">コスメ比較・美容家電の最新特集をInstagramでも配信しています。</span>
+  </footer>
+`;
+
+// 美顔器・美容家電カテゴリ向け FACE POiNTER特集への内部リンクブロック
+const facePointerLinkHtml = `
+  <section style="background:#fff1f2;border:1px solid #fecdd3;border-radius:16px;padding:20px;margin-top:32px;">
+    <h2 style="font-size:1.1rem;font-weight:800;color:#0f172a;margin:0 0 8px 0;">美顔器選びで迷ったら｜ふるさと納税で選べる美顔器もチェック</h2>
+    <p style="font-size:0.9rem;color:#475569;line-height:1.7;margin:0 0 12px 0;">電源不要のペン型美顔器「The FACE POiNTER 7th（ポスポス）」は、東京都大田区のふるさと納税返礼品としても選べます（自己負担2,000円は控除上限の範囲内なら）。</p>
+    <a href="/features/feat-face-pointer-7th-furusato-2026" style="color:#be123c;font-weight:700;text-decoration:underline;">FACE POiNTER 7th特集を見る →</a>
+  </section>
+`;
+
 // 価格比較ボックスHTML生成関数（Yahooアフィリ登録時のみYahoo表示、Amazon・楽天は常時表示）
 function buildThreeMallPriceBoxHtml(item, checkDate = '2026年11月調査') {
   const rawTitle = item.productName || item.title || 'コスメ';
@@ -482,7 +499,7 @@ function buildHtmlPage({ title, description, canonicalUrl, image, jsonLd, bodyHt
       <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
       </head>
     `)
-    .replace(/<div id="root">([\s\S]*?)<\/div>/, `<div id="root">${bodyHtml}</div>`);
+    .replace(/<div id="root">([\s\S]*?)<\/div>/, `<div id="root">${bodyHtml}${instagramFooterHtml}</div>`);
 }
 
 function writeRouteFiles(routeParts, html) {
@@ -670,6 +687,7 @@ articles.forEach((art, index) => {
             ${parsedBody}
           </div>
           ${faqHtml}
+          ${(art.category === 'device' && articleId !== 'art-face-pointer-7th-corefit') ? facePointerLinkHtml : ''}
           ${related.length ? `
           <section style="margin-top:40px;border-top:1px solid #f1f5f9;padding-top:28px;">
             <h3 style="font-size:1.25rem;margin:0 0 16px 0;color:#0f172a;font-weight:800;">✨ 関連おすすめコスメ</h3>
@@ -858,6 +876,7 @@ blogs.forEach((blog) => {
         <div class="blog-body" style="line-height:1.85;color:#334155;">
           ${parsedBody}
         </div>
+        ${(/美顔器|美容家電|EMS|スチーマー|ウォーターピーリング|マッサージガン|リフトブラシ|電気バリブラシ|ヘッドスパ|ドライヤー|ヘアアイロン|ヒートブラシ|超音波アイロン/.test(`${blog.title || ''} ${blog.subtitle || ''}`) && !['feat-face-pointer-7th-furusato-2026', 'feat-furusato-tax-beauty', 'feat-furusato-tax-beauty-20'].includes(blog.id)) ? facePointerLinkHtml : ''}
       </article>
     </div>
   `;
@@ -1131,6 +1150,15 @@ const topBodyHtml = `
       </nav>
     </header>
     <main style="max-width:1100px;margin:0 auto;">
+      <section style="background:#fff1f2;border:2px solid #fda4af;border-radius:20px;padding:28px;margin-bottom:32px;">
+        <p style="display:inline-block;background:#e11d48;color:#fff;font-size:0.75rem;font-weight:800;padding:3px 10px;border-radius:9999px;margin:0 0 10px;">2026年12月31日まで</p>
+        <h2 style="font-size:1.35rem;font-weight:800;color:#be123c;margin:0 0 12px;">ふるさと納税で美容品｜高単価美容家電の選び方</h2>
+        <p style="color:#475569;font-size:0.95rem;line-height:1.7;margin:0 0 16px;">通常26,800円のペン型美顔器「The FACE POiNTER 7th（ポスポス）」など、ふるさと納税の返礼品で選べる美容品・美容家電を徹底解説します（自己負担2,000円は控除上限の範囲内なら）。</p>
+        <p style="margin:0;display:flex;gap:12px;flex-wrap:wrap;">
+          <a href="/features/feat-face-pointer-7th-furusato-2026" style="display:inline-block;background:#e11d48;color:#fff;font-weight:800;font-size:0.9rem;padding:10px 18px;border-radius:9999px;text-decoration:none;">FACE POiNTER 7th特集を見る →</a>
+          <a href="/features/feat-furusato-tax-beauty" style="display:inline-block;background:#fff;color:#be123c;font-weight:800;font-size:0.9rem;padding:10px 18px;border-radius:9999px;text-decoration:none;border:1px solid #fda4af;">ふるさと納税で美容品を見る →</a>
+        </p>
+      </section>
       <section style="background:#fff;border:1px solid #ffe4e6;border-radius:20px;padding:28px;margin-bottom:32px;">
         <h2 style="font-size:1.35rem;font-weight:800;color:#be123c;margin:0 0 20px;">注目コスメ検証レビュー</h2>
         <div style="display:grid;grid-template-columns:repeat(auto-fill, minmax(300px, 1fr));gap:16px;">

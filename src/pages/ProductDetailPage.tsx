@@ -803,6 +803,14 @@ export function ProductDetailPage({ articleId, articles, onNavigate }: ProductDe
           )}
 
           {/* あなたにおすすめの次の一手（回遊・直帰防止） */}
+          {article.category === 'device' && article.id !== 'art-face-pointer-7th-corefit' && (
+            <div className="mt-6 bg-rose-50 border border-rose-200 rounded-2xl p-5">
+              <p className="text-sm font-extrabold text-slate-900 mb-1">美顔器選びで迷ったら｜ふるさと納税で選べる美顔器もチェック</p>
+              <p className="text-xs text-slate-600 mb-3">電源不要のペン型美顔器「The FACE POiNTER 7th（ポスポス）」は、東京都大田区のふるさと納税返礼品としても選べます（自己負担2,000円は控除上限の範囲内なら）。</p>
+              <button onClick={() => onNavigate('/features/feat-face-pointer-7th-furusato-2026')} className="inline-flex px-4 py-2 rounded-full bg-rose-600 hover:bg-rose-700 text-white text-xs font-bold cursor-pointer">FACE POiNTER 7th特集を見る →</button>
+            </div>
+          )}
+
           <NextActionGuide currentCategory={article.category} onNavigate={onNavigate} />
 
           {/* 薬機法・景品表示法・広告ガイドライン遵守のコンプライアンス開示 */}

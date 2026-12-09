@@ -6,6 +6,26 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/articles/art-micro-carbonated-bubble-face-wash-10sen-2026",
+      "destination": "/features/feat-winter-micro-carbonic-acid-foam-face-wash-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-plaza-chocola-hand-cream-lip-cream-2026",
+      "destination": "/comparisons/comp-hand-cream",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-2026-tolurens-nail-polish-review-2026",
+      "destination": "/features/feat-winter-holiday-self-nail-polish-care-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-perfect-nail-stamp-seal-type-2026",
+      "destination": "/features/feat-winter-holiday-self-nail-polish-care-2026",
+      "permanent": true
+    },
+    {
       "source": "/articles/(.*)/",
       "destination": "/articles/$1",
       "permanent": true

@@ -8,7 +8,47 @@
 
 ---
 
-## 1. 特集ブログ・10選ガイド (Special Feature Guides: 406件)
+## 1. 特集ブログ・10選ガイド (Special Feature Guides: 414件)
+
+### ハリッチ プレミアムリッチプラスの特徴と使い方
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-haricchi-premium-rich-plus-guide-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: ハリと潤いに着目した美容液の特徴と使い方、選ぶときの確認ポイントを整理しました。
+
+### モイストパッチの特徴と使い方｜ニードルパッチ
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-moist-patch-needle-guide-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 美容液成分を直接届けるニードルパッチの特徴と使い方、頻度の目安を整理しました。
+
+### ミラブルzeroの特徴と選び方｜シャワーヘッド
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-mirable-zero-shower-head-guide-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: ウルトラファインバブルシャワーヘッドの特徴と、選ぶときの確認ポイントを整理しました。
+
+### Laeisis（ラエイシス）の特徴と使い方
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-laeisis-skincare-guide-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 香りとうるおいのスキンケアブランドLaeisisの特徴と、選ぶときの確認ポイントを整理しました。
+
+### 美容液は化粧水の前と後どっち｜順番の基本
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-serum-order-before-after-lotion-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 美容液の順番は化粧水のあとが基本です。導入美容液などの例外パターンを整理しました。
+
+### ニードルパッチの使い方と頻度｜目元ケア
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-needle-patch-how-to-frequency-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: ニードルパッチは週1〜2回の集中ケアです。使い方の手順と注意点を整理しました。
+
+### シャワーヘッドの選び方｜節水と水圧のバランス
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-shower-head-how-to-choose-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: シャワーヘッドは節水率と水圧のバランス、ホース規格の確認が選び方の要です。
+
+### 香りのよいスキンケアの選び方｜保湿と香り
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-fragranced-skincare-how-to-choose-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 香りのよいスキンケアは、保湿成分と香調の好み、両方を確認して選びましょう。
 
 ### セラミドは塗る・飲むどっち｜違いと選び方
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-ceramide-apply-or-drink-2026

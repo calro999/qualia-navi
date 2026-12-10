@@ -8,7 +8,27 @@
 
 ---
 
-## 1. 特集ブログ・10選ガイド (Special Feature Guides: 402件)
+## 1. 特集ブログ・10選ガイド (Special Feature Guides: 406件)
+
+### セラミドは塗る・飲むどっち｜違いと選び方
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-ceramide-apply-or-drink-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: セラミドは部分的な乾燥なら塗る、全身の習慣なら飲むが基本の整理です。違いと選び方をまとめました。
+
+### クレンジングクリームの使い方｜乳化のコツ
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-cleansing-cream-how-to-use-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: クレンジングクリームは、さくらんぼ大を乾いた肌に広げ、乳化させてからすすぐのが基本です。
+
+### 美白スキンケアの順番と使い方｜基本の整理
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-brightening-skincare-order-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 美白スキンケアは、化粧水→美容液→クリームの順番と、日中の紫外線対策が土台です。
+
+### 乳液とクリームの違い｜どっちを使うかの基準
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-emulsion-cream-difference-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 乳液は軽い保湿、クリームは濃厚な保護が役割です。肌状態と季節で選ぶ判断基準を整理しました。
 
 ### 家庭用脱毛器は週何回使う｜頻度と間隔の目安
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-home-hair-removal-device-frequency-2026

@@ -10,12 +10,16 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
 - **Last Mod**: 2026-12-10
 - **Total Product & Feature Articles**: 3051 件
-- **Total Special Feature Guides**: 402 件
+- **Total Special Feature Guides**: 406 件
 - **Total VS Comparisons**: 191 件
 
 ## Main Content Direct Links
 
-### 1. Special Feature Blogs (特集・10選ガイド 全402件)
+### 1. Special Feature Blogs (特集・10選ガイド 全406件)
+- [セラミドは塗る・飲むどっち｜違いと選び方](https://qualia-navi.vercel.app/features/feat-winter-ceramide-apply-or-drink-2026): セラミドは部分的な乾燥なら塗る、全身の習慣なら飲むが基本の整理です。違いと選び方をまとめました。
+- [クレンジングクリームの使い方｜乳化のコツ](https://qualia-navi.vercel.app/features/feat-winter-cleansing-cream-how-to-use-2026): クレンジングクリームは、さくらんぼ大を乾いた肌に広げ、乳化させてからすすぐのが基本です。
+- [美白スキンケアの順番と使い方｜基本の整理](https://qualia-navi.vercel.app/features/feat-winter-brightening-skincare-order-2026): 美白スキンケアは、化粧水→美容液→クリームの順番と、日中の紫外線対策が土台です。
+- [乳液とクリームの違い｜どっちを使うかの基準](https://qualia-navi.vercel.app/features/feat-winter-emulsion-cream-difference-2026): 乳液は軽い保湿、クリームは濃厚な保護が役割です。肌状態と季節で選ぶ判断基準を整理しました。
 - [家庭用脱毛器は週何回使う｜頻度と間隔の目安](https://qualia-navi.vercel.app/features/feat-winter-home-hair-removal-device-frequency-2026): 家庭用光美容器は最初は週1回が目安です。部位ごとの時間と、冬に始めるのが向いている理由を整理しました。
 - [ふるさと納税で美容家電を選ぶコツ｜還元率の見方](https://qualia-navi.vercel.app/features/feat-winter-furusato-tax-beauty-device-guide-2026): 美容家電の返礼品は、還元率・通常価格・控除上限の3点を確認してから選びましょう。2026年分の期限は12月31日までです。
 - [冬に合う暖かい香りの香水｜選び方とつける場所](https://qualia-navi.vercel.app/features/feat-winter-warm-fragrance-perfume-how-to-2026): 冬はバニラ、アンバー、スパイス、ウッディなどの暖かい香調が候補です。つける場所と持続させるコツを整理しました。

@@ -569,10 +569,6 @@ articles.forEach((art, index) => {
 
   const catArticles = categoryMap.get(art.categoryLabel || art.category || 'コスメ特集') || [];
   const related = catArticles.filter(a => a.id !== articleId).slice(0, 5);
-  if (related.length < 5) {
-    const fillers = articles.slice(index + 1, index + 6 - related.length);
-    related.push(...fillers.filter(f => f.id !== articleId));
-  }
 
   const graphNodes = [];
   if (!isContentArticle) {

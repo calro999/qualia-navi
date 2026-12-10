@@ -8,7 +8,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 ## Site Information
 - **Domain**: https://qualia-navi.vercel.app
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
-- **Last Mod**: 2026-12-09
+- **Last Mod**: 2026-12-10
 - **Total Product & Feature Articles**: 3051 件
 - **Total Special Feature Guides**: 391 件
 - **Total VS Comparisons**: 191 件
@@ -455,7 +455,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [エクセル ラスティング vs エリクシール デーケア｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-49): 保湿整肌成分を活かした「エクセル ラスティングタッチベ」と1,855円のバランスで選ぶなら『エクセル ラスティングタッチベース』、バリアサポート成分による「エリクシール デーケアレ
 - [グルタチオングロウ vs 福光屋 すっぴん酒風呂｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-50): 保湿整肌成分を活かした「グルタチオン」と2,800円のバランスで選ぶなら『グルタチオングロウアンプル 30ml』、バリアサポート成分による「酒粕パック」や福光屋 公式ショップでの条
 - [ダイアン パーフェクト vs ファンケル マイルドク｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-51): 保湿整肌成分を活かした「ドライシャンプー」と2,640円のバランスで選ぶなら『ダイアン パーフェクトビューティー ドライシャンプー 40g 3点セット』、バリアサポート成分による「
-- [キュレル 潤浸保湿 vs オールインワン｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-52): 保湿整肌成分を活かした「高保湿フェイスクリーム」と2,690円のバランスで選ぶなら『キュレル 潤浸保湿フェイスクリーム40g ／医薬部外品 セラミド 花王 乾燥性 敏感肌』、バリア
+- [キュレル 潤浸保湿 vs アスタリフト オプミー｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-52): 保湿整肌成分を活かした「高保湿フェイスクリーム」と2,690円のバランスで選ぶなら『キュレル 潤浸保湿フェイスクリーム40g ／医薬部外品 セラミド 花王 乾燥性 敏感肌』、バリア
 - [超音波トリートメン vs シャンプートリートメント｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-53): 保湿整肌成分を活かした「超音波アイロン」と11,800円のバランスで選ぶなら『超音波トリートメントアイロン 超音波アイロン ヘアケア 髪ケア ホームケア ヘアアイロン』、バリアサポ
 - [ウカ スカルプブラシ vs レットブレミッシュシリ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-54): 保湿整肌成分を活かした「スカルプブラシ」と2,420円のバランスで選ぶなら『ウカ スカルプブラシ ケンザン uka scalp brush kenzan 頭皮ケア スカルプケア』、
 - [KATE ケイト リップ vs オルビスユードット｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-55): 保湿整肌成分を活かした「ベルベットマットリップ」と1,350円のバランスで選ぶなら『KATE ケイト リップモンスター スフレマット クリアトーン ツヤバース #01 #02 #0

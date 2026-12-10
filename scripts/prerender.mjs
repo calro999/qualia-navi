@@ -481,10 +481,10 @@ function buildThreeMallPriceBoxHtml(item, checkDate = '2026年11月調査') {
   `;
 }
 
-function buildHtmlPage({ title, description, canonicalUrl, image, jsonLd, bodyHtml }) {
+function buildHtmlPage({ title, description, canonicalUrl, image, jsonLd, bodyHtml, extraMeta = '' }) {
   const cleanHeadTitle = title.includes('Qualia Navi') ? title : `${title} | Qualia Navi`;
   // Always replace inside root div safely
-  return templateHtml
+  let html = templateHtml
     .replace(/<title>.*?<\/title>/, `<title>${cleanHeadTitle}</title>`)
     .replace(/<meta name="description" content=".*?"\s*\/?>/, `<meta name="description" content="${description}" />`)
     .replace(/<link rel="canonical" href=".*?" \/>/, `<link rel="canonical" href="${canonicalUrl}" />`)
@@ -494,8 +494,13 @@ function buildHtmlPage({ title, description, canonicalUrl, image, jsonLd, bodyHt
     .replace(/<meta property="og:image" content=".*?" \/>/, `<meta property="og:image" content="${image}" />`)
     .replace(/<meta name="twitter:title" content=".*?" \/>/, `<meta name="twitter:title" content="${cleanHeadTitle}" />`)
     .replace(/<meta name="twitter:description" content=".*?" \/>/, `<meta name="twitter:description" content="${description}" />`)
-    .replace(/<meta name="twitter:image" content=".*?" \/>/, `<meta name="twitter:image" content="${image}" />`)
+    .replace(/<meta name="twitter:image" content=".*?" \/>/, `<meta name="twitter:image" content="${image}" />`);
+  if (extraMeta && extraMeta.includes('og:type')) {
+    html = html.replace(/<meta property="og:type" content=".*?"\s*\/?>/, '');
+  }
+  return html
     .replace('</head>', `
+      ${extraMeta}
       <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
       </head>
     `)
@@ -716,13 +721,22 @@ articles.forEach((art, index) => {
     </div>
   `;
 
+  const rawPriceStr = art.rakutenPrice || art.price || '';
+  const priceMatch = String(rawPriceStr).match(/[0-9,]+/);
+  const priceNum = priceMatch ? parseInt(priceMatch[0].replace(/,/g, ''), 10) : 0;
+  const priceMeta = priceNum > 0
+    ? `\n      <meta property="product:price:amount" content="${priceNum}" />\n      <meta property="product:price:currency" content="JPY" />`
+    : '';
+  const extraMeta = `<meta property="og:type" content="product" />${priceMeta}\n      <meta property="product:availability" content="in stock" />`;
+
   const customHtml = buildHtmlPage({
     title,
     description,
     canonicalUrl,
     image,
     jsonLd: { "@context": "https://schema.org", "@graph": graphNodes },
-    bodyHtml
+    bodyHtml,
+    extraMeta
   });
 
   writeRouteFiles(['articles', articleId], customHtml);

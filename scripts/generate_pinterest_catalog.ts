@@ -38,18 +38,54 @@ let xmlContent = `<?xml version="1.0" encoding="UTF-8"?>
 <description>Qualia Navi - トレンドコスメ・美容アイテムの公式トレンドガイドカタログ</description>
 `;
 
+const CATEGORY_JP_MAP: Record<string, string> = {
+  skincare: 'スキンケア',
+  makeup: 'メイク',
+  bodycare: 'ボディケア',
+  haircare: 'ヘアケア',
+  lip: 'リップ',
+  device: '美容家電',
+  suncare: '日焼け止め',
+  supplement: 'サプリ',
+};
+
+function getCategoryJp(category?: string): string {
+  const key = (category || '').toLowerCase().trim();
+  return CATEGORY_JP_MAP[key] || 'コスメ';
+}
+
+function formatPinterestTitle(art: any, categoryJp: string): string {
+  const suffix = `｜${categoryJp}のおすすめ`;
+  const maxProductLen = 60 - suffix.length;
+
+  let name = String(art.productName || art.title || 'トレンドコスメ').trim();
+  // 末尾の「等」「など」や途切れ記号の除去
+  name = name.replace(/[\s　]*(?:等|など)+[\s　]*$/g, '').replace(/[・／/|｜\s　]+$/, '').trim();
+  // 先頭の【...】だけのノイズが残らないよう、空になった場合のフォールバック
+  if (!name) name = 'トレンドコスメ';
+
+  if (name.length > maxProductLen) {
+    name = name.slice(0, maxProductLen - 1).trimEnd() + '…';
+  }
+  return `${name}${suffix}`;
+}
+
 articles.forEach(art => {
   if (!art.id) return;
 
   const id = escapeXml(art.id);
-  // 商品名とタイトルの最適化
-  const rawTitle = art.productName || art.title || 'トレンドコスメ';
-  const title = escapeXml(rawTitle.slice(0, 150)); // Pinterestのタイトル上限文字数ガード
+  const categoryJp = getCategoryJp(art.category);
+
+  // 商品名とタイトルの最適化（60文字以内・末尾「等」除去）
+  const title = escapeXml(formatPinterestTitle(art, categoryJp));
   
-  // 説明文
+  // 説明文（既存を維持し末尾に追記）
   let rawDesc = art.introText || (typeof art.content === 'string' ? art.content : art.content?.lead) || art.description || art.title || '人気コスメのトレンドレビュー';
   if (typeof rawDesc !== 'string') rawDesc = String(rawDesc || '');
-  const description = escapeXml(rawDesc.slice(0, 500));
+  const descSuffix = `${categoryJp}の選び方と比較はQualia Naviで。`;
+  const trimmedDesc = rawDesc.trim().slice(0, 460);
+  const fullDesc = trimmedDesc.endsWith(descSuffix) ? trimmedDesc : `${trimmedDesc} ${descSuffix}`;
+  const description = escapeXml(fullDesc);
   
   // 自ドメインの商品詳細直URL（アフィリエイトURLは絶対に含めない）
   const link = escapeXml(`${domain}/articles/${art.id}`);

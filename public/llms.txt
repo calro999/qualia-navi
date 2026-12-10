@@ -10,12 +10,13 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
 - **Last Mod**: 2026-12-10
 - **Total Product & Feature Articles**: 3051 件
-- **Total Special Feature Guides**: 391 件
+- **Total Special Feature Guides**: 392 件
 - **Total VS Comparisons**: 191 件
 
 ## Main Content Direct Links
 
-### 1. Special Feature Blogs (特集・10選ガイド 全391件)
+### 1. Special Feature Blogs (特集・10選ガイド 全392件)
+- [朝の髪がまとまらない原因｜夜のヘアケアの順番と選び方](https://qualia-navi.vercel.app/features/feat-winter-night-hair-care-order-morning-frizz-2026): 朝のうねり・広がり・パサつきは、前日の夜の順番で決まります。シャンプー→トリートメント→ヘアオイルの正しい順番と、髪質に合う選び方を整理しました。
 - [ふるさと納税の美容返礼品ガイド｜美顔器・コスメの選び方](https://qualia-navi.vercel.app/features/feat-furusato-tax-beauty): ふるさと納税の返礼品として手に入る話題の美容アイテムを厳選。控除上限内なら実質負担2,000円の仕組みと、2026年12月31日までの寄付締切に向けた注目モデルをまとめました。
 - [ポスポス（FACE POiNTER 7th）は実質2,000円？｜価格比較](https://qualia-navi.vercel.app/features/feat-face-pointer-7th-furusato-2026): ふるさと納税で美顔器を手に入れる方法を解説。通常26,800円の充電不要の美顔器「The FACE POiNTER 7th（ポスポス）」は東京都大田区へのふるさと納税93,000円
 - [ふるさと納税で美容品おすすめ20選｜美顔器・コスメ返礼品](https://qualia-navi.vercel.app/features/feat-furusato-tax-beauty-20): 2026年12月31日の寄付締切に向けて、ふるさと納税で手に入るおすすめ美容品20選を厳選。第1位は電源不要のペン型美顔器「The FACE POiNTER 7th（ポスポス）」。

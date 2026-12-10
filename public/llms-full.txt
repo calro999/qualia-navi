@@ -8,7 +8,12 @@
 
 ---
 
-## 1. 特集ブログ・10選ガイド (Special Feature Guides: 391件)
+## 1. 特集ブログ・10選ガイド (Special Feature Guides: 392件)
+
+### 朝の髪がまとまらない原因｜夜のヘアケアの順番と選び方
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-night-hair-care-order-morning-frizz-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 朝のうねり・広がり・パサつきは、前日の夜の順番で決まります。シャンプー→トリートメント→ヘアオイルの正しい順番と、髪質に合う選び方を整理しました。
 
 ### ふるさと納税の美容返礼品ガイド｜美顔器・コスメの選び方
 - **URL**: https://qualia-navi.vercel.app/features/feat-furusato-tax-beauty

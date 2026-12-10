@@ -8,7 +8,27 @@
 
 ---
 
-## 1. 特集ブログ・10選ガイド (Special Feature Guides: 392件)
+## 1. 特集ブログ・10選ガイド (Special Feature Guides: 396件)
+
+### ヘアミルクとヘアオイルどっちがいい｜違いと使う順番
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-outbath-treatment-milk-oil-difference-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 洗い流さないトリートメントのミルクとオイルは、働く場所が違います。髪質別の選び方と、併用する場合の順番を整理しました。
+
+### シャンプーとトリートメントはライン使いすべき｜メリット
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-shampoo-treatment-line-use-merit-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 同じシリーズでそろえるメリットと、あえて別々に選んだほうがいいケースを、頭皮と毛先の悩み別に整理しました。
+
+### ヘアマスクは週何回が正解｜トリートメントとの違い
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-hair-mask-frequency-how-often-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: ヘアマスクの頻度は週1〜2回が目安です。トリートメントとの違いと使い分け、量と置き時間の基本を整理しました。
+
+### 40代から髪がうねる原因｜エイジング毛の自宅ケア
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-aging-hair-waviness-40s-care-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 年齢とともに現れるうねりは、毛穴・頭皮・髪内部・ダメージが重なって起こります。自宅ケアとアイテムの選び方を整理しました。
 
 ### 朝の髪がまとまらない原因｜夜のヘアケアの順番と選び方
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-night-hair-care-order-morning-frizz-2026

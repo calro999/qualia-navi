@@ -10,12 +10,16 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
 - **Last Mod**: 2026-12-10
 - **Total Product & Feature Articles**: 3051 件
-- **Total Special Feature Guides**: 392 件
+- **Total Special Feature Guides**: 396 件
 - **Total VS Comparisons**: 191 件
 
 ## Main Content Direct Links
 
-### 1. Special Feature Blogs (特集・10選ガイド 全392件)
+### 1. Special Feature Blogs (特集・10選ガイド 全396件)
+- [ヘアミルクとヘアオイルどっちがいい｜違いと使う順番](https://qualia-navi.vercel.app/features/feat-winter-outbath-treatment-milk-oil-difference-2026): 洗い流さないトリートメントのミルクとオイルは、働く場所が違います。髪質別の選び方と、併用する場合の順番を整理しました。
+- [シャンプーとトリートメントはライン使いすべき｜メリット](https://qualia-navi.vercel.app/features/feat-winter-shampoo-treatment-line-use-merit-2026): 同じシリーズでそろえるメリットと、あえて別々に選んだほうがいいケースを、頭皮と毛先の悩み別に整理しました。
+- [ヘアマスクは週何回が正解｜トリートメントとの違い](https://qualia-navi.vercel.app/features/feat-winter-hair-mask-frequency-how-often-2026): ヘアマスクの頻度は週1〜2回が目安です。トリートメントとの違いと使い分け、量と置き時間の基本を整理しました。
+- [40代から髪がうねる原因｜エイジング毛の自宅ケア](https://qualia-navi.vercel.app/features/feat-winter-aging-hair-waviness-40s-care-2026): 年齢とともに現れるうねりは、毛穴・頭皮・髪内部・ダメージが重なって起こります。自宅ケアとアイテムの選び方を整理しました。
 - [朝の髪がまとまらない原因｜夜のヘアケアの順番と選び方](https://qualia-navi.vercel.app/features/feat-winter-night-hair-care-order-morning-frizz-2026): 朝のうねり・広がり・パサつきは、前日の夜の順番で決まります。シャンプー→トリートメント→ヘアオイルの正しい順番と、髪質に合う選び方を整理しました。
 - [ふるさと納税の美容返礼品ガイド｜美顔器・コスメの選び方](https://qualia-navi.vercel.app/features/feat-furusato-tax-beauty): ふるさと納税の返礼品として手に入る話題の美容アイテムを厳選。控除上限内なら実質負担2,000円の仕組みと、2026年12月31日までの寄付締切に向けた注目モデルをまとめました。
 - [ポスポス（FACE POiNTER 7th）は実質2,000円？｜価格比較](https://qualia-navi.vercel.app/features/feat-face-pointer-7th-furusato-2026): ふるさと納税で美顔器を手に入れる方法を解説。通常26,800円の充電不要の美顔器「The FACE POiNTER 7th（ポスポス）」は東京都大田区へのふるさと納税93,000円

@@ -8,7 +8,37 @@
 
 ---
 
-## 1. 特集ブログ・10選ガイド (Special Feature Guides: 396件)
+## 1. 特集ブログ・10選ガイド (Special Feature Guides: 402件)
+
+### 家庭用脱毛器は週何回使う｜頻度と間隔の目安
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-home-hair-removal-device-frequency-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 家庭用光美容器は最初は週1回が目安です。部位ごとの時間と、冬に始めるのが向いている理由を整理しました。
+
+### ふるさと納税で美容家電を選ぶコツ｜還元率の見方
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-furusato-tax-beauty-device-guide-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 美容家電の返礼品は、還元率・通常価格・控除上限の3点を確認してから選びましょう。2026年分の期限は12月31日までです。
+
+### 冬に合う暖かい香りの香水｜選び方とつける場所
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-warm-fragrance-perfume-how-to-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 冬はバニラ、アンバー、スパイス、ウッディなどの暖かい香調が候補です。つける場所と持続させるコツを整理しました。
+
+### ヘアオイルの適量はどれくらい｜つけすぎのサイン
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-hair-oil-amount-how-much-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: ヘアオイルの適量はミディアムで1プッシュが目安です。つけすぎのサインと直し方を整理しました。
+
+### エイジングケア化粧水の使い方｜順番と量の基本
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-aging-care-lotion-how-to-use-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: エイジングケア化粧水は、洗顔後すぐに500円玉大を包むように押さえてなじませるのが基本です。
+
+### 炭酸パックの使い方と頻度｜週何回が目安
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-carbonic-acid-pack-how-to-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 炭酸パックは週1〜2回、置き時間を守り、すすいだあとは保湿まで行うのが基本です。
 
 ### ヘアミルクとヘアオイルどっちがいい｜違いと使う順番
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-outbath-treatment-milk-oil-difference-2026

@@ -12716,7 +12716,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "id": "comp-mass-52",
     "coverImage": "https://shop.r10s.jp/nanohanadrg/cabinet/syohin/202101/4901301236210a.jpg",
     "slug": "mass-comp-bodycare-52",
-    "title": "キュレル 潤浸保湿 vs アスタリフト オプミー｜どっちがおすすめ？",
+    "title": "キュレル 潤浸保湿 vs アスタリフト オプミー ジェル｜どっちがおすすめ？",
     "subtitle": "楽天市場で注目を集める「キュレル 潤浸保湿フェイスクリーム40g（なの花ドラッグ 楽天市場店・2,690円）」と「アスタリフト オプミー ジェル 60g レフィル [医薬部外品]（FUJIFILM アスタリフト 公式ストア・4,598円）」。配合成分（保湿整肌成分 vs バリアサポート成分）、使用感、口コミ実績（352件 vs 1,826件）を直接比較し、あなたに最適な1品を判定します。",
     "productItemCodeA": "art-winter-b73-crm-2-rg10000088",
     "productItemCodeB": "art-winter-b55-txa-10-mh10000296",

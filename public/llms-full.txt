@@ -8,7 +8,57 @@
 
 ---
 
-## 1. 特集ブログ・10選ガイド (Special Feature Guides: 414件)
+## 1. 特集ブログ・10選ガイド (Special Feature Guides: 424件)
+
+### オルビス 薬用クリアフルシリーズの特徴と使い方
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-orbis-clearfull-guide-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 大人のニキビ肌に着目した薬用スキンケアシリーズの特徴と使い方を整理しました。
+
+### オルビス ザ クレンジング オイルの特徴と使い方
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-orbis-cleansing-oil-guide-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: メイク落ちと保湿感のバランスに着目したクレンジングオイルの特徴と使い方を整理しました。
+
+### ORBIS AMBER（オルビス アンバー）の特徴と使い方
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-orbis-amber-guide-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: オルビスのエイジングケアシリーズの特徴と使い方、選ぶときの確認ポイントを整理しました。
+
+### オルビス ブライトニング セラムの特徴と使い方
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-orbis-brightening-serum-guide-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 美白美容液の特徴と使い方、選ぶときの確認ポイントを整理しました。
+
+### オルビスアクアニストの特徴と使い方｜保湿ケア
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-orbis-aquanist-guide-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 保湿に着目したスキンケアシリーズの特徴と使い方、体験セットの確認ポイントを整理しました。
+
+### 大人のニキビと乾燥のスキンケア｜順番と選び方
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-adult-acne-dry-skincare-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 大人のニキビケアは、保湿を省かず両立させるのが基本です。順番と選び方を整理しました。
+
+### クレンジングはオイルとクリームどっち｜違い
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-cleansing-oil-cream-difference-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: クレンジングはメイクの濃さと肌質でタイプを選ぶのが基本です。違いを整理しました。
+
+### エイジングケアは何歳から始める｜始めどき
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-aging-care-when-to-start-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: エイジングケアは年齢ではなく、肌の変化のサインで始めるのが基本です。
+
+### 美白美容液の選び方｜有効成分の確認
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-brightening-serum-how-to-choose-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 美白美容液は有効成分の確認と、継続できる価格帯で選ぶのが基本です。
+
+### 保湿化粧水の重ねづけは何回が正解｜量の目安
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-moisturizing-lotion-layering-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 保湿化粧水は500円玉大を2〜3回重ね、クリームで閉じ込めるのが基本です。
 
 ### ハリッチ プレミアムリッチプラスの特徴と使い方
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-haricchi-premium-rich-plus-guide-2026

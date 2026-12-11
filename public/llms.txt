@@ -66,7 +66,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [コンシーラー・クマ毛穴カバーランキング｜11月最新](https://qualia-navi.vercel.app/features/feat-2026-11-concealer): 木枯らしと暖房の始動で一気に水分が奪われ、ホリデーイベントや限定コフレへの注目も高まる11月。楽天市場の最新評価・レビュー実績データと実使用目線の検証をもとに、2026年11月に本
 - [フェイスパウダー・おしろいおすすめ人気ランキング｜11月最新](https://qualia-navi.vercel.app/features/feat-2026-11-face-powder): 木枯らしと暖房の始動で一気に水分が奪われ、ホリデーイベントや限定コフレへの注目も高まる11月。楽天市場の最新評価・レビュー実績データと実使用目線の検証をもとに、2026年11月に本
 - [メイクキープミスト・フィクサーランキング｜11月最新](https://qualia-navi.vercel.app/features/feat-2026-11-keep-mist): 木枯らしと暖房の始動で一気に水分が奪われ、ホリデーイベントや限定コフレへの注目も高まる11月。楽天市場の最新評価・レビュー実績データと実使用目線の検証をもとに、2026年11月に本
-- [クレンジング・洗顔・毛穴ケアランキング｜11月最新](https://qualia-navi.vercel.app/features/feat-2026-11-cleansing): 木枯らしと暖房の始動で一気に水分が奪われ、ホリデーイベントや限定コフレへの注目も高まる11月。楽天市場の最新評価・レビュー実績データと実使用目線の検証をもとに、2026年11月に本
+- [クレンジング・洗顔ランキング｜キールズ乾燥・毛穴の選び方](https://qualia-navi.vercel.app/features/feat-2026-11-cleansing): 木枯らしと暖房の始動で一気に水分が奪われ、ホリデーイベントや限定コフレへの注目も高まる11月。楽天市場の最新評価・レビュー実績データと実使用目線の検証をもとに、2026年11月に本
 - [化粧水・導入トナーおすすめ人気ランキング｜2026年11月最新](https://qualia-navi.vercel.app/features/feat-2026-11-lotion): 木枯らしと暖房の始動で一気に水分が奪われ、ホリデーイベントや限定コフレへの注目も高まる11月。楽天市場の最新評価・レビュー実績データと実使用目線の検証をもとに、2026年11月に本
 - [美容液・導入アンプル・レチノール/ビタミンCランキング｜11月](https://qualia-navi.vercel.app/features/feat-2026-11-serum): 木枯らしと暖房の始動で一気に水分が奪われ、ホリデーイベントや限定コフレへの注目も高まる11月。楽天市場の最新評価・レビュー実績データと実使用目線の検証をもとに、2026年11月に本
 - [乳液・フェイスクリーム・保湿バームランキング｜11月最新](https://qualia-navi.vercel.app/features/feat-2026-11-cream): 木枯らしと暖房の始動で一気に水分が奪われ、ホリデーイベントや限定コフレへの注目も高まる11月。楽天市場の最新評価・レビュー実績データと実使用目線の検証をもとに、2026年11月に本
@@ -230,7 +230,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [EMS電気バリブラシおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-electric-scalp-face-ems-lift-brush-2026): 11〜12月の寒さでガチガチに固まる頭筋と表情筋をEMSと赤色LEDで深部からほぐす！サロニア、マイトレックス、ヤーマン、デンキバリブラシなど冬のたるみ・重たまぶたを引き上げる神ギ
 - [ホリデー限定ボディケアおすすめ10選｜失敗しない選び方](https://qualia-navi.vercel.app/features/feat-winter-holiday-limited-bodycare-bath-gift-set-2026): 11〜12月のホリデーシーズンに贈りたい極上のギフト＆自分への最高のご褒美！SABON、ロクシタン、LUSH、アユーラなど限定の香りと潤いで全身を包み込むコフレ10選！
 - [コスメおすすめ10選｜失敗しない選び方](https://qualia-navi.vercel.app/features/feat-winter-holiday-beauty-advent-calendar-gift-2026): 11〜12月のホリデーシーズンを彩る憧れのアドベントカレンダー！ロクシタン、ポール＆ジョー、キールズ、サボン、ディオールなど毎日扉を開けるサプライズと現品換算でお得すぎる人気10選
-- [ホリデースキンケアコフレおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-holiday-skincare-coffret-luxury-set-2026): 11〜12月の過酷な乾燥と1年間の蓄積肌疲労を集中すこやかに整えるする最高峰スキンケアコフレ！SK-IIピテラ、デコルテリポソーム、エスティローダーナイトリペアなど限定キット10選
+- [ホリデースキンケアコフレ｜限定セット・クリスマスギフト比較](https://qualia-navi.vercel.app/features/feat-winter-holiday-skincare-coffret-luxury-set-2026): 11〜12月の過酷な乾燥と1年間の蓄積肌疲労を集中すこやかに整えるする最高峰スキンケアコフレ！SK-IIピテラ、デコルテリポソーム、エスティローダーナイトリペアなど限定キット10選
 - [濃密炭酸泡洗顔料おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-micro-carbonic-acid-foam-face-wash-2026): 11〜12月の寒さで血行不良になったくすみ肌や固まった毛穴の角栓を、毛穴より微細な濃密炭酸マイクロ泡で摩擦レスに浮かせて落とす！ソフィーナiP、オバジX、SHIKARIなど10選！
 - [ヒートブラシおすすめ10選｜ストレートアイロンブラシ人気比較](https://qualia-navi.vercel.app/features/feat-winter-heat-brush-straightener-hair-iron-2026): 11〜12月の寒さで頑固に固まった冬の寝癖やパサつき広がりを、普通のブラッシング感覚で熱ダメージを抑えつつマイナスイオンで一瞬のうるツヤストレートに整える！サロニア、アゲツヤ、ルピ
 - [折りたたみ加温フットバスおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-folding-heated-foot-bath-spa-massager-2026): 11〜12月の急激な寒波による足先の末端冷え性や夕方のむくみ脚を、自宅で42℃恒温キープ＆ジェットバブルで芯から温めほぐす！サンコー、ピエ・ド・スパなど冬の極上温活フットバス10選
@@ -325,7 +325,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [高保湿・薬用集中美白美容液おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-intensive-whitening-brightening-serum-2026): 紫外線量が年間最小になる11〜12月は夏の蓄積メラニンとシミ・くすみを一掃する美白のゴールデンタイム！乾燥で角層バリアを壊さず、4MSK・コウジ酸・ルシノール・ピュアビタミンC・ト
 - [高機能美髪ヘアコームおすすめ10選｜失敗しない選び方](https://qualia-navi.vercel.app/features/feat-winter-anti-static-hair-comb-love-chrome-2026): 11〜12月の木枯らしやエアコン暖房、ウールニット・マフラーによるバチバチ静電気と摩擦ダメージをアプローチ！特殊加工で静電気を吸着拡散し、キューティクルを引き締めてサロン帰りの濡れ
 - [ボディケアおすすめ10選｜失敗しない選び方](https://qualia-navi.vercel.app/features/feat-winter-holiday-bodycare-bath-gift-set-2026): パーソナルカラーを問わず誰もが喜ぶ冬の鉄板ギフト＆自分への至福のご褒美！冷え切った身体と乾燥した粉吹き肌を温め潤すSABON、ロクシタン、ジョーマローン、LUSH、ローラメルシエ、
-- [クリスマスコフレ2026おすすめ10選｜デパコス限定セット比較](https://qualia-navi.vercel.app/features/feat-winter-holiday-coffret-makeup-collection-2026): 11〜12月の街が輝くホリデーシーズン！コスメデコルテ、ジルスチュアート、エレガンス、ルナソル、Dior、SUQQU、アディクション、RMK、YSL、MACなど即完売する憧れブラン
+- [クリスマスコフレ2026｜ホリデーコフレ人気・年代別口コミ](https://qualia-navi.vercel.app/features/feat-winter-holiday-coffret-makeup-collection-2026): 11〜12月の街が輝くホリデーシーズン！コスメデコルテ、ジルスチュアート、エレガンス、ルナソル、Dior、SUQQU、アディクション、RMK、YSL、MACなど即完売する憧れブラン
 - [高保湿ルースパウダーおすすめ10選｜粉吹きしない透明美肌](https://qualia-navi.vercel.app/features/feat-winter-hydrating-moist-loose-face-powder-2026): 11〜12月の過酷な外気乾燥＆エアコン暖房でパウダーを塗ると粉を吹く・目元がシワ割れする悩みを解決！アミノ酸コーティング・微粒子ヒアルロン酸・美容オイル練り込みパウダーでうるおいを
 - [高保湿ヘアオイルおすすめ10選｜枝毛・パサつき集中補修](https://qualia-navi.vercel.app/features/feat-winter-deep-moist-hair-oil-anti-static-2026): 11〜12月の木枯らしやエアコン暖房でパサつき、ニットやマフラーを脱ぐたびに爆発する静電気・摩擦ダメージをアプローチ！モロッカンオイル、ケラスターゼ、ミルボン、track oil 
 - [温感ホットクレンジングジェルおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-winter-warming-hot-cleansing-gel-pore-massage-2026): 11〜12月の気温低下で硬く閉じた毛穴・冷え固まった皮脂・血行不良のどんよりくすみをポカポカ温感スチームでじんわり緩めてとろかす！マナラ、スキンビル、DUO、ベネフィーク、アンレー

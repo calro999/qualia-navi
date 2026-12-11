@@ -552,7 +552,7 @@ if (fs.existsSync(dataTsPath)) {
           const hit = catalogById.get(code);
           return hit ? hit.productName : '';
         }).filter(Boolean);
-        b.description = buildFeatureDescription({ theme, n, topNames, subtitle: b.subtitle || '' });
+        b.description = buildFeatureDescription({ theme, n, topNames, subtitle: b.subtitle || '', slug: b.slug || b.id || '' });
         b.title = buildFeatureTitle({ rawTitle: b.title || '', subtitle: b.subtitle || '', slug: b.slug || b.id || '' });
       });
       comparisons.forEach((c) => {

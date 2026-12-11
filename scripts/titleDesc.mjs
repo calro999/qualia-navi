@@ -172,6 +172,9 @@ export function extractCount(rawTitle, subtitle) {
 }
 
 const TITLE_OVERRIDES = {
+  'winter-holiday-coffret-makeup-collection-2026': 'クリスマスコフレ2026｜ホリデーコフレ人気・年代別口コミ',
+  'winter-holiday-skincare-coffret-luxury-set-2026': 'ホリデースキンケアコフレ｜限定セット・クリスマスギフト比較',
+  '2026-11-cleansing': 'クレンジング・洗顔ランキング｜キールズ乾燥・毛穴の選び方',
   'feat-furusato-tax-beauty': 'ふるさと納税の美容返礼品ガイド｜美顔器・コスメの選び方',
   'feat-furusato-tax-beauty-20': 'ふるさと納税で美容品おすすめ20選｜美顔器・コスメ返礼品',
   'feat-face-pointer-7th-furusato-2026': 'ポスポス（FACE POiNTER 7th）は実質2,000円？｜価格比較',
@@ -200,6 +203,13 @@ const TITLE_OVERRIDES = {
   'winter-ultrasonic-treatment-hair-iron-repair-2026': '超音波アイロンおすすめ10選｜トリートメント浸透力を高める',
   'winter-ultrasonic-hair-treatment-iron-care-2026': '超音波浸透美髪器おすすめ10選｜冬の集中ヘアパック格上げ',
   'autumn-facial-oil-post-bath-dehydration-10': '先行フェイシャルオイルおすすめ10選｜入浴後の乾燥対策',
+};
+
+
+const DESC_OVERRIDES = {
+  'winter-holiday-coffret-makeup-collection-2026': 'ホリデーコフレとクリスマスコフレ2026のおすすめを20代・30代・40代・50代の年代別に整理。人気ランキングの見方、限定色と現品サイズの中身チェック、口コミで確認したい粉っぽさ・香り・容量まで、失敗を減らす視点をまとめました。',
+  'winter-holiday-skincare-coffret-luxury-set-2026': '限定セットコスメとクリスマスギフト向けスキンケアコフレを、現品サイズ入りかミニサイズ中心かで見分けます。ホリデーコフレの口コミの読み方、色番で失敗しにくい贈り方、使い切れる量かどうかの確認ポイントを解説します。',
+  '2026-11-cleansing': 'キールズのクレンジングジェル、クレンジングバー、メイク落とし洗顔を乾燥・毛穴・ざらつき・日やけ・シワ・たるみ・そばかす・くすみの悩み別に整理。20代〜50代の人気とおすすめの分かれ方、泡立てとすすぎの使い方まで比べます。',
 };
 
 export function buildFeatureTitle({ rawTitle, subtitle, slug }) {
@@ -310,7 +320,8 @@ export function buildArticleDescription({ id, rawTitle, cleanProdName, categoryL
   return d;
 }
 
-export function buildFeatureDescription({ theme, n, topNames, subtitle }) {
+export function buildFeatureDescription({ theme, n, topNames, subtitle, slug }) {
+  if (slug && DESC_OVERRIDES[slug]) return DESC_OVERRIDES[slug];
   const names = (topNames || []).map((x) => shortName(x, 16)).filter(Boolean).slice(0, 3);
   const head = n ? `${theme}のおすすめ${n}選を徹底比較しました。` : `${theme}の人気アイテムを徹底比較しました。`;
   const mid = names.length

@@ -6,6 +6,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/comparisons/comp-retinol",
+      "destination": "/features/feat-winter-medicinal-wrinkle-cream-retinol-anti-aging-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/topic-hair-uka-kenzan",
+      "destination": "/features/feat-winter-scalp-brush-head-spa-massage-2026",
+      "permanent": true
+    },
+    {
       "source": "/blogs",
       "destination": "/features",
       "permanent": true

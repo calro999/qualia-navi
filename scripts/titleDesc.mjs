@@ -203,6 +203,15 @@ const TITLE_OVERRIDES = {
   'winter-ultrasonic-treatment-hair-iron-repair-2026': '超音波アイロンおすすめ10選｜トリートメント浸透力を高める',
   'winter-ultrasonic-hair-treatment-iron-care-2026': '超音波浸透美髪器おすすめ10選｜冬の集中ヘアパック格上げ',
   'autumn-facial-oil-post-bath-dehydration-10': '先行フェイシャルオイルおすすめ10選｜入浴後の乾燥対策',
+  'winter-led-face-mask-photofacial-light-therapy-2026': 'LEDマスクおすすめランキング｜光エステ美顔器10選を比較',
+  'winter-medicinal-wrinkle-cream-retinol-anti-aging-2026': 'シワ改善美容液おすすめ｜レチノール・ニールワン比較10選',
+  'winter-sculpting-shading-contour-palette-stick-2026': 'フェイスコントゥアリング・シェーディングおすすめ10選',
+  'winter-heparin-vaseline-barrier-balm-dry-skin-2026': 'ワセリンの代わりになる保湿バーム・乳液おすすめ10選',
+  'winter-scalp-brush-head-spa-massage-2026': 'ukaケンザン・スカルプブラシおすすめ10選｜効果と硬度',
+  'winter-aegyo-sal-liner-concealer-pencil-2026': 'ウォンジョンヨ涙袋ペンシル・涙袋ライナーおすすめ10選',
+  'winter-salon-color-treatment-shampoo-hair-repair-2026': 'クレイエンス カラートリートメント口コミ｜おすすめ10選',
+  'winter-azelaic-acid-serum-barrier-cream-redness-2026': 'アゼライン酸美容液おすすめ｜ナイアシンアミド併用10選',
+  'winter-medicinal-lip-balm-night-repair-mask-2026': 'ヒアルロン酸リップ・薬用リップバームおすすめ10選',
 };
 
 
@@ -210,6 +219,13 @@ const DESC_OVERRIDES = {
   'winter-holiday-coffret-makeup-collection-2026': 'ホリデーコフレとクリスマスコフレ2026のおすすめを20代・30代・40代・50代の年代別に整理。人気ランキングの見方、限定色と現品サイズの中身チェック、口コミで確認したい粉っぽさ・香り・容量まで、失敗を減らす視点をまとめました。',
   'winter-holiday-skincare-coffret-luxury-set-2026': '限定セットコスメとクリスマスギフト向けスキンケアコフレを、現品サイズ入りかミニサイズ中心かで見分けます。ホリデーコフレの口コミの読み方、色番で失敗しにくい贈り方、使い切れる量かどうかの確認ポイントを解説します。',
   '2026-11-cleansing': 'キールズのクレンジングジェル、クレンジングバー、メイク落とし洗顔を乾燥・毛穴・ざらつき・日やけ・シワ・たるみ・そばかす・くすみの悩み別に整理。20代〜50代の人気とおすすめの分かれ方、泡立てとすすぎの使い方まで比べます。',
+  'winter-warm-fragrance-perfume-how-to-2026': '暖かい香りの香水を、バニラ・アンバー・ムスクなどの香調別に整理しました。冬に合う付け方、つける場所と量、香りを長持ちさせる重ね方まで、甘さの強さで失敗しない視点をまとめています。',
+  'winter-niacinamide-retinol-serum-order-2026': 'ナイアシンアミドとレチノールを一緒に使う順番、朝と夜の使い分け、刺激が出やすい組み合わせを整理しました。アゼライン酸との併用や、初心者が濃度を上げる前の確認点も解説します。',
+  'winter-needle-patch-how-to-frequency-2026': 'ニードルパッチの使い方と頻度を、貼るタイミング、密着させるコツ、目元やほうれい線への置き方で整理しました。週に何回まで使えるか、刺激を感じたときの休み方もまとめています。',
+  'winter-moist-patch-needle-guide-2026': 'モイストパッチの特徴と使い方を、ヒアルロン酸ニードルの溶け方、貼る時間、使う頻度で整理しました。目元ケアで失敗しやすい貼り方と、肌が敏感な日の注意点も解説します。',
+  'winter-led-face-mask-photofacial-light-therapy-2026': 'LEDマスクのおすすめとランキングの見方を、波長、照射時間、装着感で整理しました。光エステ美顔器との違い、自宅で続ける頻度、目への配慮など購入前の確認点をまとめています。',
+  'winter-heparin-vaseline-barrier-balm-dry-skin-2026': 'ワセリンの代わりになる保湿バームと乳液を、べたつき、塗り広げやすさ、乾燥部位別に比べました。ヘパリン類似物質やセラミド配合の選び方、顔と体での使い分けも解説します。',
+  'winter-scalp-brush-head-spa-massage-2026': 'ukaケンザンを中心にスカルプブラシの効果と硬度の選び方を整理しました。シャンプー時の使い方、頭皮の硬さや髪の量に合わせた力加減、洗い方の注意点までまとめています。',
 };
 
 export function buildFeatureTitle({ rawTitle, subtitle, slug }) {

@@ -8,7 +8,17 @@
 
 ---
 
-## 1. 特集ブログ・10選ガイド (Special Feature Guides: 425件)
+## 1. 特集ブログ・10選ガイド (Special Feature Guides: 427件)
+
+### ヨガ初心者が続けられるか不安なとき
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-zen-place-yoga-trial-guide-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 体験レッスンで確かめたい5つのことを、zen place yogaの体験を例に整理しました。
+
+### 肩こりがつらい日が続くとき
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-shoulder-stiffness-daily-habits-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 姿勢と動かない時間の長さを見直す、日常でできる肩こり対策の考え方をまとめました。
 
 ### ナイアシンアミドとレチノールのおすすめの選び方
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-niacinamide-retinol-serum-order-2026

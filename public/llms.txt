@@ -10,12 +10,14 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
 - **Last Mod**: 2026-12-11
 - **Total Product & Feature Articles**: 3051 件
-- **Total Special Feature Guides**: 425 件
+- **Total Special Feature Guides**: 427 件
 - **Total VS Comparisons**: 191 件
 
 ## Main Content Direct Links
 
-### 1. Special Feature Blogs (特集・10選ガイド 全425件)
+### 1. Special Feature Blogs (特集・10選ガイド 全427件)
+- [ヨガ初心者が続けられるか不安なとき](https://qualia-navi.vercel.app/features/feat-winter-zen-place-yoga-trial-guide-2026): 体験レッスンで確かめたい5つのことを、zen place yogaの体験を例に整理しました。
+- [肩こりがつらい日が続くとき](https://qualia-navi.vercel.app/features/feat-winter-shoulder-stiffness-daily-habits-2026): 姿勢と動かない時間の長さを見直す、日常でできる肩こり対策の考え方をまとめました。
 - [ナイアシンアミドとレチノールのおすすめの選び方](https://qualia-navi.vercel.app/features/feat-winter-niacinamide-retinol-serum-order-2026): ナイアシンアミドとレチノールの役割の違い、一緒に使う順番、使い始めの頻度の目安を整理しました。
 - [オルビス 薬用クリアフルシリーズの特徴と使い方](https://qualia-navi.vercel.app/features/feat-winter-orbis-clearfull-guide-2026): 大人のニキビ肌に着目した薬用スキンケアシリーズの特徴と使い方を整理しました。
 - [オルビス ザ クレンジング オイルの特徴と使い方](https://qualia-navi.vercel.app/features/feat-winter-orbis-cleansing-oil-guide-2026): メイク落ちと保湿感のバランスに着目したクレンジングオイルの特徴と使い方を整理しました。

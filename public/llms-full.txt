@@ -8,7 +8,32 @@
 
 ---
 
-## 1. 特集ブログ・10選ガイド (Special Feature Guides: 427件)
+## 1. 特集ブログ・10選ガイド (Special Feature Guides: 432件)
+
+### ヤーマンの脱毛器、口コミが割れていて決められないとき
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-yaman-ipl-review-conditions-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 部位・冷却・続けた回数で評価が分かれる理由と、買う前に仕様で確かめる4点を整理しました。
+
+### 暖かい香りの香水、重く感じてつけられなくなるとき
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-warm-fragrance-heavy-feeling-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 量とつける場所で重さが変わる理由と、暖かい香りを軽くまとう工夫をまとめました。
+
+### ナイアシンアミドとレチノール、同じ夜に重ねていいか迷うとき
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-niacinamide-retinol-same-night-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: 濃度表示と肌の調子で判断する併用の考え方と、朝夜で分ける組み立て方を整理しました。
+
+### アミノ酸シャンプーで頭皮がかゆくなる、洗い方の問題か迷うと
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-amino-acid-shampoo-scalp-itch-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: すすぎ残しと予洗いの不足で結果が変わる理由と、洗い方を見直す順番をまとめました。
+
+### ETVOSの口コミが気になる、敏感肌でも使えるか迷うとき
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-etvos-reputation-sensitive-skin-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: ミネラルコスメの評価が割れる理由と、敏感肌の人が買う前に確認したいことを整理しました。
 
 ### ヨガ初心者が続けられるか不安なとき
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-zen-place-yoga-trial-guide-2026

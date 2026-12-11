@@ -6,6 +6,16 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/authors/author-ito",
+      "destination": "/authors",
+      "permanent": true
+    },
+    {
+      "source": "/authors/author-yamamoto",
+      "destination": "/authors",
+      "permanent": true
+    },
+    {
       "source": "/comparisons/comp-retinol",
       "destination": "/features/feat-winter-medicinal-wrinkle-cream-retinol-anti-aging-2026",
       "permanent": true

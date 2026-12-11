@@ -1014,7 +1014,43 @@ const sitemapHtml = buildHtmlPage({
 });
 writeRouteFiles(['sitemap'], sitemapHtml);
 
-// 4.2. 専属アナリスト一覧（/authors）のプリレンダリング
+// 4.2. 専属アナリスト一覧（/authors）と著者詳細12件のプリレンダリング
+// 著者プロフィールは src/data.ts の AUTHOR_PROFILES が正本。サイトマップ掲載IDと一致させる。
+const authorProfiles = (() => {
+  const dataTs = fs.readFileSync(path.join(projectRoot, 'src', 'data.ts'), 'utf8');
+  const start = dataTs.indexOf('export const AUTHOR_PROFILES');
+  if (start < 0) throw new Error('AUTHOR_PROFILES not found in src/data.ts');
+  const end = dataTs.indexOf('\n];', start);
+  const seg = dataTs.slice(start, end);
+  const profiles = [];
+  const objRe = /\{\s*\n\s*id: '(author-[^']+)'([\s\S]*?)\n\s*\}/g;
+  let m;
+  while ((m = objRe.exec(seg)) !== null) {
+    const body = m[2];
+    const field = (name) => {
+      const fm = body.match(new RegExp(name + ": '([^']*)'"));
+      return fm ? fm[1] : '';
+    };
+    const years = body.match(/experienceYears: (\d+)/);
+    const subs = body.match(/subDepartments: \[([^\]]*)\]/);
+    profiles.push({
+      id: m[1],
+      name: field('name'),
+      role: field('role'),
+      avatarUrl: field('avatarUrl'),
+      avatarAlt: field('avatarAlt'),
+      bio: field('bio'),
+      specialty: field('specialty'),
+      collectionCount: field('collectionCount'),
+      experienceYears: years ? years[1] : '',
+      assignedDepartment: field('assignedDepartment'),
+      subDepartments: subs ? Array.from(subs[1].matchAll(/'([^']*)'/g)).map((x) => x[1]) : []
+    });
+  }
+  if (profiles.length !== 12) throw new Error('AUTHOR_PROFILES count=' + profiles.length + ' expected 12');
+  return profiles;
+})();
+
 const authorsHtml = buildHtmlPage({
   title: 'Qualia 美容分析室 メンバー一覧（編集長・アナリスト12名） | Qualia Navi',
   description: 'Qualia Naviの統括編集長・美容編集長および日本人コスメコレクター10名による専門アナリストチームのプロフィール紹介です。',
@@ -1025,12 +1061,60 @@ const authorsHtml = buildHtmlPage({
     <h1>Qualia 美容分析室 メンバー一覧</h1>
     <p>コスメの長期間実体験テストや使用感比較に基づき、客観的で信頼性の高い検証レポートを発信する専門アナリストチームです。</p>
     <ul>
-      <li><a href="/authors/author-hasumi">蓮見 拓真 (Qualia Navi 統括編集長)</a></li>
-      <li><a href="/authors/author-tachibana">橘 えりか (Qualia Navi 美容編集長)</a></li>
+      ${authorProfiles.map((a) => `<li><a href="/authors/${a.id}">${escapeHtml(a.name)} (${escapeHtml(a.role)})</a> - ${escapeHtml(a.specialty)}</li>`).join('\n      ')}
     </ul>
   </main>`
 });
 writeRouteFiles(['authors'], authorsHtml);
+
+authorProfiles.forEach((author) => {
+  const authoredBlogs = blogs.filter((b) => b.authorId === author.id || b.authorName === author.name).slice(0, 8);
+  const blogListHtml = authoredBlogs.length > 0 ? `
+    <section>
+      <h2>${escapeHtml(author.name)}が執筆・監修した特集記事</h2>
+      <ul>
+        ${authoredBlogs.map((b) => `<li><a href="/features/${b.id}">${escapeHtml(b.title)}</a></li>`).join('\n        ')}
+      </ul>
+    </section>` : '';
+  const subHtml = author.subDepartments.length > 0
+    ? `<p>得意領域: ${author.subDepartments.map((s) => escapeHtml(s)).join(' / ')}</p>` : '';
+  const authorHtml = buildHtmlPage({
+    title: `${author.name} (${author.role}) プロフィール・担当検証記事 | Qualia 美容分析室`,
+    description: escapeHtml(author.bio),
+    canonicalUrl: `https://qualia-navi.vercel.app/authors/${author.id}`,
+    image: author.avatarUrl || 'https://qualia-navi.vercel.app/images/og-default.svg',
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": `https://qualia-navi.vercel.app/authors/${author.id}`,
+      "mainEntity": {
+        "@type": "Person",
+        "name": author.name,
+        "jobTitle": author.role,
+        "description": author.bio,
+        "image": author.avatarUrl,
+        "url": `https://qualia-navi.vercel.app/authors/${author.id}`,
+        "worksFor": { "@type": "Organization", "name": "Qualia 美容分析室" }
+      }
+    },
+    bodyHtml: `<main style="max-width:900px;margin:0 auto;padding:24px;">
+    <p><a href="/authors">メンバー一覧へ戻る</a></p>
+    <h1>${escapeHtml(author.name)}</h1>
+    <p>${escapeHtml(author.role)}</p>
+    ${author.avatarUrl ? `<img src="${escapeHtml(author.avatarUrl)}" alt="${escapeHtml(author.avatarAlt || author.name)}" width="112" height="112" loading="lazy" decoding="async" referrerpolicy="no-referrer" />` : ''}
+    <p>専門ジャンル: ${escapeHtml(author.specialty)}${author.experienceYears ? ` ・ 検証経験 ${escapeHtml(author.experienceYears)}年` : ''}${author.collectionCount ? ` ・ ${escapeHtml(author.collectionCount)}` : ''}</p>
+    <p>${escapeHtml(author.bio)}</p>
+    <section>
+      <h2>担当部門・得意領域</h2>
+      <p>メイン担当: ${escapeHtml(author.assignedDepartment)}</p>
+      ${subHtml}
+    </section>
+    ${blogListHtml}
+  </main>`
+  });
+  writeRouteFiles(['authors', author.id], authorHtml);
+});
+console.log('[Prerender] 著者詳細ページ ' + authorProfiles.length + '件を生成: ' + authorProfiles.map((a) => a.id).join(', '));
 
 // 4.3. 404 Not Found ページの静的生成 (Vercelエッジ対応)
 const notFoundHtml = buildHtmlPage({

@@ -50,13 +50,13 @@ const authors = [
   'author-inoue',
   'author-sasaki',
   'author-takahashi',
+  'author-matsumoto',
   'author-watanabe',
-  'author-ito',
-  'author-yamamoto',
+  'author-kato',
   'author-nakamura',
   'author-kobayashi',
-  'author-kato',
-  'author-yoshida'
+  'author-yoshida',
+  'author-mori'
 ];
 
 let xml = `<?xml version="1.0" encoding="UTF-8"?>

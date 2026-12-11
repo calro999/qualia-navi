@@ -87,19 +87,19 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://qualia-navi.vercel.app/authors/author-matsumoto</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://qualia-navi.vercel.app/authors/author-watanabe</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/authors/author-ito</loc>
-    <lastmod>2026-12-12</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://qualia-navi.vercel.app/authors/author-yamamoto</loc>
+    <loc>https://qualia-navi.vercel.app/authors/author-kato</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -117,13 +117,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/authors/author-kato</loc>
+    <loc>https://qualia-navi.vercel.app/authors/author-yoshida</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://qualia-navi.vercel.app/authors/author-yoshida</loc>
+    <loc>https://qualia-navi.vercel.app/authors/author-mori</loc>
     <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>

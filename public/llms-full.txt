@@ -25,7 +25,7 @@
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
 - **Summary**: 濃度表示と肌の調子で判断する併用の考え方と、朝夜で分ける組み立て方を整理しました。
 
-### アミノ酸シャンプーで頭皮がかゆくなる、洗い方の問題か迷うと
+### アミノ酸シャンプーで頭皮がかゆいとき｜洗い方の見直し
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-amino-acid-shampoo-scalp-itch-2026
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
 - **Summary**: すすぎ残しと予洗いの不足で結果が変わる理由と、洗い方を見直す順番をまとめました。

@@ -8,7 +8,12 @@
 
 ---
 
-## 1. 特集ブログ・10選ガイド (Special Feature Guides: 424件)
+## 1. 特集ブログ・10選ガイド (Special Feature Guides: 425件)
+
+### ナイアシンアミドとレチノールのおすすめの選び方
+- **URL**: https://qualia-navi.vercel.app/features/feat-winter-niacinamide-retinol-serum-order-2026
+- **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
+- **Summary**: ナイアシンアミドとレチノールの役割の違い、一緒に使う順番、使い始めの頻度の目安を整理しました。
 
 ### オルビス 薬用クリアフルシリーズの特徴と使い方
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-orbis-clearfull-guide-2026

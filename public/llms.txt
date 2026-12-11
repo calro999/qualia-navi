@@ -10,12 +10,13 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
 - **Last Mod**: 2026-12-11
 - **Total Product & Feature Articles**: 3051 件
-- **Total Special Feature Guides**: 424 件
+- **Total Special Feature Guides**: 425 件
 - **Total VS Comparisons**: 191 件
 
 ## Main Content Direct Links
 
-### 1. Special Feature Blogs (特集・10選ガイド 全424件)
+### 1. Special Feature Blogs (特集・10選ガイド 全425件)
+- [ナイアシンアミドとレチノールのおすすめの選び方](https://qualia-navi.vercel.app/features/feat-winter-niacinamide-retinol-serum-order-2026): ナイアシンアミドとレチノールの役割の違い、一緒に使う順番、使い始めの頻度の目安を整理しました。
 - [オルビス 薬用クリアフルシリーズの特徴と使い方](https://qualia-navi.vercel.app/features/feat-winter-orbis-clearfull-guide-2026): 大人のニキビ肌に着目した薬用スキンケアシリーズの特徴と使い方を整理しました。
 - [オルビス ザ クレンジング オイルの特徴と使い方](https://qualia-navi.vercel.app/features/feat-winter-orbis-cleansing-oil-guide-2026): メイク落ちと保湿感のバランスに着目したクレンジングオイルの特徴と使い方を整理しました。
 - [ORBIS AMBER（オルビス アンバー）の特徴と使い方](https://qualia-navi.vercel.app/features/feat-winter-orbis-amber-guide-2026): オルビスのエイジングケアシリーズの特徴と使い方、選ぶときの確認ポイントを整理しました。

@@ -5,7 +5,7 @@ import https from 'https';
 console.log('🌐 [Sitemap & IndexNow] 全3,600+ページのXMLサイトマップ自動更新およびBing IndexNow送信を開始します...');
 
 const domain = 'https://qualia-navi.vercel.app';
-const currentDate = new Date().toISOString().split('T')[0];
+const currentDate = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Tokyo' });
 
 // 1. Extract article IDs from articles.json
 const articleIds = [];

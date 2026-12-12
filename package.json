@@ -13,7 +13,8 @@
     "start": "node dist/server.cjs",
     "clean": "rm -rf dist server.js public/sitemap.xml public/pinterest_catalog.xml",
     "lint": "tsc --noEmit",
-    "build-local": "node scripts/generate_catalog.mjs && node scripts/generate_llms_txt.mjs && node scripts/update-sitemap.mjs && npx tsx scripts/generate_pinterest_catalog.ts && vite build && node scripts/prerender.mjs"
+    "build-local": "node scripts/generate_catalog.mjs && node scripts/generate_llms_txt.mjs && node scripts/update-sitemap.mjs && npx tsx scripts/generate_pinterest_catalog.ts && vite build && node scripts/prerender.mjs",
+    "check:jsx": "python3 scripts/check-jsx.py"
   },
   "dependencies": {
     "@google/genai": "^2.4.0",

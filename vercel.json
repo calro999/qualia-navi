@@ -6,6 +6,576 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/articles/art-seo-query-addiction-skin-reflect-fresh-concealer",
+      "destination": "/features/feat-2026-11-concealer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-seo-query-rmk-liquid-foundation-flawless-coverage",
+      "destination": "/features/feat-2026-11-foundation",
+      "permanent": true
+    },
+    {
+      "source": "/articles/feature-gift-for-20s-women-cosmetics-10",
+      "destination": "/features/feat-winter-holiday-coffret-makeup-collection-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-peri-acne-patch-spots-care-ranking-2026",
+      "destination": "/features/feat-2026-11-lotion",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-winter-b16-eye-9-an10002499",
+      "destination": "/features/feat-winter-holiday-coffret-makeup-collection-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-waterproof-silicone-swimming-earplugs-10sen-2026",
+      "destination": "/features/feat-2026-11-body-care",
+      "permanent": true
+    },
+    {
+      "source": "/articles/feature-5-nose-shaper-clip-beauty-lifting",
+      "destination": "/features/feat-2026-11-body-care",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-winter-b16-gft-5-va10000676",
+      "destination": "/features/feat-winter-holiday-coffret-makeup-collection-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-milktea-beige-shampoo-10-ranking-comparison-2026",
+      "destination": "/features/feat-2026-11-shampoo",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-jisoo-blackpink-dior-makeup",
+      "destination": "/features/feat-winter-holiday-coffret-makeup-collection-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-lip26-mo-laneige",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-sachiko-curel-sebum-trouble-care-gel-review",
+      "destination": "/features/feat-2026-11-lotion",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-hair-dye-purple-10-ranking-comparison-2026",
+      "destination": "/features/feat-2026-11-shampoo",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-wonhee-illit-romand-lip-makeup",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-lipliner-colorgram-all-in-one-overlip",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-brushclean-sponge-brush-wash-puff",
+      "destination": "/features/feat-2026-11-body-care",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-liprem-bifesta-eye-lip-makeup-remover",
+      "destination": "/features/feat-2026-11-cleansing",
+      "permanent": true
+    },
+    {
+      "source": "/articles/feature-age-40s-skincare-10",
+      "destination": "/features/feat-2026-11-lotion",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-seo-query-rmk-makeup-base-smoothing",
+      "destination": "/features/feat-2026-11-primer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-scene-lip-mask-stain-free",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-gf-xmas-suqqu-shadow",
+      "destination": "/features/feat-2026-11-eyeshadow",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-bazz-decorte-loose-powder",
+      "destination": "/features/feat-2026-11-face-powder",
+      "permanent": true
+    },
+    {
+      "source": "/articles/feature-gift-for-30s-women-cosmetics-10",
+      "destination": "/features/feat-winter-holiday-coffret-makeup-collection-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-gal-never-die-neverdie-blue",
+      "destination": "/features/feat-winter-holiday-coffret-makeup-collection-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-gf-bday-lunasol-15",
+      "destination": "/features/feat-winter-holiday-coffret-makeup-collection-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-pr-tone-jillstuart",
+      "destination": "/features/feat-2026-11-primer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-peri-hair-serum-essence-repair-2026",
+      "destination": "/features/feat-2026-11-hair-oil",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-yujin-ive-clio-kill-cover-cushion",
+      "destination": "/features/feat-2026-11-foundation",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-pcl-cw-canmake03",
+      "destination": "/features/feat-2026-11-primer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-feat1-manyo-galac",
+      "destination": "/features/feat-2026-11-serum",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-kassa-metal-cooling-scalp-kassa",
+      "destination": "/features/feat-2026-11-shampoo",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-yujin-ive-clio-blush-highlighter",
+      "destination": "/features/feat-2026-11-cheek",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-gf-xmas-jill-blush",
+      "destination": "/features/feat-2026-11-cheek",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-silksch-coco-silk-hair-scrunchie-set",
+      "destination": "/features/feat-2026-11-shampoo",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-ag-30s-sk-decorte-lipo",
+      "destination": "/features/feat-2026-11-lotion",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-gf-30s-decorte-lipo",
+      "destination": "/features/feat-winter-holiday-coffret-makeup-collection-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-peri-face-powder-matte-glow-ranking-2026",
+      "destination": "/features/feat-2026-11-face-powder",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-gf-frd-laka-lip",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-gf-u5k-decorte-pow",
+      "destination": "/features/feat-2026-11-face-powder",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-gal-never-die-chocolate-barmine",
+      "destination": "/features/feat-winter-holiday-coffret-makeup-collection-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/feature-personal-color-warm-autumn-lip-10",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-winter-b13-eym-5-se10001317",
+      "destination": "/features/feat-winter-holiday-coffret-makeup-collection-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-feat8-avene-cicalfate-cream",
+      "destination": "/features/feat-2026-11-cream",
+      "permanent": true
+    },
+    {
+      "source": "/articles/feature-sho-hirano-ysl-beauty-complete-guide",
+      "destination": "/features/feat-winter-holiday-coffret-makeup-collection-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-autumn-ettusais-eye-edition",
+      "destination": "/features/feat-2026-11-eye-makeup",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-aespa-mise-en-scene-perfect-serum",
+      "destination": "/features/feat-2026-11-hair-oil",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-essential-premium-sanrio-hellokitty-2026",
+      "destination": "/features/feat-2026-11-shampoo",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-mascbase-pmu-waterproof-curl-fix-primer",
+      "destination": "/features/feat-2026-11-eye-makeup",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-megumi-cleansing-peeling-skincare",
+      "destination": "/features/feat-2026-11-cleansing",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-peri-lip-balm-treatment-ranking-2026",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-feat1-anua-darkspot",
+      "destination": "/features/feat-2026-11-serum",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-sashihara-rino-favorite-luxury-skincare",
+      "destination": "/features/feat-2026-11-lotion",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-sens-avene-eau-thermale-spring-water-mist",
+      "destination": "/features/feat-2026-11-lotion",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-seo-query-mens-facial-device-effect",
+      "destination": "/features/feat-2026-11-beauty-device",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-white-platinum-shampoo-10-ranking-comparison-2026",
+      "destination": "/features/feat-2026-11-shampoo",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-gf-gf-chanel-flash",
+      "destination": "/features/feat-winter-holiday-coffret-makeup-collection-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-sana-twice-missha-cushion-foundation",
+      "destination": "/features/feat-2026-11-foundation",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-cmp-lp-chanel-75",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-fixmist-shiseido-dprogram-allerbarrier-mist",
+      "destination": "/features/feat-2026-11-keep-mist",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-peri-ahoge-stick-drugstore-ranking-2026",
+      "destination": "/features/feat-2026-11-shampoo",
+      "permanent": true
+    },
+    {
+      "source": "/articles/feature-autumn-lips-cool-winter-10",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-colorcorr-cezanne-make-keep-base-blue",
+      "destination": "/features/feat-2026-11-primer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-seo-query-dior-backstage-eye-palette-multifinish",
+      "destination": "/features/feat-2026-11-eyeshadow",
+      "permanent": true
+    },
+    {
+      "source": "/articles/feature-personal-color-warm-spring-lip-10",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/feature-primer-dry-skin-moisture-10",
+      "destination": "/features/feat-2026-11-primer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-pr1k-cezanne-primer",
+      "destination": "/features/feat-2026-11-primer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-browmasc-dejavu-eyebrow-color-film",
+      "destination": "/features/feat-2026-11-eyebrow",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-mega10-shea-bodycream-loccitane-pure-shea-butter",
+      "destination": "/features/feat-2026-11-cream",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-ag-40s-sk-shiseido-ulti",
+      "destination": "/features/feat-2026-11-lotion",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-lip26-mo-dior001",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-lip26-st-kate10",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-mega10-eye-serum-lancome-genifique-light-pearl",
+      "destination": "/features/feat-2026-11-eye-care",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-silkbelly-organic-maternity-silk-warmer",
+      "destination": "/features/feat-2026-11-body-care",
+      "permanent": true
+    },
+    {
+      "source": "/articles/feature-2026-autumn-foundation-recommended-10",
+      "destination": "/features/feat-2026-11-foundation",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-ag-20s-sk-vt-reedle",
+      "destination": "/features/feat-2026-11-lotion",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-lip26-ne-fwee01",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-cosme-kuchikomi-review-2026-real",
+      "destination": "/features/feat-2026-11-monthly-cosme-grand-hub",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-cosme-osusume-70s-seniors-2026",
+      "destination": "/features/feat-2026-11-monthly-cosme-grand-hub",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-hair-dye-orange-terracotta-10-ranking-comparison-2026",
+      "destination": "/features/feat-2026-11-shampoo",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-niziu-visee-panorama-eye-palette",
+      "destination": "/features/feat-2026-11-eyeshadow",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-shaver-koizumi-face-shaver-washable",
+      "destination": "/features/feat-winter-sonic-face-shaver-eyebrow-peach-fuzz-trimmer-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-ag-20s-sk-anua",
+      "destination": "/features/feat-2026-11-serum",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-lip26-gl-fujiko03",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-lip26-ne-visee850",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-comb-dup-eyelash-comb-separator",
+      "destination": "/features/feat-2026-11-eye-makeup",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-cosme-jitan-allinone-2026",
+      "destination": "/features/feat-2026-11-lotion",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-eyebrowtmpl-men-women-brow-grooming-kit",
+      "destination": "/features/feat-2026-11-eyebrow",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-mega10-eyebrow-pencil-cezanne-super-slim-eyebrow",
+      "destination": "/features/feat-2026-11-eyebrow",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-mega10-niacinamide-cosdebaha-niacinamide-20-serum",
+      "destination": "/features/feat-2026-11-serum",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-peri-overnight-lip-pack-repair-2026",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-rakuten-campaign-monthly-calendar-timing",
+      "destination": "/features/feat-2026-11-monthly-cosme-grand-hub",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-spotcon-shiseido-spotscover-foundation",
+      "destination": "/features/feat-2026-11-concealer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-winter-b20-scp-7-od10014492",
+      "destination": "/features/feat-winter-holiday-coffret-makeup-collection-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-wonjungyo-daily-mood-up-palette",
+      "destination": "/features/feat-2026-11-eyeshadow",
+      "permanent": true
+    },
+    {
+      "source": "/articles/feature-lesserafim-cosmetics-complete-guide",
+      "destination": "/features/feat-winter-holiday-coffret-makeup-collection-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-cmp-lp-cezanne-05",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-gf-20s-decorte-powder",
+      "destination": "/features/feat-2026-11-face-powder",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-feat5-drcilabo-enrich-lift",
+      "destination": "/features/feat-2026-11-cream",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-geo-okayama-allie",
+      "destination": "/features/feat-2026-11-primer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-mega10-concealer-thesaem-cover-perfection-tip",
+      "destination": "/features/feat-2026-11-concealer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-mega10-gel-eyeliner-canmake-creamy-touch-liner",
+      "destination": "/features/feat-2026-11-eye-makeup",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-peri-heat-protect-hair-oil-iron-2026",
+      "destination": "/features/feat-2026-11-hair-oil",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-peri-uv-stick-sunscreen-touch-up-2026",
+      "destination": "/features/feat-2026-11-primer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-cmp-lp-opera-05",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-lip26-pi-excel-velvet",
+      "destination": "/features/feat-2026-11-lipstick",
+      "permanent": true
+    },
+    {
+      "source": "/articles/product-pcl-cs-cezanne05",
+      "destination": "/features/feat-2026-11-primer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-peri-carbonated-foam-face-wash-2026",
+      "destination": "/features/feat-2026-11-cleansing",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-peri-clay-facial-wash-keana-ranking-2026",
+      "destination": "/features/feat-2026-11-cleansing",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-nailoil-blossom-fragrance-cuticle-oil-pen",
+      "destination": "/features/feat-2026-11-fragrance",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-seo-query-kerastase-chronologiste-oil-luxury-care",
+      "destination": "/features/feat-2026-11-hair-oil",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-aegyo-cezanne-drawing-double-eyelid",
+      "destination": "/features/feat-2026-11-concealer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/feature-5-silk-belly-warmer-body-care",
+      "destination": "/features/feat-2026-11-body-care",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-silkleg-loose-fit-night-leg-relaxation",
+      "destination": "/features/feat-2026-11-body-care",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-kassa-rosequartz-scalp-kassa-comb",
+      "destination": "/features/feat-2026-11-shampoo",
+      "permanent": true
+    },
+    {
       "source": "/articles/art-wonjungyo-metal-shower-pencil-aegyo-sal",
       "destination": "/features/feat-winter-aegyo-sal-liner-concealer-pencil-2026",
       "permanent": true

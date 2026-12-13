@@ -6,6 +6,61 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/articles/art-wonjungyo-metal-shower-pencil-aegyo-sal",
+      "destination": "/features/feat-winter-aegyo-sal-liner-concealer-pencil-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-scalplotion-mediquick-h-scalp-lotion",
+      "destination": "/features/feat-winter-medicinal-scalp-moisture-lotion-ceramide-2026",
+      "permanent": true
+    },
+    {
+      "source": "/comparisons/comp-shampoo",
+      "destination": "/features/feat-2026-11-shampoo",
+      "permanent": true
+    },
+    {
+      "source": "/comparisons/comp-mass-42",
+      "destination": "/comparisons",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-shaver-flawless-face-hair-remover",
+      "destination": "/features/feat-winter-sonic-face-shaver-eyebrow-peach-fuzz-trimmer-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-sachiko-tfit-concealer-mina-twice",
+      "destination": "/features/feat-2026-11-concealer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-sachiko-concealer-tekari-non-greasy-luxury",
+      "destination": "/features/feat-2026-11-concealer",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-browmasc-romand-han-all-brow-cara",
+      "destination": "/features/feat-2026-11-eyebrow",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-winter-b6-tone-3-me10006072",
+      "destination": "/features/feat-winter-toneup-color-primer-glow-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-momo-twice-wonjungyo-doll-makeup",
+      "destination": "/features/feat-winter-aegyo-sal-liner-concealer-pencil-2026",
+      "permanent": true
+    },
+    {
+      "source": "/articles/art-karina-aespa-luxury-makeup",
+      "destination": "/features/feat-2026-11-eye-makeup",
+      "permanent": true
+    },
+    {
       "source": "/authors/author-ito",
       "destination": "/authors",
       "permanent": true

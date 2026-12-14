@@ -10,12 +10,16 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
 - **Last Mod**: 2026-12-14
 - **Total Product & Feature Articles**: 6060 件
-- **Total Special Feature Guides**: 432 件
+- **Total Special Feature Guides**: 436 件
 - **Total VS Comparisons**: 191 件
 
 ## Main Content Direct Links
 
-### 1. Special Feature Blogs (特集・10選ガイド 全432件)
+### 1. Special Feature Blogs (特集・10選ガイド 全436件)
+- [20代女性へのホリデーギフト、何を選べば外さないか迷うとき](https://qualia-navi.vercel.app/features/feat-holiday-gift-20s-women-2026): 20代の彼女や友達へのホリデーギフトは、予算と色選びで失敗が決まります。友達は3,000円前後、彼女は5,000円前後を目安に、色の好みが分からない場合に安全なリップケアやハンドケ
+- [30代女性へのホリデーギフト、予算と関係性で迷うとき](https://qualia-navi.vercel.app/features/feat-holiday-gift-30s-women-2026): 30代女性へのホリデーギフトは、相手の生活リズムが見えていないと失敗しやすくなります。友達・彼女・妻・同僚の関係性別に予算目安を分け、忙しい日常でも使い切れるハンドケアやリップオイ
+- [40代女性へのホリデーギフト、失敗しない選び方と予算別おすす](https://qualia-navi.vercel.app/features/feat-holiday-gift-40s-women-2026): 40代女性へのホリデーギフトは、乾燥対策になること、顔色に明るさを足す方向であること、手間が増えないことの3条件で選ぶと失敗しにくくなります。友達や同僚向けの5,000円前後から、
+- [50代女性へのホリデーギフト、自分へのご褒美と母への贈り物](https://qualia-navi.vercel.app/features/feat-holiday-gift-50s-women-2026): 50代女性へのホリデーギフトは、自分へのご褒美と母や義母への贈り物で選び方が変わります。乾燥対策と使いやすさ、香りの穏やかさを基準に、ボディケアや入浴アイテムからアドベントカレンダ
 - [ヤーマンの脱毛器、口コミが割れていて決められないとき](https://qualia-navi.vercel.app/features/feat-winter-yaman-ipl-review-conditions-2026): 部位・冷却・続けた回数で評価が分かれる理由と、買う前に仕様で確かめる4点を整理しました。
 - [暖かい香りの香水、重く感じてつけられなくなるとき](https://qualia-navi.vercel.app/features/feat-winter-warm-fragrance-heavy-feeling-2026): 量とつける場所で重さが変わる理由と、暖かい香りを軽くまとう工夫をまとめました。
 - [ナイアシンアミドとレチノール、同じ夜に重ねていいか迷うとき](https://qualia-navi.vercel.app/features/feat-winter-niacinamide-retinol-same-night-2026): 濃度表示と肌の調子で判断する併用の考え方と、朝夜で分ける組み立て方を整理しました。

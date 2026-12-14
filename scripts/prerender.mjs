@@ -402,7 +402,7 @@ function buildThreeMallPriceBoxHtml(item, checkDate = '2026年11月調査') {
   const cleanKeyword = rawTitle
     .replace(/【.*?】/g, ' ')
     .replace(/\[.*?\]/g, ' ')
-    .replace(/(最新|限定|正規品|公式|徹底検証|口コミ|送料無料|評判|最安値)/g, ' ')
+    .replace(/(最新|限定|正規品|公式|確認|口コミ|送料無料|評判|最安値)/g, ' ')
     .trim()
     .split(/\s+/)[0] || rawTitle.slice(0, 15);
   const encoded = encodeURIComponent(cleanKeyword);
@@ -573,7 +573,7 @@ articles.forEach((art, index) => {
   const isContentArticle = !!(art.content && (!art.features || art.features.length === 0));
 
   const rawName = art.productName || art.title || 'コスメ';
-  const baseTitle = art.title || `【2026年最新】${rawName} 徹底検証レビュー`;
+  const baseTitle = art.title || `【2026年最新】${rawName} 確認レビュー`;
   const fullTitleText = baseTitle.includes('Qualia Navi') ? baseTitle : `${baseTitle} | Qualia Navi`;
   const h1Text = escapeHtml(baseTitle);
   const title = escapeHtml(fullTitleText);
@@ -581,7 +581,7 @@ articles.forEach((art, index) => {
   const rawPrice = art.rakutenPrice ? `参考価格: ${art.rakutenPrice}。` : '';
   const rawPros = art.pros && art.pros.length > 0 ? `注目特徴: ${art.pros.slice(0, 2).join('・')}。` : '';
   const baseIntro = (art.introText || art.description || '').replace(/\s+/g, ' ').trim();
-  const fullDescText = (art.description ? String(art.description) : (baseIntro ? `${baseIntro} ${rawPrice}${rawPros}` : `${rawName}の処方設計・使用感・メリットと注意点を徹底検証。${rawPros}${rawPrice}`)).slice(0, 155);
+  const fullDescText = (art.description ? String(art.description) : (baseIntro ? `${baseIntro} ${rawPrice}${rawPros}` : `${rawName}の処方設計・使用感・メリットと注意点を確認。${rawPros}${rawPrice}`)).slice(0, 155);
   const description = escapeHtml(fullDescText);
   const image = normalizeImageUrl(art.imageUrl || art.thumbnail || art.image);
   const categoryLabel = escapeHtml(art.categoryLabel || art.category || '美容・コスメ特集');
@@ -992,7 +992,7 @@ blogs.forEach((blog) => {
 // 4. インデックス一覧ページ（/features, /comparisons, /sitemap）のプリレンダリング
 const featuresIndexHtml = buildHtmlPage({
   title: 'コスメ・美容 特集記事一覧｜10選・お悩み別ガイド | Qualia Navi',
-  description: 'プロ厳選10選や悩み別・成分別・パーソナルカラー別の特集記事全315本以上を網羅。Qualia 美容分析室による徹底検証レポート一覧。',
+  description: 'プロ厳選10選や悩み別・成分別・パーソナルカラー別の特集記事全315本以上を網羅。Qualia 美容分析室による確認レポート一覧。',
   canonicalUrl: 'https://qualia-navi.vercel.app/features',
   image: 'https://qualia-navi.vercel.app/images/og-default.svg',
   jsonLd: { "@context": "https://schema.org", "@type": "CollectionPage", "name": "コスメ・美容 特集記事一覧", "url": "https://qualia-navi.vercel.app/features" },
@@ -1205,7 +1205,7 @@ seasonalRankingRoutes.forEach(r => {
 // 5. トップページの静的セマンティックHTML＆WebSite/Organization構造化データ
 const topCanonicalUrl = "https://qualia-navi.vercel.app";
 const topTitle = "Qualia Navi｜プチプラ・デパコス・韓国コスメの比較検証メディア";
-const topDesc = "透明感引き立つ最新スキンケア、デパコス・プチプラ、話題の韓国コスメをQualia美容分析室が徹底検証！楽天市場の最安値・口コミ情報をリアルタイムナビゲート。";
+const topDesc = "透明感引き立つ最新スキンケア、デパコス・プチプラ、話題の韓国コスメをQualia美容分析室が確認！楽天市場の最安値・口コミ情報をリアルタイムナビゲート。";
 const topJsonLd = {
   "@context": "https://schema.org",
   "@graph": [

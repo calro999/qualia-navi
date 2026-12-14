@@ -323,9 +323,9 @@ export function buildComparisonTitle({ rawTitle, nameA, nameB }) {
   return truncateWidth(`${a} vs ${b}｜違いを比較`, 58, 0);
 }
 
-export function buildArticleDescription({ id, rawTitle, cleanProdName, categoryLabel, categorySub, priceStr, isContentArticle }) {
+export function buildArticleDescription({ id, rawTitle, cleanProdName, categoryLabel, categorySub, priceStr, isContentArticle, subtitle, introText, contentMarkdown }) {
   if (isContentArticle) {
-    return buildFeatureDescription({ theme: extractTheme(rawTitle), n: extractCount(rawTitle, ''), topNames: [], subtitle: '' });
+    return buildFeatureDescription({ theme: extractTheme(rawTitle), n: extractCount(rawTitle, subtitle || ''), subtitle: subtitle || '', slug: id, title: rawTitle, introText: introText || '', contentMarkdown: contentMarkdown || '' });
   }
   const name = shortName(cleanProdName || rawTitle, 44, 14);
   const sub = String(categorySub || '').split('・')[0].trim();
@@ -342,14 +342,81 @@ export function buildArticleDescription({ id, rawTitle, cleanProdName, categoryL
   return d;
 }
 
-export function buildFeatureDescription({ theme, n, topNames, subtitle, slug }) {
+// [2026-12-14] 説明文は各ページ自身の副題・導入文・本文から組み立てる。
+// 旧実装は recommendedItemCodes 先頭商品名（無関係カテゴリの商品が混入）を
+// 全特集へ流し込み、定型汚染（例: 美白美容液ページにヘアケアブランド名）を生んでいた。
+function cleanDescText(raw) {
+  return String(raw || '')
+    .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+    .replace(/<[^>]+>/g, '')
+    .replace(/\*\*/g, '')
+    .replace(/`/g, '')
+    .replace(/\s+/g, ' ')
+    .replace(/[!！]/g, '。')
+    .replace(/。+/g, '。')
+    .trim();
+}
+
+function descSentences(raw) {
+  const text = cleanDescText(raw);
+  const found = text.match(/[^。]+。/g) || [];
+  return found.map((x) => x.trim()).filter((x) => x.length >= 8);
+}
+
+function contentDescSentences(markdown) {
+  const out = [];
+  for (const rawLine of String(markdown || '').split('\n')) {
+    const line = rawLine.trim();
+    if (!line || line.startsWith('#') || line.startsWith('|') || line.startsWith('-') || line.startsWith('<') || line === '---') continue;
+    if (line.includes('プロモーション')) continue;
+    if (/^(Q\d*|A)[.．]/.test(line)) continue;
+    for (const sentence of descSentences(line)) {
+      if (sentence.length < 15) continue;
+      if (/^(といった|など|そして、|また、)/.test(sentence)) continue;
+      out.push(sentence);
+    }
+  }
+  return out;
+}
+
+export function buildFeatureDescription({ theme, n, subtitle, slug, title, introText, contentMarkdown }) {
   if (slug && DESC_OVERRIDES[slug]) return DESC_OVERRIDES[slug];
-  const names = (topNames || []).map((x) => shortName(x, 16)).filter(Boolean).slice(0, 3);
-  const head = n ? `${theme}のおすすめ${n}選を徹底比較しました。` : `${theme}の人気アイテムを徹底比較しました。`;
-  const mid = names.length
-    ? `${names.join('、')}など、人気アイテムの価格・口コミを検証しています。`
-    : '人気アイテムの価格・口コミ・選び方を検証しています。';
-  return head + mid + '失敗しない選び方のポイントもまとめました。';
+  const seen = new Set();
+  const ownSentences = [];
+  for (const source of [subtitle, introText]) {
+    for (const sentence of descSentences(source)) {
+      if (!seen.has(sentence)) {
+        seen.add(sentence);
+        ownSentences.push(sentence);
+      }
+    }
+  }
+  let desc = '';
+  for (const sentence of ownSentences) {
+    if (desc.length + sentence.length <= 160) desc += sentence;
+    if (desc.length >= 120) break;
+  }
+  if (desc.length < 120) {
+    for (const sentence of contentDescSentences(contentMarkdown)) {
+      if (seen.has(sentence) || desc.includes(sentence)) continue;
+      if (desc.length + sentence.length <= 160) {
+        desc += sentence;
+        seen.add(sentence);
+      }
+      if (desc.length >= 120) break;
+    }
+  }
+  if (desc.length >= 80) return desc;
+  const base = cleanDescText(subtitle || introText || title || theme);
+  if (base.length >= 40) {
+    const cut = base.slice(0, 155);
+    const clause = cut.lastIndexOf('、');
+    return (clause >= 60 ? cut.slice(0, clause) : cut.replace(/[、・\s]+$/, '')) + '。';
+  }
+  const subject = cleanDescText(theme || title || 'この特集');
+  return n
+    ? `${subject}のおすすめ${n}選について、悩み別に合うタイプと、買う前に確認したい仕様・使い方のポイントを整理しました。`
+    : `${subject}について、悩みに合う選び方と、買う前に確認したい仕様・使い方のポイントを整理しました。`;
 }
 
 export function buildComparisonDescription({ rawTitle, verdictSummary, nameA, nameB }) {

@@ -438,7 +438,10 @@ articles.forEach(art => {
       categoryLabel: normCatLabel,
       categorySub: art.categorySub || '',
       priceStr,
-      isContentArticle
+      isContentArticle,
+      subtitle: art.subtitle || '',
+      introText: art.introText || '',
+      contentMarkdown: art.contentMarkdown || art.content || art.reviewBody || ''
     }),
     features: features.slice(0, 2),
     pros: pros.slice(0, 2),
@@ -544,15 +547,20 @@ if (fs.existsSync(dataTsPath)) {
         });
       }
 
-      const catalogById = new Map(catalog.map((c) => [c.id, c]));
       blogs.forEach((b) => {
         const theme = extractTheme(b.title || '');
         const n = extractCount(b.title || '', b.subtitle || '');
-        const topNames = (b.recommendedItemCodes || []).slice(0, 3).map((code) => {
-          const hit = catalogById.get(code);
-          return hit ? hit.productName : '';
-        }).filter(Boolean);
-        b.description = buildFeatureDescription({ theme, n, topNames, subtitle: b.subtitle || '', slug: b.slug || b.id || '' });
+        // [2026-12-14] 説明文は特集自身の副題・導入文・本文から生成する。
+        // recommendedItemCodes の商品名流し込みは無関係ブランド混入の原因のため廃止。
+        b.description = buildFeatureDescription({
+          theme,
+          n,
+          subtitle: b.subtitle || '',
+          slug: b.slug || b.id || '',
+          title: b.title || '',
+          introText: b.introText || '',
+          contentMarkdown: b.contentMarkdown || ''
+        });
         b.title = buildFeatureTitle({ rawTitle: b.title || '', subtitle: b.subtitle || '', slug: b.slug || b.id || '' });
       });
       comparisons.forEach((c) => {

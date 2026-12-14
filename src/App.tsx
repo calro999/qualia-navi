@@ -48,6 +48,30 @@ const PageLoadingFallback = () => (
   </div>
 );
 
+// [2026-12-14] トップから主要案件・着地ページへの導線（prerender.mjs の静的版と同一20件）
+const TOP_OFFER_FEATURES = [
+  { href: '/features/feat-winter-ipl-hair-removal-device-smooth-skin-2026', title: '家庭用IPL光美容器おすすめ10選｜価格と口コミを比較' },
+  { href: '/features/feat-winter-warm-fragrance-perfume-how-to-2026', title: '冬に合う暖かい香りの香水｜選び方とつける場所' },
+  { href: '/features/feat-winter-niacinamide-retinol-serum-order-2026', title: 'ナイアシンアミドとレチノールのおすすめの選び方' },
+  { href: '/features/feat-winter-brightening-serum-how-to-choose-2026', title: '美白美容液の選び方｜有効成分の確認' },
+  { href: '/features/feat-winter-outbath-treatment-milk-oil-difference-2026', title: 'ヘアミルクとヘアオイルどっちがいい｜違いと使う順番' },
+  { href: '/features/feat-winter-zen-place-yoga-trial-guide-2026', title: 'ヨガ初心者が続けられるか不安なとき' },
+  { href: '/features/feat-winter-shoulder-stiffness-daily-habits-2026', title: '肩こりがつらい日が続くとき' },
+  { href: '/features/feat-winter-haricchi-premium-rich-plus-guide-2026', title: 'ハリッチ プレミアムリッチプラスの特徴と使い方' },
+  { href: '/features/feat-winter-moist-patch-needle-guide-2026', title: 'モイストパッチの特徴と使い方｜ニードルパッチ' },
+  { href: '/features/feat-winter-mirable-zero-shower-head-guide-2026', title: 'ミラブルzeroの特徴と選び方｜シャワーヘッド' },
+  { href: '/features/feat-winter-laeisis-skincare-guide-2026', title: 'Laeisis（ラエイシス）の特徴と使い方' },
+  { href: '/features/feat-winter-orbis-clearfull-guide-2026', title: 'オルビス 薬用クリアフルシリーズの特徴と使い方' },
+  { href: '/features/feat-winter-orbis-cleansing-oil-guide-2026', title: 'オルビス ザ クレンジング オイルの特徴と使い方' },
+  { href: '/features/feat-winter-orbis-amber-guide-2026', title: 'ORBIS AMBER（オルビス アンバー）の特徴と使い方' },
+  { href: '/features/feat-winter-orbis-brightening-serum-guide-2026', title: 'オルビス ブライトニング セラムの特徴と使い方' },
+  { href: '/features/feat-winter-orbis-aquanist-guide-2026', title: 'オルビスアクアニストの特徴と使い方｜保湿ケア' },
+  { href: '/features/feat-winter-aging-care-lotion-how-to-use-2026', title: 'エイジングケア化粧水の使い方｜順番と量の基本' },
+  { href: '/features/feat-winter-carbonic-acid-pack-how-to-2026', title: '炭酸パックの使い方と頻度｜週何回が目安' },
+  { href: '/features/feat-winter-ceramide-apply-or-drink-2026', title: 'セラミドは塗る・飲むどっち｜違いと選び方' },
+  { href: '/features/feat-winter-needle-patch-how-to-frequency-2026', title: 'ニードルパッチの使い方と頻度｜目元ケア' },
+];
+
 export default function App() {
   const [currentPath, setCurrentPath] = useState(window.location.pathname + window.location.search);
   const [isFavoritesOpen, setIsFavoritesOpen] = useState(false);
@@ -354,6 +378,27 @@ export default function App() {
               </div>
             </div>
           </div>
+        )}
+        {(currentPath === '/' || currentPath === '') && (
+          <section className="mb-6 rounded-2xl bg-white border border-rose-100 p-4 sm:p-5 shadow-sm">
+            <h2 className="text-base sm:text-lg font-extrabold text-slate-900">悩み別ガイド・注目ブランドの特徴と使い方</h2>
+            <p className="text-xs sm:text-sm text-slate-600 mt-1 mb-3">
+              美白美容液の選び方、家庭用IPL光美容器、オルビス各シリーズ、ヨガ体験や肩こり対策など、悩みから読めるガイドをまとめました。
+            </p>
+            <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-2">
+              {TOP_OFFER_FEATURES.map((item) => (
+                <li key={item.href}>
+                  <a
+                    href={item.href}
+                    onClick={(e) => { e.preventDefault(); navigateTo(item.href); }}
+                    className="block rounded-xl border border-rose-100 bg-rose-50/50 px-3 py-2 text-xs sm:text-sm font-bold text-slate-800 hover:bg-rose-50 hover:text-rose-700 transition-colors"
+                  >
+                    {item.title}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
         )}
         <Suspense fallback={<PageLoadingFallback />}>
           {renderCurrentPage()}

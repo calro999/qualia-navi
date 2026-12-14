@@ -310,16 +310,21 @@ ${lis}
         </nav>`;
 }
 
-// 「**Q. 質問** / A. 回答」形式からFAQを抽出（seoGeo.tsと同一ロジック）
+// FAQ抽出（2026-12-14拡張）: 本文にある質問・回答だけを構造化データ化する。
+// 対応形式: 「**Q. 質問** / A. 回答」と、FAQ見出し配下の「### Q1. 質問 / A. 回答」「### 質問？ / 回答段落」。
 function extractFaqsFromMarkdown(mdText) {
   const faqs = [];
   if (!mdText) return faqs;
   const lines = String(mdText).split('\n');
   let currentQ = null;
   let answerLines = [];
+  let inFaqSection = false;
   const flush = () => {
     if (currentQ) {
-      const answer = stripMarkdownInline(answerLines.join(' '));
+      const answer = stripMarkdownInline(answerLines.join(' '))
+        .replace(/^(A[.．:：]\s*)/, '')
+        .replace(/\s+/g, ' ')
+        .trim();
       if (answer) faqs.push({ question: currentQ, answer });
     }
     currentQ = null;
@@ -327,21 +332,37 @@ function extractFaqsFromMarkdown(mdText) {
   };
   for (const raw of lines) {
     const line = raw.trim();
-    const qm = line.match(/^\*\*Q\.\s*(.+?)\*\*$/);
-    if (qm) {
+    if (/^#{1,3}\s/.test(line) && (line.includes('よくある質問') || /\bFAQ\b/.test(line))) {
       flush();
-      currentQ = stripMarkdownInline(qm[1]);
+      inFaqSection = true;
       continue;
     }
+    if (inFaqSection && /^##\s/.test(line) && !/^##\s*Q/.test(line)) {
+      flush();
+      inFaqSection = false;
+      continue;
+    }
+    const boldQ = line.match(/^\*\*Q\d*[.．]\s*(.+?)\*\*$/);
+    if (boldQ) {
+      flush();
+      currentQ = stripMarkdownInline(boldQ[1]);
+      continue;
+    }
+    if (inFaqSection) {
+      const headingQ = line.match(/^#{2,4}\s*Q\d*[.．:：]\s*(.+)$/) || line.match(/^#{2,4}\s*(.+[？?])$/);
+      if (headingQ) {
+        flush();
+        currentQ = stripMarkdownInline(headingQ[1]);
+        continue;
+      }
+    }
     if (currentQ) {
-      if (/^#{1,4}\s/.test(line) || /^\*\*Q\./.test(line) || line === '---') {
+      if (/^#{1,4}\s/.test(line) || line === '---') {
         flush();
         continue;
       }
-      if (line.startsWith('A. ')) {
-        answerLines.push(line.slice(3));
-      } else if (answerLines.length > 0 && line) {
-        answerLines.push(line);
+      if (line) {
+        answerLines.push(line.replace(/^\*\*A\.\*\*\s*/, '').replace(/^A[.．:：]\s*/, ''));
       }
     }
   }
@@ -860,7 +881,7 @@ blogs.forEach((blog) => {
   if (!blog.id) return;
   const canonicalUrl = `https://qualia-navi.vercel.app/features/${blog.id}`;
   const title = escapeHtml(blog.title);
-  const description = escapeHtml((blog.description || blog.introText || blog.subtitle || `${blog.title}の特選ガイド。`).slice(0, 155));
+  const description = escapeHtml(blog.description || blog.introText || blog.subtitle || `${blog.title}の特選ガイド。`);
   const image = normalizeImageUrl(blog.coverImage);
   const parsedBody = markdownToSemanticHtml(blog.contentMarkdown || '');
 
@@ -1234,6 +1255,41 @@ const topArticlesCards = topFeaturedArticles.map(a => `
   </article>
 `).join('');
 
+// [2026-12-14] トップから主要案件・着地ページへの静的導線（監査24件のうち優先20件）
+const topOfferFeatureIds = [
+  'feat-winter-ipl-hair-removal-device-smooth-skin-2026',
+  'feat-winter-warm-fragrance-perfume-how-to-2026',
+  'feat-winter-niacinamide-retinol-serum-order-2026',
+  'feat-winter-brightening-serum-how-to-choose-2026',
+  'feat-winter-outbath-treatment-milk-oil-difference-2026',
+  'feat-winter-zen-place-yoga-trial-guide-2026',
+  'feat-winter-shoulder-stiffness-daily-habits-2026',
+  'feat-winter-haricchi-premium-rich-plus-guide-2026',
+  'feat-winter-moist-patch-needle-guide-2026',
+  'feat-winter-mirable-zero-shower-head-guide-2026',
+  'feat-winter-laeisis-skincare-guide-2026',
+  'feat-winter-orbis-clearfull-guide-2026',
+  'feat-winter-orbis-cleansing-oil-guide-2026',
+  'feat-winter-orbis-amber-guide-2026',
+  'feat-winter-orbis-brightening-serum-guide-2026',
+  'feat-winter-orbis-aquanist-guide-2026',
+  'feat-winter-aging-care-lotion-how-to-use-2026',
+  'feat-winter-carbonic-acid-pack-how-to-2026',
+  'feat-winter-ceramide-apply-or-drink-2026',
+  'feat-winter-needle-patch-how-to-frequency-2026'
+];
+const topOfferCards = topOfferFeatureIds
+  .map((id) => blogs.find((b) => b.id === id))
+  .filter(Boolean)
+  .map((b) => `
+    <article style="background:#ffffff;border:1px solid #ffe4e6;border-radius:16px;padding:16px;">
+      <h3 style="font-size:0.95rem;font-weight:700;line-height:1.4;margin:0 0 8px;color:#0f172a;">
+        <a href="/features/${b.id}" style="color:#0f172a;text-decoration:none;">${escapeHtml(b.title)}</a>
+      </h3>
+      <p style="font-size:0.8rem;color:#64748b;line-height:1.5;margin:0;">${escapeHtml((b.subtitle || b.introText || '').slice(0, 90))}</p>
+    </article>`)
+  .join('');
+
 const topBodyHtml = `
   <div style="min-height:100vh;background-color:#fdfaf8;font-family:sans-serif;color:#0f172a;padding:16px 8px;">
     <header style="max-width:1100px;margin:0 auto 32px;text-align:center;">
@@ -1254,6 +1310,13 @@ const topBodyHtml = `
           <a href="/features/feat-face-pointer-7th-furusato-2026" style="display:inline-block;background:#e11d48;color:#fff;font-weight:800;font-size:0.9rem;padding:10px 18px;border-radius:9999px;text-decoration:none;">FACE POiNTER 7th特集を見る →</a>
           <a href="/features/feat-furusato-tax-beauty" style="display:inline-block;background:#fff;color:#be123c;font-weight:800;font-size:0.9rem;padding:10px 18px;border-radius:9999px;text-decoration:none;border:1px solid #fda4af;">ふるさと納税で美容品を見る →</a>
         </p>
+      </section>
+      <section style="background:#fff;border:1px solid #ffe4e6;border-radius:20px;padding:28px;margin-bottom:32px;">
+        <h2 style="font-size:1.35rem;font-weight:800;color:#be123c;margin:0 0 8px;">悩み別ガイド・注目ブランドの特徴と使い方</h2>
+        <p style="color:#475569;font-size:0.95rem;line-height:1.7;margin:0 0 20px;">美白美容液の選び方、家庭用IPL光美容器、オルビス各シリーズ、ヨガ体験や肩こり対策など、悩みから読めるガイドをまとめました。</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill, minmax(300px, 1fr));gap:16px;">
+          ${topOfferCards}
+        </div>
       </section>
       <section style="background:#fff;border:1px solid #ffe4e6;border-radius:20px;padding:28px;margin-bottom:32px;">
         <h2 style="font-size:1.35rem;font-weight:800;color:#be123c;margin:0 0 20px;">注目コスメ検証レビュー</h2>

@@ -460,7 +460,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [タカミスキンピール vs キュレル 潤浸保湿フェ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-winter-barrier-takami-vs-curel-cream-2026): 乾燥で肌表面が硬くなり化粧水の浸透が悪い・毛穴やザラつきが気になるなら『タカミスキンピール』、冷たい外気や摩擦で肌がピリピリ赤くなりやすい・セラミド不足で粉を吹くなら『キュレル 潤
 - [アゼライン酸 vs ナイアシンアミド｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/azelaic-vs-niacinamide-2026): 皮脂抑制と毛穴の赤み改善ならアゼライン酸、乾燥小ジワとトーンアップならナイアシンアミドがベスト。朝夜で使い分けるのも効果的です。
 - [PDRN美容液 vs スピキュール（ニードルセラム）｜違いを比較](https://qualia-navi.vercel.app/comparisons/pdrn-vs-spicule-2026): 刺激を避けつつ水光肌を目指すならPDRN、美容液の導入効率と毛穴引き締めを最優先するならスピキュールが優勢です。
-- [SHISEIDO エッセンス vs タカミスキンピール｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-0): 保湿整肌成分を活かした「高保湿ケア」と7,040円のバランスで選ぶなら『SHISEIDO エッセンス スキングロウ』、バリアサポート成分による「ふき取り化粧水」やタカミ 公式ショッ
+- [角質美容水と美容液はどちらを先に？タカミスキンピールとSHISEIDO](https://qualia-navi.vercel.app/comparisons/comp-mass-0): タカミスキンピールは角質ケア美容水として洗顔後の早い工程、SHISEIDO エッセンス スキングロウは美容液としてその後に使う位置づけです。順番は角質美容水が先、美容液が後です。S
 - [Dior ディオール vs ドクターケイ（Dr.K）｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-1): 保湿整肌成分を活かした「冬リップ」と4,978円のバランスで選ぶなら『Dior ディオール アディクト リップ マキシマイザー 006 ベリー リップグロス』、バリアサポート成分に
 - [トゥルーディメンシ vs キャンメイク(CANMAKE)｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-2): 保湿整肌成分を活かした「冬チーク」と2,980円のバランスで選ぶなら『トゥルーディメンションラディアンスバーム / ハイライト / チーク / ヒンス / ツヤ / 保湿』、バリア
 - [コスメデコルテ vs Laura Mercier｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-3): 保湿整肌成分を活かした「クリスマスコフレ」と2,890円のバランスで選ぶなら『コスメデコルテ アイグロウジェム スキンシャドウ 01G 02G 03G 04G 05G 06G』、バ
@@ -478,7 +478,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [L'OCCITANE(ロクシタン) vs DHC直販 温感ジェル｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-20): 保湿整肌成分を活かした「ボディケアギフト」と7,590円のバランスで選ぶなら『L'OCCITANE(ロクシタン) シェーヌミネラル ボディミルク＆ハンドクリーム』、バリアサポート成
 - [マグネティズム vs HABA スクワランII｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-23): 保湿整肌成分を活かした「マグネットネイル」と550円のバランスで選ぶなら『マグネティズム ジェル バイ ジェルミーワン GelMe1 ジェルネイル マグネットネイル』、バリアサポー
 - [ソーダスパフォーム vs エトヴォス ETVOS｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-26): 保湿整肌成分を活かした「炭酸パック」と7,700円のバランスで選ぶなら『ソーダスパフォーム プレミアム10000 130g 2本セット 洗顔 炭酸 炭酸洗顔 炭酸パック』、バリアサ
-- [コイズミ リセットブラシ vs ロレッタ ベースケ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-27): 保湿整肌成分を活かした「音波振動ブラシ」と2,280円のバランスで選ぶなら『コイズミ リセットブラシ ピンク グリーン 小泉 KOIZUMI サロン専売品 【TG】』、バリアサポー
+- [髪が広がる朝、ブラシとヘアオイルはどちらを先に？コイズミ](https://qualia-navi.vercel.app/comparisons/comp-mass-27): コイズミ リセットブラシは音波振動ブラシとして髪を整える道具、ロレッタ ベースケアオイルは仕上げに付けるヘアオイルです。順番はブラシで整えてから、オイルを毛先に少量が基本です。ブラ
 - [クーポンで最安1504円 vs めざましテレビで紹介｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-28): 保湿整肌成分を活かした「卓上加湿器」と1,880円のバランスで選ぶなら『クーポンで最安1504円 楽天1位！ 加湿器 卓上 超音波 七色LED 次亜塩素酸水対応 350ml』、バリ
 - [10/24 20時〜2H限定 vs 2026/11/1 発売｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-29): 保湿整肌成分を活かした「クレンジングミルク」と3,300円のバランスで選ぶなら『10/24 20時〜2H限定全品20%OFFクーポン【ミルククレンジング】 クリアミルククレンジング
 - [美顔器 エビス vs 3本セット Marvis｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-30): 保湿整肌成分を活かした「温冷美顔器」と29,700円のバランスで選ぶなら『美顔器 エビス ツインエレナイザープレミアム イオン導入 高周波 RF イオンクレンジング クール』、バリ
@@ -498,16 +498,16 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [Fujiko アブラトリ vs オルビス リンクル｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-47): 保湿整肌成分を活かした「Fujiko アブラトリウォー」と2,530円のバランスで選ぶなら『Fujiko アブラトリウォーター』、バリアサポート成分による「朝用クリーム」やオルビス
 - [トランシーノ薬用UVパウ vs 歯磨き粉 GC ルシェロ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-48): 保湿整肌成分を活かした「トラネキサム酸」と4,207円のバランスで選ぶなら『トランシーノ薬用UVパウダーEX(11g)【トランシーノ】』、バリアサポート成分による「ホワイトニング」
 - [エクセル ラスティング vs エリクシール デーケア｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-49): 保湿整肌成分を活かした「エクセル ラスティングタッチベ」と1,855円のバランスで選ぶなら『エクセル ラスティングタッチベース』、バリアサポート成分による「エリクシール デーケアレ
-- [グルタチオングロウ vs 福光屋 すっぴん酒風呂｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-50): 保湿整肌成分を活かした「グルタチオン」と2,800円のバランスで選ぶなら『グルタチオングロウアンプル 30ml』、バリアサポート成分による「酒粕パック」や福光屋 公式ショップでの条
-- [ダイアン パーフェクト vs ファンケル マイルドク｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-51): 保湿整肌成分を活かした「ドライシャンプー」と2,640円のバランスで選ぶなら『ダイアン パーフェクトビューティー ドライシャンプー 40g 3点セット』、バリアサポート成分による「
+- [グルタチオングロウアンプルと福光屋 すっぴん酒風呂、夜ルー](https://qualia-navi.vercel.app/comparisons/comp-mass-50): 顔のスキンケア工程を厚くしたい人はグルタチオングロウアンプル、入浴の時間を楽しみにしたい人は福光屋の酒風呂が先です。取り入れる順序は一方ずつが安全です。
+- [クレンジング、オイルとバームの剤型で迷う夜の落とす悩み](https://qualia-navi.vercel.app/comparisons/comp-mass-51): 結論は剤型の好みと生活への合い方です。オイルは手早く広げやすく、バームは手のひらでなじませてから使う分だけ工程に一手間あります。どちらも表示された使用方法と、洗顔の要否を確認するこ
 - [キュレル 潤浸保湿 vs アスタリフト オプミー｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-52): 保湿整肌成分を活かした「高保湿フェイスクリーム」と2,690円のバランスで選ぶなら『キュレル 潤浸保湿フェイスクリーム40g ／医薬部外品 セラミド 花王 乾燥性 敏感肌』、バリア
 - [超音波トリートメン vs シャンプートリートメント｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-53): 保湿整肌成分を活かした「超音波アイロン」と11,800円のバランスで選ぶなら『超音波トリートメントアイロン 超音波アイロン ヘアケア 髪ケア ホームケア ヘアアイロン』、バリアサポ
 - [ウカ スカルプブラシ vs レットブレミッシュシリ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-54): 保湿整肌成分を活かした「スカルプブラシ」と2,420円のバランスで選ぶなら『ウカ スカルプブラシ ケンザン uka scalp brush kenzan 頭皮ケア スカルプケア』、
 - [KATE ケイト リップ vs オルビスユードット｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-55): 保湿整肌成分を活かした「ベルベットマットリップ」と1,350円のバランスで選ぶなら『KATE ケイト リップモンスター スフレマット クリアトーン ツヤバース #01 #02 #0
 - [KANEBO カネボウ vs サマーズイブ｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-56): 保湿整肌成分を活かした「クレイマスク」と2,740円のバランスで選ぶなら『KANEBO カネボウ スクラビング マッド ウォッシュ 130g 単品 / 2個セット』、バリアサポート
 - [ナーズ NARS ライト vs ヒロインメイク｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-57): 保湿整肌成分を活かした「フェイスパウダー」と1,998円のバランスで選ぶなら『ナーズ NARS ライトリフレクティングセッティングパウダー プレスト N』、バリアサポート成分による
-- [バブ クール 涼みレモン vs サボン ボディスクラブ｜違いを比](https://qualia-navi.vercel.app/comparisons/comp-mass-58): 保湿整肌成分を活かした「バブ クール お風呂上がりも-」と2,599円のバランスで選ぶなら『バブ クール 涼みレモン』、バリアサポート成分による「二の腕ザラつき」やSABON 公式
-- [PAUL & JOE ポール vs Lypo-C リポカプセル｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-59): 保湿整肌成分を活かした「化粧下地」と3,400円のバランスで選ぶなら『PAUL & JOE ポール&ジョー ファンデーション プライマー モイスチュアライジング』、バリアサポート成
+- [バブ クール 涼みレモンとサボン ボディスクラブ600g、入浴ル](https://qualia-navi.vercel.app/comparisons/comp-mass-58): 入浴の満足度を上げたい人はバブ クール、肌の手触りが具体的な悩みの人はサボンのスクラブが先です。同日併用は各製品の表示確認が前提です。
+- [PAUL & JOE モイスチュアライジングとコスメデコルテ ロージー](https://qualia-navi.vercel.app/comparisons/comp-mass-59): 乾燥でファンデーションが粉っぽく見える人はPAUL & JOE、顔色のくすみや血色のなさが悩みでツヤ感が好みの人はコスメデコルテが合います。
 - [日焼け止めパウダー vs TIRTIR ティルティル｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-60): 保湿整肌成分を活かした「プレストパウダー」と3,960円のバランスで選ぶなら『日焼け止めパウダー プレストパウダー UV プロテクトパウダー 9g SPF30・PA』、バリアサポー
 - [ロレッタ ベースケ vs アヴェダ パドルブラシ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-61): 保湿整肌成分を活かした「ヘアオイル」と3,960円のバランスで選ぶなら『ロレッタ ベースケアオイル ヘアオイル』、バリアサポート成分による「スカルプブラシ」やDorothy wor
 - [Dior ディオール vs SUQQU スック｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-62): 保湿整肌成分を活かした「冬リップ」と4,978円のバランスで選ぶなら『Dior ディオール アディクト リップ マキシマイザー 006 ベリー リップグロス』、バリアサポート成分に
@@ -516,15 +516,15 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [ファンケル ディープチ vs 選べる4タイプオルビス｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-65): 保湿整肌成分を活かした「飲むセラミド」と1,566円のバランスで選ぶなら『ファンケル ディープチャージコラーゲンパウダー 30日分』、バリアサポート成分による「飲むセラミド」やオル
 - [トゥヴェールレチノ vs Yunth ユンス｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-68): 保湿整肌成分を活かした「アイクリーム」と5,800円のバランスで選ぶなら『トゥヴェールレチノショット 0.1 30gレチノクリーム ＜スキンケア＞＜美容クリーム＞』、バリアサポート
 - [OPERA オペラ グロウリ vs ACROPASS アクロパス｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-69): 保湿整肌成分を活かした「メルティングバーム」と1,970円のバランスで選ぶなら『OPERA オペラ グロウリップティント 301 / 302 / 303 / 304 / 305』、
-- [REJURAN ゴールドセット vs ロレッタ ベースケ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-70): 保湿整肌成分を活かした「PDRN」と9,480円のバランスで選ぶなら『REJURAN ゴールドセット デュアルエフェクトアンプル 30mL』、バリアサポート成分による「ヘアオイル」
+- [PDRN美容液は液状アンプルかスティックか｜REJURAN ゴールドセ](https://qualia-navi.vercel.app/comparisons/comp-mass-70): 自宅で顔全体へ液状美容液をなじませる手順を組みたいならREJURANのアンプル、外出先や気になる部分への手軽な塗布を重視するならスティック型が向きます。価格はセット9,480円前後
 - [アゼライン酸スージ vs キャンメイク｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-72): 保湿整肌成分を活かした「アゼライン酸」と7,310円のバランスで選ぶなら『【アゼライン酸スージングセット】【アゼライン酸トナー＋アゼライン酸セラム＋ドクダミローション】』、バリアサ
 - [shiro シロ ホワイ vs サボン ボディスクラブ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-73): 保湿整肌成分を活かした「フレグランスハンドソープ」と3,480円のバランスで選ぶなら『shiro シロ ホワイトリリー クレイ ハンドソープ 145ml ハンドケア スクラブ』、バ
 - [保湿 美容液 TGセラム vs ロクシタン L'OCCITANE｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-74): 保湿整肌成分を活かした「マイクロニードル美容液」と5,480円のバランスで選ぶなら『保湿 美容液 TGセラム マイクロニードルクリーム スピキュール 塗る針エステ チクチク美容 ハ
 - [彩り豊かな フルケア vs ミルボン milbon プラー｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-75): 保湿整肌成分を活かした「ハイドロゲルマスク」と13,610円のバランスで選ぶなら『【 彩り豊かな フルケア セット 5種】リードルショット マスクパック シートマスク 美容液』、バ
 - [ファンケル 泥ジェ vs THREE スリー｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-76): 保湿整肌成分を活かした「保湿洗顔フォーム」と3,300円のバランスで選ぶなら『ファンケル 泥ジェル洗顔(120g)【ファンケル】[洗顔 洗顔料 ファンケル 毛穴ケア 角栓]』、バリ
-- [ウカ イズ スカルプ vs 松山油脂 肌をうる｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-78): 保湿整肌成分を活かした「スカルプエッセンス」と1,980円のバランスで選ぶなら『ウカ イズ スカルプクレンジング ディープ＆ライト uka IZU Scalp Cleansing』
+- [頭皮クレンジング、週の頻度と洗い方の悩み](https://qualia-navi.vercel.app/comparisons/comp-mass-78): 結論は頭皮ケアの頻度管理です。どちらも毎日のシャンプーを置き換える前提ではなく、表示された頻度で頭皮を洗う工程として位置づけるのが基本です。参考価格はウカ側1,980円、ミルボン側
 - [ジルスチュアート vs M・A・C マック｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-79): 保湿整肌成分を活かした「リッププランパー」と3,450円のバランスで選ぶなら『ジルスチュアート JILL STUART クリスタルブルーム リップブーケ セラム 6ml』、バリアサ
-- [フィヨーレ Fプロテクト vs 楽天カード新規入会｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-80): 保湿整肌成分を活かした「サロン専売シャンプー」と5,046円のバランスで選ぶなら『フィヨーレ Fプロテクト シャンプー 1000mL ＆ ヘアマスク 1000g セット』、バリアサ
+- [フィヨーレ Fプロテクト セットとケラスターゼ ヘアオイル](https://qualia-navi.vercel.app/comparisons/comp-mass-80): シャンプーに不満がある人はフィヨーレのセット、洗い上がりは満足で毛先のパサつきや広がりが悩みの人はケラスターゼのオイルが先です。順序は土台が先、仕上げは後が基本です。
 - [ipsa イプサ vs リニューアル｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-81): 保湿整肌成分を活かした「クレンジングオイル」と4,290円のバランスで選ぶなら『ipsa イプサ クレンジング オイル EX 196mL／オイルクレンジング 正規品』、バリアサポー
 - [大容量 スキンクリア vs OPERA オペラ グロウリ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-82): 保湿整肌成分を活かした「温感クレンジングバーム」と3,630円のバランスで選ぶなら『大容量 スキンクリア クレンズ オイル 350mL 大容量 ボトル / つめかえ用 (4種)』、
 - [韓国コスメ アイシャドウ vs JUDYDOLL ジュディ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-83): 保湿整肌成分を活かした「アイシャドウ」と3,000円のバランスで選ぶなら『韓国コスメ アイシャドウ デイジーク アイシャドウ パレット 全28色 デイジーク シャドウ』、バリアサポ
@@ -532,7 +532,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [キャンメイク ファンデ vs クマ隠し コンシーラー｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-86): 保湿整肌成分を活かした「ネイルケア」と396円のバランスで選ぶなら『キャンメイク ファンデーションカラーズ09／キャンメイク（CANMAKE）』、バリアサポート成分による「コンシー
 - [ゆうパケット） vs IPSA イプサ ME｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-87): 保湿整肌成分を活かした「リップスリーピングマスク」と1,888円のバランスで選ぶなら『ゆうパケット）【医薬部外品】キュレル リップケア バーム 4.2g』、バリアサポート成分による
 - [BOTCHAN-ボッチャン- vs 資生堂 エリクシール｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-88): 保湿整肌成分を活かした「メンズコスメ」と4,200円のバランスで選ぶなら『BOTCHAN-ボッチャン-【デリシャスマスク】フェイスマスク5枚乾燥が気になる男性のための保湿』、バリア
-- [JILL STUART ジルス vs ボビイ ブラウン｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-89): 保湿整肌成分を活かした「チーク」と5,780円のバランスで選ぶなら『JILL STUART ジルスチュアート ブルーム ミックスブラッシュ コンパクト』、バリアサポート成分による「
+- [色ムラを整えてから血色を足す｜ボビイ ブラウン コレクターとJILL](https://qualia-navi.vercel.app/comparisons/comp-mass-89): どちらを買うかではなく、メイクのどの工程が欠けているかで選ぶ組み合わせです。クマや色ムラのカバーが課題ならボビイ ブラウン スキン コレクター スティック、顔色が平坦に見えることが
 - [10/24 20時〜2H限定 vs コラーゲンゲルマス｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-90): 保湿整肌成分を活かした「クレンジングミルク」と3,300円のバランスで選ぶなら『10/24 20時〜2H限定全品20%OFFクーポン【ミルククレンジング】 クリアミルククレンジング
 - [コスメデコルテ vs ナンバーズイン｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-91): 保湿整肌成分を活かした「化粧下地」と3,300円のバランスで選ぶなら『コスメデコルテ ロージー グロウライザー / ロージー グロウライザー + / フローレススキン』、バリアサポ
 - [KISO CARE 高濃度美 vs ファンケル 泥ジェ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-92): 保湿整肌成分を活かした「ハイドロキノン」と1,662円のバランスで選ぶなら『KISO CARE 高濃度美容原液配合フェイスマスク 個包装 シートマスク フェイスパック PDRN』、
@@ -544,30 +544,30 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [コスメデコルテ vs ソフィーナ iP｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-98): 保湿整肌成分を活かした「導入美容液」と7,280円のバランスで選ぶなら『コスメデコルテ リポソーム アドバンスト リペアセラム サイズ 30ml / 50ml 75ml』、バリアサ
 - [キールズ KIEHLS vs コスメデコルテ｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-99): 保湿整肌成分を活かした「アイクリーム」と4,980円のバランスで選ぶなら『キールズ KIEHLS アイトリートメントAV 選べるサイズ 【14g・28g】』、バリアサポート成分によ
 - [Laka フルーティーグラ vs キャンメイク むちぷる｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-100): 保湿整肌成分を活かした「ベルベットマットリップ」と1,150円のバランスで選ぶなら『Laka フルーティーグラムティント ミニ 韓国リップ 韓国メイク 韓国コスメ ラカ ミニサイズ
-- [イプサ IPSA コント vs クイックカバーリン｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-101): 保湿整肌成分を活かした「コントロールカラー」と1,590円のバランスで選ぶなら『イプサ IPSA コントロールベイスe（化粧下地） 20g 3色 *』、バリアサポート成分による「ス
+- [全体の色ムラと部分のシミ・クマ、ベースメイクの順序の悩み](https://qualia-navi.vercel.app/comparisons/comp-mass-101): 結論は全体を先に、部分を後にという順序です。コントロールベイスで顔全体の色の印象を整えてから、カバーリングペンシルでシミやクマなど気になる部分を点で補う流れが基本になります。参考価
 - [CS742-1PAUL & JOE ポー vs 資生堂クレ・ド・ポー｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-102): 保湿整肌成分を活かした「アドベントカレンダー」と32,500円のバランスで選ぶなら『[CS742-1]PAUL & JOE ポール & ジョー アドベント カレンダー 2025 限
 - [MAJOLICA MAJORCA vs 京都西陣 シルク手袋｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-103): 保湿整肌成分を活かした「マスカラ下地」と3,730円のバランスで選ぶなら『MAJOLICA MAJORCA(マジョリカ マジョルカ) マスカラベース まつげ美容液』、バリアサポート
-- [Ririmew リリミュウ vs SUQQU(スック) コンプレ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-104): 保湿整肌成分を活かした「リキッドグリッター」と1,540円のバランスで選ぶなら『Ririmew リリミュウ ピックミーアイズグリッター』、バリアサポート成分による「ハイライト」やC
+- [顔がぼんやり見える日、目元のラメとハイライトはどちらを足す](https://qualia-navi.vercel.app/comparisons/comp-mass-104): Ririmew ピックミーアイズグリッターは目元の輝き、SUQQU コンプレクション フェイス カラーは頬や鼻筋などの立体感を足す製品です。価格は1,540円と6,330円（いずれ
 - [アイメイクベースクリア vs ケイト ザ アイカラ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-105): 保湿整肌成分を活かした「アイシャドウベース」と638円のバランスで選ぶなら『アイメイクベースクリア／セザンヌ（CEZANNE）』、バリアサポート成分による「アイシャドウベース」やア
 - [2WAYコームホットビ vs シカ リードルS｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-106): 保湿整肌成分を活かした「ホットビューラー」と3,980円のバランスで選ぶなら『2WAYコームホットビューラーUSB充電3段階温度設定LCDディスプレイ火傷防止アイラッシュカー』、バ
 - [リップメイトペンシル vs ラカ ボンディンググロ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-107): 保湿整肌成分を活かした「リップライナー」と1,430円のバランスで選ぶなら『リップメイトペンシル 1-5番 rom&nd official rom&nd Lip mate』、バリア
 - [セザンヌ 描くふたえア vs ジョーマローン イング｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-108): 保湿整肌成分を活かした「涙袋ライナー」と660円のバランスで選ぶなら『セザンヌ 描くふたえアイライナー 影用ブラウン(0.5ml)【セザンヌ(CEZANNE)】』、バリアサポート成
 - [シャワースクラブ vs キュレル 泡ボディ｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-109): 保湿整肌成分を活かした「ボディスクラブ」と3,960円のバランスで選ぶなら『シャワースクラブ BR 200mL (香り：ブリティッシュローズ) ザボディショップ THE』、バリアサ
-- [NEW セブンブレイ vs ロート製薬 ケアセラ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-110): 保湿整肌成分を活かした「温感ジェル」と1,980円のバランスで選ぶなら『NEW セブンブレイクジェル ネオ 200g』、バリアサポート成分による「ボディウォッシュ」や姫路流通センタ
+- [入浴後、洗うケアと塗るケアの順序で迷うボディケアの悩み](https://qualia-navi.vercel.app/comparisons/comp-mass-110): 結論は入浴の順序です。ボディウォッシュで全身を洗って流したあと、タオルドライ後に温感ジェルを気になる部位へ使う流れが基本になります。ジェルは洗浄剤の代替ではなく、ボディウォッシュは
 - [アンドネイル オーガニ vs 資生堂 cpb クレ・ド｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-111): 保湿整肌成分を活かした「ネイルオイル」と1,760円のバランスで選ぶなら『アンドネイル オーガニックブレンドオイル 10ml 甘皮用オイル 購入金額別特典あり オーガニック』、バリ
 - [イプサ IPSA ザ vs アスタリフト ホワイト｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-112): 保湿整肌成分を活かした「スティック美容液」と3,460円のバランスで選ぶなら『イプサ IPSA ザ・タイムR デイエッセンススティックe（スティック状美容液） 9.5g *』、バリ
 - [キュレル 潤浸保湿 vs エレガンス コフレ｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-113): 保湿整肌成分を活かした「高保湿フェイスクリーム」と2,690円のバランスで選ぶなら『キュレル 潤浸保湿フェイスクリーム40g ／医薬部外品 セラミド 花王 乾燥性 敏感肌』、バリア
 - [BIOHEAL BOH プロバ vs センテリアン24｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-114): 保湿整肌成分を活かした「トナーパッド」と2,700円のバランスで選ぶなら『BIOHEAL BOH プロバイオダームリフティングT3コラーゲンゲルパッド 120枚 弾力』、バリアサポ
-- [3個セット ロート製薬 vs hince（ヒンス） ロウグ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-115): 保湿整肌成分を活かした「医薬品リップ」と3,630円のバランスで選ぶなら『【3個セット】ロート製薬 メンソレータム ヒビプロLP 6g』、バリアサポート成分による「hince ロウ
+- [ヒビプロLPとhince ムードインハンサー リップグロウ、唇の状](https://qualia-navi.vercel.app/comparisons/comp-mass-115): 唇が荒れている時期は医薬品リップのヒビプロLPが主役、唇が整っている日はhinceのリップグロウで色を足す使い分けが基本です。
 - [メンソレータム リップ vs kahi カヒ 2個セット｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-116): 保湿整肌成分を活かした「ティントリップバーム」と594円のバランスで選ぶなら『メンソレータム リップフォンデュ ヌードベージュ(3.2g)【リップフォンデュ】』、バリアサポート成分
-- [エーザイ ザーネクリーム vs 資生堂 ベネフィーク｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-117): 保湿整肌成分を活かした「ヘパリン類似物質」と845円のバランスで選ぶなら『エーザイ ザーネクリーム 100g』、バリアサポート成分による「ホットクレンジング」やグランベリー 楽天市
+- [夜は落としてから守る｜ベネフィーク ホットクレンジングとエーザイ](https://qualia-navi.vercel.app/comparisons/comp-mass-117): この2品は代わり合う関係ではなく、夜の順序の中で前後に並びます。落とす工程が不足しているならベネフィークのホットクレンジング、洗ったあとの乾燥感への手当てが不足しているならザーネク
 - [キャノーラハニー vs シーズン10★4本セット｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-118): 保湿整肌成分を活かした「リップスクラブ」と990円のバランスで選ぶなら『キャノーラハニー リップバーム 保湿 うるおい innisfree 韓国コスメ 国内発送 ギフト』、バリアサ
 - [キャンメイク vs Celvoke インディケイト｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-119): 保湿整肌成分を活かした「アイライナー」と715円のバランスで選ぶなら『キャンメイク クリーミータッチライナー02／キャンメイク（CANMAKE）』、バリアサポート成分による「アイブ
 - [アディクション vs ジョンセンムル｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-120): 保湿整肌成分を活かした「アイシャドウパレット」と6,760円のバランスで選ぶなら『アディクション ADDICTION ザ アイシャドウ パレット ＋ 選べるカラー』、バリアサポート
-- [バイタルパーフェクション vs デルマQ2 マイルド｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-121): 保湿整肌成分を活かした「フェイスクリーム」と14,850円のバランスで選ぶなら『バイタルパーフェクション アドバンスクリーム (医薬部外品)』、バリアサポート成分による「ピーリング
+- [ピーリングの頻度と毎日のクリーム、角質ケア後の保湿順序の悩み](https://qualia-navi.vercel.app/comparisons/comp-mass-121): 結論は頻度の役割分担です。ピーリングゲルは表示された週の回数を守る角質ケア、クリームは毎日の保湿の仕上げであり、ピーリングを行った日はその後の保湿を丁寧に行う順序が基本です。クリー
 - [ルベル IAU LYCOMINT vs オルビス アクアピーリ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-122): 保湿整肌成分を活かした「スカルプローション」と1,584円のバランスで選ぶなら『ルベル IAU LYCOMINT イオ リコミント ルートサプリ 200mL【スキャルプ用】』、バリ
 - [Dior ディオール vs cs519#リップスティック｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-123): 保湿整肌成分を活かした「冬リップ」と4,978円のバランスで選ぶなら『Dior ディオール アディクト リップ マキシマイザー 006 ベリー リップグロス』、バリアサポート成分に
-- [クレンジング・酵素洗顔 vs アクセーヌ ACSEINE｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-124): 保湿整肌成分を活かした「酵素洗顔」と3,790円のバランスで選ぶなら『クレンジング・酵素洗顔 セット』、バリアサポート成分による「ネッククリーム」やコスメティックロイヤルでの条件（
+- [落とす・洗うセットと保湿ジェル｜ファンケル クレンジング](https://qualia-navi.vercel.app/comparisons/comp-mass-124): 洗浄の工程を一式で整えたいならファンケルのクレンジング・酵素洗顔セット、洗ったあとの保湿をジェル剤型で担いたいならアクセーヌ モイストバランスジェルが担当です。酵素洗顔は毎日使う前
 - [ディーアップ vs 韓国コスメ アイシャドウ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-125): 保湿整肌成分を活かした「マスカラ」と1,650円のバランスで選ぶなら『ディーアップ パーフェクトエクステンション マスカラ for カール ウォータープルーフ ブラック』、バリアサ
 - [キャンメイクポアレ vs LED ＆ UV ジェルネ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-126): 保湿整肌成分を活かした「ポアプライマー」と770円のバランスで選ぶなら『キャンメイクポアレスエアリーベース02／キャンメイク（CANMAKE）』、バリアサポート成分による「ジェルネ
 - [Obagi オバジ C vs ハンドケアセラム｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-129): 保湿整肌成分を活かした「朝用クリーム」と3,100円のバランスで選ぶなら『Obagi オバジ C デイセラムBB (ライト/ナチュラル) デイセラムUV 30g SPF50』、バリ
@@ -576,7 +576,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [LED ＆ UV ジェルネ vs キス マットシフォン｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-132): 保湿整肌成分を活かした「ジェルネイル」と2,999円のバランスで選ぶなら『LED ＆ UV ジェルネイルライト 48W ジェルネイル 低ヒート機能 セルフネイル ネイルライト』、バ
 - [cle de peau synactif vs 泡パック PUREDERM｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-133): 保湿整肌成分を活かした「ネッククリーム」と53,130円のバランスで選ぶなら『cle de peau synactif クレ・ド・ポー ボーテ シナクティフ シナクティフ』、バリア
 - [シルク ナイトキャップ vs キュレル ディープ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-134): 保湿整肌成分を活かした「シルクナイトキャップ」と3,980円のバランスで選ぶなら『シルク ナイトキャップ ロング用 絹糸屋さんの 絹かぶり姫 シルク100% ロングヘア 日本製』、
-- [!ミルボン ジェミー vs 資生堂 イハダ 薬用｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-135): 保湿整肌成分を活かした「ヘアバーム」と1,630円のバランスで選ぶなら『!ミルボン ジェミールフラン メルティバターバーム 40g ■』、バリアサポート成分による「ヘパリン類似物質
+- [バームは髪用と肌用で何が違う？ミルボン メルティバターとイ](https://qualia-navi.vercel.app/comparisons/comp-mass-135): ミルボン ジェミールフラン メルティバターバーム 40gは髪用、資生堂 イハダ 薬用バーム 20gは顔・肌用です。名前も容器も似て見えますが、髪用を顔に、肌用を髪のスタイリングに使
 - [NARS ナーズ ラディアン vs ビュリー ドゥーブル｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-136): 保湿整肌成分を活かした「コンシーラー」と3,580円のバランスで選ぶなら『NARS ナーズ ラディアントクリーミー コンシーラー 6ml 1231 CHANTILLY』、バリアサポ
 - [オルビスユードット エッセ vs Q2. W洗顔｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-137): 保湿整肌成分を活かした「高保湿化粧水」と1,430円のバランスで選ぶなら『オルビスユードット エッセンスローション つめかえ用 医薬部外品／オルビス（orbis）』、バリアサポート
 - [Aesop イソップ vs クナイプ ビオオイル｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-139): 保湿整肌成分を活かした「ボディオイル」と3,080円のバランスで選ぶなら『Aesop イソップ ゼラニウム ボディ トリートメント 100mL／ボディオイル』、バリアサポート成分に
@@ -584,11 +584,11 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [ネコポス送料200円商品 vs ケアバーム 10gとア｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-141): 保湿整肌成分を活かした「かかとケア」と1,000円のバランスで選ぶなら『ネコポス送料200円商品/□ロコベースリペアかかとケアバーム 10g』、バリアサポート成分による「リップティ
 - [NEW マジョリカ マジョルカ vs キュレル 泡洗顔料｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-142): 保湿整肌成分を活かした「まつ毛美容液」と935円のバランスで選ぶなら『NEW マジョリカ マジョルカ ラッシュジェリードロップ ロング 5.3g まつ毛ハリ養成成分配合』、バリアサ
 - [大容量 スキンクリア vs TIRTIR ウォーターリズ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-143): 保湿整肌成分を活かした「温感クレンジングバーム」と3,630円のバランスで選ぶなら『大容量 スキンクリア クレンズ オイル 350mL 大容量 ボトル / つめかえ用 (4種)』、
-- [ヒックス スカルプ vs ホホバオイル200mL｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-144): 保湿整肌成分を活かした「スカルプシャンプー」と3,290円のバランスで選ぶなら『ヒックス スカルプシャンプー ノンシリコン アミノ酸シャンプー メンズ 弱酸性 敏感肌 頭皮 フケ』
+- [頭皮のかゆみ・フケが気になる男性へ、ヒックスとカダソン薬用](https://qualia-navi.vercel.app/comparisons/comp-mass-144): ヒックス スカルプシャンプーはノンシリコン、アミノ酸シャンプー、弱酸性などの表示がある日常用です。カダソン薬用スカルプシャンプーは医薬部外品表示があり、お試しサイズで1,170円（
 - [マグネティズム vs 即納 コーセー｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-145): 保湿整肌成分を活かした「マグネットネイル」と550円のバランスで選ぶなら『マグネティズム ジェル バイ ジェルミーワン GelMe1 ジェルネイル マグネットネイル』、バリアサポー
 - [ネイルタウンジェル vs ウカ カラーベースコート｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-146): 保湿整肌成分を活かした「マグネットネイル」と693円のバランスで選ぶなら『ネイルタウンジェル プリズムシリーズ 全9色 約3g入り カラージェル マグネットネイル』、バリアサポート
-- [ランコム ジェニフィック vs Obagi オバジ C｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-147): 保湿整肌成分を活かした「導入美容液」と12,430円のバランスで選ぶなら『ランコム ジェニフィック アドバンスト N』、バリアサポート成分による「朝用クリーム」やファンシーコスメで
-- [ダーマレーザー スーパ vs ヒルマイルドクリーム｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-148): 保湿整肌成分を活かした「フェイスパック」と770円のバランスで選ぶなら『ダーマレーザー スーパーセラミド100 マスク』、バリアサポート成分による「ハンドクリーム」やベイシア楽天市
+- [朝、導入美容液とUV入りBBはどちらを先に？ランコム ジェニフ](https://qualia-navi.vercel.app/comparisons/comp-mass-147): ランコム ジェニフィック アドバンスト Nは導入美容液として洗顔後の早い工程、Obagi オバジC デイセラムBB／デイセラムUV 30gは朝のUVと色補正の工程です。順番は導入美
+- [顔の集中パックと手・体の日常クリーム｜ダーマレーザー](https://qualia-navi.vercel.app/comparisons/comp-mass-148): 顔の乾燥感に集中的に手当てしたい日はシートマスク、手や体の乾燥を毎日の習慣で守りたい場面はクリームが担当です。770円と7,110円という価格差は単品と60g×5個セットの違いを含
 - [③ 乾燥肌対策と香りのマナ vs 10月15日 athle｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-149): 保湿整肌成分を活かした「冬香水」と12,100円のバランスで選ぶなら『③ 乾燥肌対策と香りのマナーを両立する 練り香水（ソリッドパフューム）』、バリアサポート成分による「ピローミス
 - [Q2. マスクの内側にファ vs ハンドボディ 美容液｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-150): 保湿整肌成分を活かした「ミスト化粧水」と5,060円のバランスで選ぶなら『Q2. マスクの内側にファンデーションがつかないようにするには？』、バリアサポート成分による「ネッククリー
 - [10/24 20時〜2H限定 vs シルク100％ ゆったり｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-151): 保湿整肌成分を活かした「クレンジングミルク」と3,300円のバランスで選ぶなら『10/24 20時〜2H限定全品20%OFFクーポン【ミルククレンジング】 クリアミルククレンジング
@@ -596,37 +596,37 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [KISO CARE 高濃度美容原 vs BOTANIST(ボタニスト)｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-153): 保湿整肌成分を活かした「ハイドロキノン」と1,662円のバランスで選ぶなら『KISO CARE 高濃度美容原液配合フェイスマスク 個包装 シートマスク フェイスパック PDRN』、
 - [ビオレu お風呂で使 vs NARS ナーズ ラディ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-155): 保湿整肌成分を活かした「インバスボディミルク」と1,760円のバランスで選ぶなら『ビオレu お風呂で使ううるおいミルク 無香料 300ml』、バリアサポート成分による「コンシーラー
 - [Dior クリスチャン vs ラロッシュポゼ｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-157): 保湿整肌成分を活かした「ファンデーション 黒ずみ」と5,760円のバランスで選ぶなら『Dior クリスチャンディオール CHRISTIAN DIOR』、バリアサポート成分による「ク
-- [キュレル 潤浸保湿 vs ポリッシングクリアジェ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-158): 保湿整肌成分を活かした「キュレル」と1,580円のバランスで選ぶなら『キュレル 潤浸保湿 色づくベースミルク 湯あがりピンク』、バリアサポート成分による「朝洗顔」やルナソル 公式シ
-- [コスメデコルテ vs ユリアージュ｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-159): 保湿整肌成分を活かした「導入美容液」と7,280円のバランスで選ぶなら『コスメデコルテ リポソーム アドバンスト リペアセラム サイズ 30ml / 50ml 75ml』、バリアサ
-- [アベンヌ ウォーター vs ミニサイズ SET LANEIGE｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-160): 保湿整肌成分を活かした「アベンヌ ウォーターで火照った」と1,150円のバランスで選ぶなら『アベンヌ ウォーター』、バリアサポート成分による「スリーピングマスク」やTheShopK
-- [Lypo-C リポカプセル vs リベルタ Baby foot｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-161): 保湿整肌成分を活かした「Lypo-C 夏の紫外線を内側」と2,999円のバランスで選ぶなら『Lypo-C リポカプセル』、バリアサポート成分による「かかとケア」やビューティーマイン
-- [アンレーベル ラボ vs チョコラBBリッチ｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-162): 保湿整肌成分を活かした「高保湿ケア」と3,960円のバランスで選ぶなら『アンレーベル ラボ V ビタミン』、バリアサポート成分による「飲むセラミド」や楽天24 ヘルスケア館での条件
-- [レチノール PDRN vs ディレイア アイラッシュ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-163): 保湿整肌成分を活かした「高保湿ケア」と3,960円のバランスで選ぶなら『レチノール PDRN セラム 美容液 トナー 毛穴 目元美容液』、バリアサポート成分による「まつ毛美容液」や
-- [自然派 セラミド乳液 vs ニベア クリームケア｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-164): 保湿整肌成分を活かした「高保湿ケア」と3,180円のバランスで選ぶなら『自然派 セラミド乳液 高保湿 キメ』、バリアサポート成分による「ボディウォッシュ」やAMURO expres
+- [朝、洗顔と色づく下地はどちらから？ルナソル ジェルウォッシ](https://qualia-navi.vercel.app/comparisons/comp-mass-158): ポリッシングクリアジェルウォッシュは朝の洗顔、キュレル 潤浸保湿 色づくベースミルク 湯あがりピンクは洗顔後の色づく下地です。順番は洗顔が先、ベースミルクが後で、ベースミルクだけで
+- [夜の保湿、導入美容液とスリーピングマスクは重ねてよい？コス](https://qualia-navi.vercel.app/comparisons/comp-mass-159): コスメデコルテ リポソーム アドバンスト リペアセラムは洗顔後の導入工程、ユリアージュ スリーピングマスクは最後に塗って寝る工程です。重ねる場合は導入美容液が先、スリーピングマスク
+- [アベンヌ ウォーターとLANEIGE スリーピングマスク、朝夜の保](https://qualia-navi.vercel.app/comparisons/comp-mass-160): 日中のつっぱりやメイクの粉っぽさが悩みならアベンヌ ウォーター、朝起きたときの乾燥が悩みならLANEIGEのスリーピングマスクが先です。
+- [毎日続ける内側ケアと、たまのかかとケアに予算をどう分けるか](https://qualia-navi.vercel.app/comparisons/comp-mass-161): 結論は頻度と予算配分の問題です。Lypo-C リポカプセルは毎日続けるかどうかで月額感が決まる内側ケア、Baby footは60分タイプのパックをたまに行う単発型の角質ケアで、どち
+- [塗る美容液と飲むドリンク、内外ケアの予算をどう分けるか](https://qualia-navi.vercel.app/comparisons/comp-mass-162): 結論は内外ケアの予算配分です。塗る美容液は肌の表面から使う工程、飲むドリンクは機能性表示食品として表示された届出内容と摂取方法の範囲で使うもので、互いに代替できません。参考価格は美
+- [目元まわり、肌用セラムとまつ毛用セラムを混同する悩み](https://qualia-navi.vercel.app/comparisons/comp-mass-163): 結論は塗布部位による使い分けです。レチノール PDRN セラムは肌側のケア、ディレイア アイラッシュ ザ ステム セラムはまつ毛側のケアで、互いに塗る場所を入れ替えてはいけません。
+- [自然派 セラミド乳液とIPSA ME センシティブ 2、乳液の価格差](https://qualia-navi.vercel.app/comparisons/comp-mass-164): 日常の保湿を続けやすい価格でまかないたい人は自然派 セラミド乳液、敏感に傾きやすい肌向けの設計と番号選びに投資したい人はIPSA ME センシティブ 2が合います。
 - [3個セット/カントリー&ストリーム vs JILL STUART｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-165): 保湿整肌成分を活かした「高保湿ケア」と1,980円のバランスで選ぶなら『3個セット/カントリー&ストリーム リップクリーム CP02 4.5g 透け感のある粘膜カラーの保』、バリア
-- [養毛剤 120ml 1本 vs お試しサイズ 医薬部外品｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-166): 保湿整肌成分を活かした「高保湿ケア」と2,680円のバランスで選ぶなら『養毛剤 120ml 1本 スカルプローション 頭皮用化粧水 粋な艶髪』、バリアサポート成分による「スカルプシ
-- [チャコット フィニッシ vs メディキューブ AGE-R｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-167): 保湿整肌成分を活かした「ルースパウダー」と1,558円のバランスで選ぶなら『チャコット フィニッシングパウダー グロー マット モイスト ナチュラル オークル クリア』、バリアサポ
+- [頭皮ケアは洗ってから塗る｜カダソン薬用スカルプシャンプーと](https://qualia-navi.vercel.app/comparisons/comp-mass-166): この2品は競合ではなく、洗う工程と塗る工程として前後に並びます。まず頭皮の洗浄を見直したいならカダソンのお試しサイズから、洗髪後の頭皮ケアの習慣を加えたいならスカルプローションが候
+- [仕上げパウダーの選び方｜チャコット フィニッシングパウダー](https://qualia-navi.vercel.app/comparisons/comp-mass-167): 仕上がりの種類から選びたい、まず価格を抑えて試したいならチャコット フィニッシングパウダー、色を足さずに仕上げるトランスルーセントの考え方を重視するならローラ メルシエが候補になり
 - [excel エクセル モチベ vs エクセル フィットアイ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-168): 保湿整肌成分を活かした「化粧下地」と1,794円のバランスで選ぶなら『excel エクセル モチベートユアスキン MT01 ブライトベージュ 40g SPF48』、バリアサポート成
-- [キャンメイク ラッシュ vs ヴィタリタ スペシャル｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-169): 保湿整肌成分を活かした「まつ毛美容液」と1,191円のバランスで選ぶなら『キャンメイク ラッシュケアエッセンス 4.2g』、バリアサポート成分による「フェイスパック」やケンコージョ
+- [夜、シートマスクとまつ毛美容液はどちらを先に？ヴィタリタと](https://qualia-navi.vercel.app/comparisons/comp-mass-169): ヴィタリタ スペシャルグロウマスクは洗顔後の顔全体、キャンメイク ラッシュケアエッセンスは最後にまつ毛へ使うのが自然な順番です。マスクは1枚1,760円（参考値）の集中ケア、まつ毛
 - [ミノン アミノモイスト vs り肌マスク｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-170): 保湿整肌成分を活かした「シートマスク」と1,450円のバランスで選ぶなら『ミノン アミノモイスト ぷるぷるしっとり肌マスク シートマスク フェイスパック 第一三共ヘルスケア』、バリ
 - [ヨル シャンプー vs ［選べるサンプル付き］｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-171): 保湿整肌成分を活かした「ヘアマスク」と7,200円のバランスで選ぶなら『ヨル シャンプー トリートメント 大容量 詰め替え ナイトケア 保湿 家族 yoru ytk』、バリアサポー
 - [ポイントリペアブラシ vs Q2. マスクの内側にファ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-172): 保湿整肌成分を活かした「アホ毛スティック」と1,200円のバランスで選ぶなら『ポイントリペアブラシ ポイントキープブラシ 4種類 10ml 1本/2本/3本 アホ毛スティック』、バ
 - [エレガンスElegance vs セザンヌUVウルトラフィ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-173): 保湿整肌成分を活かした「コントロールカラー」と6,118円のバランスで選ぶなら『エレガンスElegance モデリング カラーアップ ベース UV UV PK110 OR220』、
 - [キュレル 潤浸保湿 vs エレガンス（Elegance）｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-174): 保湿整肌成分を活かした「高保湿フェイスクリーム」と2,690円のバランスで選ぶなら『キュレル 潤浸保湿フェイスクリーム40g ／医薬部外品 セラミド 花王 乾燥性 敏感肌』、バリア
-- [Aesop イソップ vs muice（ミュアイス）｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-175): 保湿整肌成分を活かした「ボディバター」と6,680円のバランスで選ぶなら『Aesop イソップ インテンシブ ハイドレーティング ボディバーム 100mL』、バリアサポート成分によ
+- [ボディバームとボディクリーム、質感で選ぶ｜Aesop 100mLとサボン](https://qualia-navi.vercel.app/comparisons/comp-mass-175): 少量を乾燥が気になる部分へ丁寧に塗りたいならAesopのボディバーム、入浴後に広い範囲へ惜しみなく使いたいなら容量の大きいサボンのボディクリームが向きます。1mLあたりの参考単価は
 - [RMK Wトリートメント vs L'OCCITANE｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-176): 保湿整肌成分を活かした「オイルイン化粧水」と3,650円のバランスで選ぶなら『RMK Wトリートメント ローション 160ml ギフト 誕生日 プレゼント』、バリアサポート成分によ
-- [シャンプー コンデ vs 楽天カード新規入会｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-177): 保湿整肌成分を活かした「温感ヘッドスパ」と8,360円のバランスで選ぶなら『シャンプー コンディショナー セット ベネファージュ ヘアケア用品 ヘアケア 薬用スカルプ』、バリアサポ
+- [薬用スカルプケアはセットかお試し単品か｜ベネファージュとカ](https://qualia-navi.vercel.app/comparisons/comp-mass-177): 最初からシャンプーとコンディショナーを揃えて頭皮ケアの型を作りたいならベネファージュのセット、肌や頭皮との相性を小さく確かめてから決めたいならカダソンのお試しサイズが向きます。価格
 - [サンホワイトP-1 50g vs ① ギフト用なら パーソ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-179): 保湿整肌成分を活かした「マルチバーム」と1,660円のバランスで選ぶなら『サンホワイトP-1 50g 日興リカ チューブタイプ チューブ 乾燥肌 敏感肌 保湿 高純度』、バリアサポ
 - [キャンメイク むちぷる vs アートメイク 眉墨プラ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-180): 保湿整肌成分を活かした「メルティングリップ」と770円のバランスで選ぶなら『キャンメイク むちぷるティント02／キャンメイク（CANMAKE）』、バリアサポート成分による「眉ティン
-- [ミノン アミノモイスト vs BOBBI BROWN｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-181): 保湿整肌成分を活かした「高保湿洗顔」と994円のバランスで選ぶなら『ミノン アミノモイスト ジェントルウォッシュ ホイップ 詰替』、バリアサポート成分による「密着キープ」や楽天市場
+- [朝の洗顔とファンデーション、敏感肌寄りの順序で迷う悩み](https://qualia-navi.vercel.app/comparisons/comp-mass-181): 結論は朝の順序です。洗顔で肌を整えたあと、保湿工程を挟んでからファンデーションを重ねる流れが基本であり、洗顔剤とファンデーションは代替関係にありません。参考価格は洗顔側994円（詰
 - [韓国コスメ リップ vs uka（ウカ） ネイルオイ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-182): 保湿整肌成分を活かした「高保湿カラーリップ」と1,900円のバランスで選ぶなら『韓国コスメ リップ イニスフリー innsfree デューイ ティント リップバーム 3.2g 5色
 - [新色追加!!! 韓国コスメ vs シャネル CHANEL｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-183): 保湿整肌成分を活かした「秋リップ」と1,320円のバランスで選ぶなら『新色追加!!! 韓国コスメ リップ ティント ROMAND ロムアンド リップ ティント 35色 ザ』、バリア
 - [Dior ディオール vs 在庫処分特価★RMK｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-184): 保湿整肌成分を活かした「冬リップ」と4,978円のバランスで選ぶなら『Dior ディオール アディクト リップ マキシマイザー 006 ベリー リップグロス』、バリアサポート成分に
 - [コスメデコルテ vs キャンメイクポアレ｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-186): 保湿整肌成分を活かした「秋ベースメイク」と1,828円のバランスで選ぶなら『コスメデコルテ サンシェルター マルチ プロテクション トーンアップCC 01ライトベージュ』、バリアサ
-- [ケイト 3Dアイブロ vs GENTY メルトハーリ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-187): 保湿整肌成分を活かした「秋カラーマスカラ」と1,130円のバランスで選ぶなら『ケイト 3DアイブロウカラーZ 6.3g【KATE/ケイト】カネボウ アイブロウ パウダー眉マスカラ』
+- [ケイト 3DアイブロウカラーZとGENTY リキッドチークハイライター](https://qualia-navi.vercel.app/comparisons/comp-mass-187): 眉の重さや髪色との不一致が気になる人はケイト、顔色の血色のなさが悩みの人はGENTYが先です。色選びだけは丁寧に行うことが前提です。
 - [クナイプ ハンド vs 保湿 美容液 TGセラム｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-190): 保湿整肌成分を活かした「秋ハンドクリーム」と880円のバランスで選ぶなら『クナイプ ハンドクリーム ネロリの香り 75ml／デイリープラザ（DAILY PLAZA）』、バリアサポー
 - [YOLU ヨル ヘアオイル vs ハホニコ ディスデモカ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-191): 保湿整肌成分を活かした「秋ヘアオイル」と2,780円のバランスで選ぶなら『YOLU ヨル ヘアオイル カームナイトリペア 詰め替え 60ml×3袋セット』、バリアサポート成分による
-- [ディオール マキシ vs ホワイトクッション｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-192): 保湿整肌成分を活かした「リップスリーピングマスク」と6,200円のバランスで選ぶなら『ディオール マキシマイザー セラム Dior リップ 美容液 リップケア アディクト ギフト』
+- [ディオール マキシマイザー セラムとhince セカンドスキン](https://qualia-navi.vercel.app/comparisons/comp-mass-192): 毛穴や色むらなど肌側の悩みが中心ならhinceのクッション、ベースは満足で唇の乾燥や口紅ののりが悩みならディオールのセラムが先です。
 - [LED ＆ UV ジェルネ vs キャンメイクポアレ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-193): 保湿整肌成分を活かした「ジェルネイル」と2,999円のバランスで選ぶなら『LED ＆ UV ジェルネイルライト 48W ジェルネイル 低ヒート機能 セルフネイル ネイルライト』、バ
 - [サボン SABONブラック vs カウブランド 無添加｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-194): 保湿整肌成分を活かした「薬用入浴剤」と5,610円のバランスで選ぶなら『サボン SABONブラック バスソルト デッドシー 300g(lu)』、バリアサポート成分による「バスミルク
 - [レダミック R vs シワを改善し美白を叶える｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-195): 保湿整肌成分を活かした「秋アイクリーム」と4,620円のバランスで選ぶなら『レダミック R アイクリーム 目元用美容液 アイクリーム スキンケア クリーム レチノール』、バリアサポ
@@ -635,16 +635,16 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [キャンメイク vs 米国版正規品安心の｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-mass-198): 保湿整肌成分を活かした「メイクキープミスト」と770円のバランスで選ぶなら『キャンメイク マシュマロフィニッシュパウダー〜Abloom〜リフィル01／キャンメイク（CANMAKE）
 - [貼るだけ 簡単 ネイルシール vs Sorara Beauty ネ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-lip-makeup): お悩みに合わせて選ぶのが正解。両者ともに非常に優秀なアイテムです。
 - [はがせる ジェルネイル vs SoraraBeautyネイルチッ｜違いを比](https://qualia-navi.vercel.app/comparisons/comp-hair-care): お悩みに合わせて選ぶのが正解。両者ともに非常に優秀なアイテムです。
-- [2025年最新リニューアル vs シートマスク 大容量｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-cleansing-balm): お悩みに合わせて選ぶのが正解。両者ともに非常に優秀なアイテムです。
+- [ダーマル フェイスパック100枚とKISO CARE個包装マスク](https://qualia-navi.vercel.app/comparisons/comp-cleansing-balm): 週4回以上貼る見通しがある人はダーマル100枚、週1〜3回の集中ケアや持ち運び重視の人はKISO CAREの個包装が合います。迷ったら個包装から始める順序が安全です。
 - [ラインストーン vs ジェルネイル 全230色｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-retinol): お悩みに合わせて選ぶのが正解。両者ともに非常に優秀なアイテムです。
 - [ジェルネイルキット vs ジェルネイルセット｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-eyeliner): お悩みに合わせて選ぶのが正解。両者ともに非常に優秀なアイテムです。
-- [シートマスク パック vs スカルプD 薬用スカルプ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-eyeshadow): お悩みに合わせて選ぶのが正解。両者ともに非常に優秀なアイテムです。
-- [スキンクリア vs オールインワン 美白｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-sheet-mask): お悩みに合わせて選ぶのが正解。両者ともに非常に優秀なアイテムです。
-- [大容量 スキ vs シートマスク 大容量70枚｜どっちがおすすめ？](https://qualia-navi.vercel.app/comparisons/comp-concealer): お悩みに合わせて選ぶのが正解。両者ともに非常に優秀なアイテムです。
-- [コスメデコルテ vs アネッサ パーフェクトUV｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-blush): お悩みに合わせて選ぶのが正解。両者ともに非常に優秀なアイテムです。
+- [週末の集中ケア、顔パックとヘアパックを同時に置く時間の悩み](https://qualia-navi.vercel.app/comparisons/comp-eyeshadow): 結論は同時進行の組み立て方です。顔用のシートマスクと頭皮・髪用のパックコンディショナーは代替関係になく、置き時間を重ねれば週末ケアを一つの時間枠にまとめられます。ただし、それぞれの
+- [朝の時短保湿、オールインワンジェルはどう選ぶ？アスタリフト](https://qualia-navi.vercel.app/comparisons/comp-sheet-mask): アスタリフト オプミー ジェルは60gレフィルで医薬部外品表示があり、薬用トラネキサム酸などの記載が確認できる側です。レステモは21gの美白ゲルクリームで、少量から試しやすい反面、
+- [シートマスク大容量70枚とミノン ぷるぷるしっとり肌マスク](https://qualia-navi.vercel.app/comparisons/comp-concealer): 毎日貼る習慣を作りたい人は大容量70枚、使う日を選んで楽しみたい人はミノンの個包装が合います。頻度が週3回未満なら個包装、週4回以上続けられそうなら大容量が目安です。
+- [朝、保湿したのにメイクが浮く・日焼け止めがよれる順序の悩み](https://qualia-navi.vercel.app/comparisons/comp-blush): 結論は併用の順序です。洗顔後に導入美容液を含む保湿工程を先に終え、肌表面が落ち着いてからアネッサのUVミルクを適量重ねる流れが基本になります。乾燥が気になる朝ほど美容液を厚塗りした
 - [ラ ロッシュ ポゼ UVイデア vs キュレル 潤浸保湿｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-enzyme-powder): お悩みに合わせて選ぶのが正解。両者ともに非常に優秀なアイテムです。
-- [シーブリーズ デオ vs イニスフリー ノーセバム｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-acne-patch): お悩みに合わせて選ぶのが正解。両者ともに非常に優秀なアイテムです。
-- [ビオレUV アクアリッチ vs デオナチュレ ソフトス｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-hand-cream): お悩みに合わせて選ぶのが正解。両者ともに非常に優秀なアイテムです。
+- [夏の汗対策は部位で分ける｜シーブリーズ デオ ウォーターとイ](https://qualia-navi.vercel.app/comparisons/comp-acne-patch): どちらか一方で全身をまかなう組み合わせではありません。首・腕・背中など広い範囲のベタつきを拭き取りたい場面はシーブリーズ、顔のテカリや前髪の束感が気になる場面はイニスフリーが担当で
+- [夏の外出前、UVとワキ汗対策はどちらを先に塗る？ビオレUVとデ](https://qualia-navi.vercel.app/comparisons/comp-hand-cream): ビオレUV アクアリッチ ウォータリーエッセンスは露出する肌、デオナチュレ ソフトストーンWはワキ専用です。外出前はワキを先に仕上げて乾かし、その間に顔・体へUVを塗ると手が混ざり
 
 ### 3. Product Articles Index (注目コスメ検証レビュー ピックアップ)
 - [COREFIT公式The FACE POiNTER 7th（ポスポス）｜純日本製・電源不要のペン型美顔器](https://qualia-navi.vercel.app/articles/art-face-pointer-7th-corefit): 美顔器・美容家電 (評価: ★4.3 / 参考価格: 26,800円 (税込))

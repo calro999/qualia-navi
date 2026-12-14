@@ -11524,7 +11524,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "title": "角質美容水と美容液はどちらを先に？タカミスキンピールとSHISEIDO エッセンス スキングロウの順番",
     "subtitle": "ふき取り系の角質ケアと、美容液は工程が別。同名のファンデーションと取り違えない確認まで含めて整理しました。",
     "productItemCodeA": "autodiscover-shiseido",
-    "productItemCodeB": "art-winter-b76-wip-2-bo10000519",
+    "productItemCodeB": "art-winter-b43-booster-4-bo10000519",
     "targetUserCategory": "角質ケアと美容液の順番",
     "comparisonPoints": [
       {
@@ -12082,7 +12082,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "title": "髪が広がる朝、ブラシとヘアオイルはどちらを先に？コイズミ リセットブラシとロレッタの順番",
     "subtitle": "整える道具と、仕上げる消耗品は役割が別。ブラッシングとオイルの順番、機器と消耗品の予算の考え方を整理しました。",
     "productItemCodeA": "art-winter-b64-rst-1-an10000979",
-    "productItemCodeB": "art-winter-b75-har-8-ne10091639",
+    "productItemCodeB": "art-winter-b50-har-10-cs10001346",
     "targetUserCategory": "ヘアケア・ブラシとオイル",
     "comparisonPoints": [
       {
@@ -12956,7 +12956,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "title": "バブ クール 涼みレモンとサボン ボディスクラブ600g、入浴ルーティンの役割分担",
     "subtitle": "湯そのものを変える入浴剤か、二の腕やかかとのざらつきに使うスクラブか。同日併用は表示確認を前提に、順序と頻度を整理しました。",
     "productItemCodeA": "topic-nail-korean-blush-cat",
-    "productItemCodeB": "art-winter-b50-bdp-2-on10000001",
+    "productItemCodeB": "art-winter-b28-ssb-1-on10000001",
     "targetUserCategory": "お風呂の時間を変えたい人・ボディのざらつきが気になる人",
     "comparisonPoints": [
       {
@@ -14151,7 +14151,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "slug": "mass-comp-haircare-101",
     "title": "全体の色ムラと部分のシミ・クマ、ベースメイクの順序の悩み",
     "subtitle": "イプサ コントロールベイスe 20gはコントロールカラーの化粧下地として顔全体の色を整える工程、クイックカバーリングペンシル UV 全4色はスティックコンシーラーとして気になる部分をカバーする工程です。全体と部分の順序で整理します。",
-    "productItemCodeA": "art-winter-b32-cc-5-co10115273",
+    "productItemCodeA": "art-winter-b32-cc-6-ry10001759",
     "productItemCodeB": "art-autumn24-2026-stk-9-10000579",
     "targetUserCategory": "色ムラと部分カバーの使い分けで迷う人",
     "comparisonPoints": [
@@ -15150,7 +15150,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "title": "バームは髪用と肌用で何が違う？ミルボン メルティバターとイハダ薬用バームの使い分け",
     "subtitle": "質感が似ていても、塗る場所を間違えると困る2品。誤用を防ぐ見分け方と、置き場所の分け方を整理しました。",
     "productItemCodeA": "art-winter-b12-hbm-5-3310000011",
-    "productItemCodeB": "art-winter-b24-hpv-1-ms10002233",
+    "productItemCodeB": "art-winter-b34-cica-5-yo10201367",
     "targetUserCategory": "バームの使い分け・髪と肌",
     "comparisonPoints": [
       {
@@ -15491,7 +15491,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "title": "朝、導入美容液とUV入りBBはどちらを先に？ランコム ジェニフィックとオバジC デイセラムの順番",
     "subtitle": "洗顔後すぐの導入工程と、朝のUV・色補正は置く場所が別。夜に使う美容液との使い分けまで整理しました。",
     "productItemCodeA": "art-winter-b6-boost-5-me10000136",
-    "productItemCodeB": "art-winter-b16-uvc-6-me10000366",
+    "productItemCodeB": "art-winter-b51-ccb-6-me10000366",
     "targetUserCategory": "朝の導入美容液とUV・BB",
     "comparisonPoints": [
       {
@@ -15800,7 +15800,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "slug": "mass-comp-haircare-159",
     "title": "夜の保湿、導入美容液とスリーピングマスクは重ねてよい？コスメデコルテとユリアージュの順番",
     "subtitle": "洗顔後すぐの1品と、寝る前の蓋になる1品。重ねる順番と、どちらか一方で済ませる日の分け方を整理しました。",
-    "productItemCodeA": "art-winter-b74-bst-1-us10008517",
+    "productItemCodeA": "art-autumn5-2026-bst-1-us10008517",
     "productItemCodeB": "art-winter-b9-slp-8-al10000005",
     "targetUserCategory": "夜の保湿・導入美容液とナイトマスク",
     "comparisonPoints": [
@@ -15899,7 +15899,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "slug": "mass-comp-device-162",
     "title": "塗る美容液と飲むドリンク、内外ケアの予算をどう分けるか",
     "subtitle": "アンレーベル ラボ V ビタミン系の美容液は顔に塗るケア、チョコラBBリッチ・セラミド 機能性表示食品 50ml×10本は飲むタイプのケアです。代替ではなく継続コストの配分として整理し、美容液側は正式名と用途の表示確認を前提にします。",
-    "productItemCodeA": "raku-trend-2026-azelaic-3",
+    "productItemCodeA": "art-winter-b45-ndl-6-bo10000085",
     "productItemCodeB": "art-winter-b49-inn-2-om11521640",
     "targetUserCategory": "塗るケアと飲むケアの予算配分で迷う人",
     "comparisonPoints": [
@@ -16463,7 +16463,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "slug": "mass-comp-haircare-181",
     "title": "朝の洗顔とファンデーション、敏感肌寄りの順序で迷う悩み",
     "subtitle": "ミノン アミノモイスト ジェントルウォッシュ ホイップ 詰替は泡タイプの洗顔として朝の最初に、ボビイ ブラウン インテンシブ スキン セラム ファンデーションはスキンケア後のベースメイクとして最後に置く工程です。洗う工程と塗る工程の順序で整理します。",
-    "productItemCodeA": "art-winter-b85-clean-6-fe10078451",
+    "productItemCodeA": "art-winter-b44-wash-6-fe10078451",
     "productItemCodeB": "art-winter-base-3",
     "targetUserCategory": "朝の洗顔からベースメイクまでの順序を整えたい人",
     "comparisonPoints": [
@@ -16619,7 +16619,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "title": "ケイト 3DアイブロウカラーZとGENTY リキッドチークハイライター、ポイントメイクの順序",
     "subtitle": "眉の色を整えて骨格の印象を変えるか、頬に血色とツヤを足して顔色を明るく見せるか。千円台の2品を悩みの中心で切り分けます。",
     "productItemCodeA": "art-autumn2-2026-acc-6-la10003560",
-    "productItemCodeB": "art-autumn26-2026-chk-1-10000379",
+    "productItemCodeB": "art-autumn17-2026-bsh-3-rm10000379",
     "targetUserCategory": "ポイントメイクで眉と頬のどちらから整えるか迷う人",
     "comparisonPoints": [
       {
@@ -16717,7 +16717,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "slug": "mass-comp-skincare-192",
     "title": "ディオール マキシマイザー セラムとhince セカンドスキン クッション、朝メイク予算の配分",
     "subtitle": "唇のケアに投資するか、hinceのメッシュマットクッションでベースの土台に投資するか。代わり合わない2品を、悩みの中心で切り分けて整理しました。",
-    "productItemCodeA": "art-autumn4-2026-lpc-9-ll10017775",
+    "productItemCodeA": "art-winter-b7-lip-9-ll10017775",
     "productItemCodeB": "raku-trend-2026-cushion_2026-7",
     "targetUserCategory": "朝のメイク予算を唇ケアとベースメイクのどちらに寄せるか迷う人",
     "comparisonPoints": [
@@ -16991,7 +16991,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "title": "ダーマル フェイスパック100枚とKISO CARE個包装マスク、頻度で選ぶシートマスク比較",
     "subtitle": "1枚約54円で毎日貼れる100枚入りか、必要な日だけ開けるKISO CAREの個包装か。保管・単価・飽きやすさから選び方を整理しました。",
     "productItemCodeA": "art-winter-b52-hqw-9-so10000153",
-    "productItemCodeB": "art-autumn14-2026-mst-10-ar10000065",
+    "productItemCodeB": "autodiscover-trending-8_1785473554",
     "targetUserCategory": "シートマスクの貼る頻度に合った買い方をしたい人",
     "comparisonPoints": [
       {
@@ -17077,7 +17077,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "title": "週末の集中ケア、顔パックとヘアパックを同時に置く時間の悩み",
     "subtitle": "フェイスシートマスクのシートマスク パック MJCARE エッセンスマスクと、頭皮・髪用パックコンディショナーのスカルプD 薬用スカルプボリュームパックコンディショナーは、置く部位が違います。入浴中や週末の空き時間に同時進行できるか、所要時間と洗い流しの順序から整理します。",
     "productItemCodeA": "art-winter-b52-hqw-9-so10000153",
-    "productItemCodeB": "art-winter-b85-lip-7-ui12481467",
+    "productItemCodeB": "autodiscover-trending-2_1785420298",
     "targetUserCategory": "週末に顔と髪の集中ケアをまとめたい人",
     "comparisonPoints": [
       {
@@ -17107,7 +17107,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "title": "朝の時短保湿、オールインワンジェルはどう選ぶ？アスタリフト オプミーとレステモ美白ゲルの違い",
     "subtitle": "どちらも1品で済ませたい人向けのジェル。容量、医薬部外品表示、レフィルかどうかで、続けやすさが変わります。",
     "productItemCodeA": "art-winter-b55-txa-10-mh10000296",
-    "productItemCodeB": "art-autumn-2026-nail-4-op10031769",
+    "productItemCodeB": "autodiscover-trending-2_1785401362",
     "targetUserCategory": "時短スキンケア・オールインワンジェル",
     "comparisonPoints": [
       {
@@ -17137,7 +17137,7 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "title": "シートマスク大容量70枚とミノン ぷるぷるしっとり肌マスク、毎日貼るならどっち",
     "subtitle": "1枚約47円の大容量デイリー型と、乾燥が気になる日に開けるミノンの個包装集中型。貼る頻度と時間帯から、無駄にならない選び方を整理しました。",
     "productItemCodeA": "art-winter-b80-msk-5-em10000873",
-    "productItemCodeB": "art-autumn3-2026-msk-5-ma10000000",
+    "productItemCodeB": "autodiscover-trending-1_1785400722",
     "targetUserCategory": "シートマスクを習慣化したい人・乾燥が気になる日だけ集中ケアしたい人",
     "comparisonPoints": [
       {
@@ -17172,8 +17172,8 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "slug": "nars-vs-clinique",
     "title": "朝、保湿したのにメイクが浮く・日焼け止めがよれる順序の悩み",
     "subtitle": "導入美容液のコスメデコルテ リポソーム アドバンスト リペアセラムと、日焼け止めミルクのアネッサ パーフェクトUV スキンケアミルク NAは、どちらか一方を選ぶ関係ではありません。朝の工程として「うるおいを入れる段階」と「紫外線対策を重ねる段階」に分け、重ね方と間隔、崩れやすい場面を整理します。",
-    "productItemCodeA": "art-winter-b74-bst-1-us10008517",
-    "productItemCodeB": "art-autumn4-2026-hnd-6-2411052825",
+    "productItemCodeA": "art-autumn5-2026-bst-1-us10008517",
+    "productItemCodeB": "topic-suncare-anessa",
     "targetUserCategory": "朝の保湿と紫外線対策の重ね方で迷う人",
     "comparisonPoints": [
       {
@@ -17227,8 +17227,8 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "slug": "vtcica-vs-acneslabo",
     "title": "夏の汗対策は部位で分ける｜シーブリーズ デオ ウォーターとイニスフリー ノーセバムの役割",
     "subtitle": "体はデオウォーター、顔と前髪はパウダー。同じ汗・テカリ悩みでも塗る場所と剤型が違う2品を、持ち歩きポーチでの使い分けとして整理しました。",
-    "productItemCodeA": "art-autumn16-2026-stg-5-us10000005",
-    "productItemCodeB": "art-autumn5-2026-cln-9-3410000518",
+    "productItemCodeA": "topic-body-seabreeze",
+    "productItemCodeB": "topic-makeup-innisfree",
     "targetUserCategory": "汗で体のベタつきと顔のテカリ、前髪の張り付きが同時に気になる人",
     "comparisonPoints": [
       {
@@ -17257,8 +17257,8 @@ export const INITIAL_COMPARISONS: ProductComparison[] = [
     "slug": "loccitane-vs-aesop",
     "title": "夏の外出前、UVとワキ汗対策はどちらを先に塗る？ビオレUVとデオナチュレの部位別チェック",
     "subtitle": "顔・体の日焼け止めとワキ用スティックは代わり合わない。塗る場所、乾かす時間、塗り直しのタイミングを分けて整理しました。",
-    "productItemCodeA": "art-autumn17-2026-bsh-1-nc10000363",
-    "productItemCodeB": "art-autumn6-2026-eyc-3-8810000093",
+    "productItemCodeA": "topic-suncare-biore",
+    "productItemCodeB": "topic-body-deonature",
     "targetUserCategory": "夏の外出・日焼けと汗対策",
     "comparisonPoints": [
       {

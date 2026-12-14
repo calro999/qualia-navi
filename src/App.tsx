@@ -48,8 +48,11 @@ const PageLoadingFallback = () => (
   </div>
 );
 
-// [2026-12-14] トップから主要案件・着地ページへの導線（prerender.mjs の静的版と同一20件）
+// [2026-12-14] トップから主要案件・着地ページへの導線（prerender.mjs の静的版と同一23件）
 const TOP_OFFER_FEATURES = [
+  { href: '/features/feat-winter-salon-grade-repair-shampoo-treatment-set-2026', title: 'サロン専売高保湿ダメージ補修シャンプーおすすめ10選' },
+  { href: '/features/feat-winter-heat-brush-straightener-hair-iron-2026', title: 'ヒートブラシおすすめ10選｜ストレートアイロンブラシ人気比較' },
+  { href: '/features/feat-winter-deep-repair-hair-mask-salon-2026', title: '濃厚ヘアマスクおすすめ10選｜価格と口コミを比較' },
   { href: '/features/feat-winter-ipl-hair-removal-device-smooth-skin-2026', title: '家庭用IPL光美容器おすすめ10選｜価格と口コミを比較' },
   { href: '/features/feat-winter-warm-fragrance-perfume-how-to-2026', title: '冬に合う暖かい香りの香水｜選び方とつける場所' },
   { href: '/features/feat-winter-niacinamide-retinol-serum-order-2026', title: 'ナイアシンアミドとレチノールのおすすめの選び方' },

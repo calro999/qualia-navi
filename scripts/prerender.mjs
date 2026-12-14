@@ -1255,8 +1255,11 @@ const topArticlesCards = topFeaturedArticles.map(a => `
   </article>
 `).join('');
 
-// [2026-12-14] トップから主要案件・着地ページへの静的導線（監査24件のうち優先20件）
+// [2026-12-14] トップから主要案件・着地ページへの静的導線（監査24件のうち優先23件）
 const topOfferFeatureIds = [
+  'feat-winter-salon-grade-repair-shampoo-treatment-set-2026',
+  'feat-winter-heat-brush-straightener-hair-iron-2026',
+  'feat-winter-deep-repair-hair-mask-salon-2026',
   'feat-winter-ipl-hair-removal-device-smooth-skin-2026',
   'feat-winter-warm-fragrance-perfume-how-to-2026',
   'feat-winter-niacinamide-retinol-serum-order-2026',

@@ -119,6 +119,17 @@ let xml = `<?xml version="1.0" encoding="UTF-8"?>
   </url>
 `;
 
+// [2026-12-14] 87saku掲載ページ＋マキビシをサイトマップ上位へ（順序のみ、URL集合は不変）
+const PINNED_FEATURES = ["feat-2026-11-shampoo", "feat-winter-deep-repair-hair-mask-salon-2026", "feat-winter-deep-repair-hair-oil-moist-milk-2026", "feat-winter-heat-brush-straightener-hair-iron-2026", "feat-winter-salon-grade-repair-shampoo-treatment-set-2026", "feat-winter-ultrasonic-hair-treatment-iron-care-2026", "feat-winter-night-hair-care-order-morning-frizz-2026"];
+PINNED_FEATURES.filter((id) => blogs.includes(id)).forEach((blog) => {
+  xml += `  <url>
+    <loc>${domain}/features/${blog}</loc>
+    <lastmod>${currentDate}</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>\n`;
+});
+
 // Add Author Pages
 authors.forEach((authorId) => {
   xml += `  <url>
@@ -140,7 +151,7 @@ comparisons.forEach((comp) => {
 });
 
 // Add All 315 Special Feature Blog Posts (canonical /features/)
-blogs.forEach((blog) => {
+blogs.filter((blog) => !PINNED_FEATURES.includes(blog)).forEach((blog) => {
   xml += `  <url>
     <loc>${domain}/features/${blog}</loc>
     <lastmod>${currentDate}</lastmod>

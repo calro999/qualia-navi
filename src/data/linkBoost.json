@@ -867,6 +867,10 @@
     {
       "href": "/features/feat-winter-salon-grade-repair-shampoo-treatment-set-2026",
       "title": "サロン専売高保湿ダメージ補修シャンプーおすすめ10選"
+    },
+    {
+      "href": "/features/feat-2026-11-shampoo",
+      "title": "保湿シャンプーの候補を広げる、トリートメント込み10選比較"
     }
   ],
   "/features/feat-winter-instant-water-treatment-liquid-hair-care-2026": [
@@ -907,12 +911,20 @@
     {
       "href": "/features/feat-winter-hair-mask-frequency-how-often-2026",
       "title": "ヘアマスクは週何回が正解｜トリートメントとの違い"
+    },
+    {
+      "href": "/features/feat-winter-ultrasonic-hair-treatment-iron-care-2026",
+      "title": "集中パックの効果を高める道具として、超音波浸透器を見る"
     }
   ],
   "/features/feat-winter-silk-night-cap-pillowcase-haircare-2026": [
     {
       "href": "/features/feat-winter-night-hair-care-order-morning-frizz-2026",
       "title": "朝の髪がまとまらない原因｜夜のヘアケアの順番と選び方"
+    },
+    {
+      "href": "/features/feat-winter-deep-repair-hair-mask-salon-2026",
+      "title": "寝ている間の摩擦対策と、週末の濃厚マスク集中ケア"
     }
   ],
   "/features/feat-winter-anti-static-hair-mist-gloss-spray-2026": [
@@ -925,30 +937,54 @@
     {
       "href": "/features/feat-winter-night-hair-care-order-morning-frizz-2026",
       "title": "朝の髪がまとまらない原因｜夜のヘアケアの順番と選び方"
+    },
+    {
+      "href": "/features/feat-winter-ultrasonic-hair-treatment-iron-care-2026",
+      "title": "濃厚マスクと組み合わせる、超音波浸透美髪器の選び方"
     }
   ],
   "/features/feat-winter-hydrating-hair-milk-emulsion-leave-in-2026": [
     {
       "href": "/features/feat-winter-outbath-treatment-milk-oil-difference-2026",
       "title": "ヘアミルクとヘアオイルどっちがいい｜違いと使う順番"
+    },
+    {
+      "href": "/features/feat-winter-deep-repair-hair-oil-moist-milk-2026",
+      "title": "乳液タイプと比べたい、濃密補修ヘアオイルの仕上がり"
     }
   ],
   "/features/feat-autumn-hair-milk-emulsion-frizzy-dry-10": [
     {
       "href": "/features/feat-winter-outbath-treatment-milk-oil-difference-2026",
       "title": "ヘアミルクとヘアオイルどっちがいい｜違いと使う順番"
+    },
+    {
+      "href": "/features/feat-winter-salon-grade-repair-shampoo-treatment-set-2026",
+      "title": "アウトバスの前に整えたい、インバスのサロン専売セット比較"
+    },
+    {
+      "href": "/features/feat-winter-deep-repair-hair-oil-moist-milk-2026",
+      "title": "秋のミルクから冬仕様へ、濃密補修オイルへの乗り換え先"
     }
   ],
   "/features/feat-winter-salon-color-treatment-shampoo-hair-repair-2026": [
     {
       "href": "/features/feat-winter-shampoo-treatment-line-use-merit-2026",
       "title": "シャンプーとトリートメントはライン使いすべき｜メリット"
+    },
+    {
+      "href": "/features/feat-2026-11-shampoo",
+      "title": "カラー後の洗い方と合わせて確認したい、シャンプー上位の顔ぶれ"
     }
   ],
   "/features/feat-winter-anti-static-hair-comb-love-chrome-2026": [
     {
       "href": "/features/feat-winter-aging-hair-waviness-40s-care-2026",
       "title": "40代から髪がうねる原因｜エイジング毛の自宅ケア"
+    },
+    {
+      "href": "/features/feat-winter-heat-brush-straightener-hair-iron-2026",
+      "title": "静電気対策の仕上げに、熱で整えるブラシ型アイロン"
     }
   ],
   "/features/feat-winter-night-hair-care-order-morning-frizz-2026": [
@@ -1029,6 +1065,10 @@
     {
       "href": "/features/feat-winter-heat-brush-straightener-hair-iron-2026",
       "title": "ヒートブラシおすすめ10選"
+    },
+    {
+      "href": "/features/feat-winter-ultrasonic-hair-treatment-iron-care-2026",
+      "title": "整えるアイロンとは別に、補修に特化した超音波タイプ比較"
     }
   ],
   "/features/feat-winter-heat-brush-straightener-hair-iron-2026": [
@@ -1417,6 +1457,116 @@
     {
       "href": "/features/feat-winter-laeisis-skincare-guide-2026",
       "title": "Laeisis（ラエイシス）の特徴と使い方"
+    }
+  ],
+  "/features/feat-winter-amino-acid-shampoo-scalp-itch-2026": [
+    {
+      "href": "/features/feat-2026-11-shampoo",
+      "title": "かゆみ対策の次に比べたい、シャンプー総合ランキング上位"
+    }
+  ],
+  "/features/feat-winter-shampoo-treatment-line-use-merit-2026": [
+    {
+      "href": "/features/feat-2026-11-shampoo",
+      "title": "ライン使いを考える前に見る、11月シャンプー比較の全体像"
+    },
+    {
+      "href": "/features/feat-winter-salon-grade-repair-shampoo-treatment-set-2026",
+      "title": "ライン使いの実例として、サロン専売セット10選を比べる"
+    }
+  ],
+  "/features/feat-autumn-clay-cream-shampoo-dry-scalp-10": [
+    {
+      "href": "/features/feat-2026-11-shampoo",
+      "title": "クレイ系から乗り換えるなら、頭皮ケア込みのランキングへ"
+    }
+  ],
+  "/features/feat-winter-aging-hair-waviness-40s-care-2026": [
+    {
+      "href": "/features/feat-winter-salon-grade-repair-shampoo-treatment-set-2026",
+      "title": "うねりが出てきた髪に、サロン専売の補修セットという選択肢"
+    }
+  ],
+  "/features/blog-winter-hair-oil-deep-repair-mask-2026": [
+    {
+      "href": "/features/feat-winter-salon-grade-repair-shampoo-treatment-set-2026",
+      "title": "マスクで補う前に、洗う工程のサロン専売セットを見直す"
+    },
+    {
+      "href": "/features/feat-winter-deep-repair-hair-mask-salon-2026",
+      "title": "オイルと合わせる前に、濃厚マスク単体の比較を確認"
+    }
+  ],
+  "/features/feat-winter-keratin-acid-heat-hair-mask-treatment-2026": [
+    {
+      "href": "/features/feat-winter-salon-grade-repair-shampoo-treatment-set-2026",
+      "title": "ケラチン補修を日常化する、シャンプーとトリートメントの組み合わせ"
+    },
+    {
+      "href": "/features/feat-winter-deep-repair-hair-mask-salon-2026",
+      "title": "熱で補修する日と、濃厚マスクで休ませる日の使い分け"
+    },
+    {
+      "href": "/features/feat-winter-ultrasonic-hair-treatment-iron-care-2026",
+      "title": "マスクの浸透を後押しする、超音波アイロンの比較へ"
+    }
+  ],
+  "/features/feat-winter-hair-mask-frequency-how-often-2026": [
+    {
+      "href": "/features/feat-winter-deep-repair-hair-mask-salon-2026",
+      "title": "頻度が決まったら、濃厚ヘアマスクの候補10選へ"
+    }
+  ],
+  "/features/feat-winter-hydrating-hair-milk-treatment-2026": [
+    {
+      "href": "/features/feat-winter-deep-repair-hair-mask-salon-2026",
+      "title": "ミルクで足りない日は、濃厚ヘアマスクの出番を比べる"
+    }
+  ],
+  "/features/feat-winter-hair-oil-amount-how-much-2026": [
+    {
+      "href": "/features/feat-winter-deep-repair-hair-oil-moist-milk-2026",
+      "title": "量の目安が分かったら、濃密補修オイルの候補を絞る"
+    }
+  ],
+  "/features/feat-winter-outbath-treatment-milk-oil-difference-2026": [
+    {
+      "href": "/features/feat-winter-deep-repair-hair-oil-moist-milk-2026",
+      "title": "ミルクとオイルの違いを踏まえた、濃密補修10選の見比べ"
+    }
+  ],
+  "/features/feat-winter-rich-hair-balm-styling-butter-2026": [
+    {
+      "href": "/features/feat-winter-deep-repair-hair-oil-moist-milk-2026",
+      "title": "バームより軽く仕上げたい日の、濃密補修オイル比較"
+    }
+  ],
+  "/features/feat-winter-hair-care-dryer-iron-device-2026": [
+    {
+      "href": "/features/feat-winter-heat-brush-straightener-hair-iron-2026",
+      "title": "ドライヤーとアイロンの間を埋める、ヒートブラシ10選"
+    },
+    {
+      "href": "/features/feat-winter-ultrasonic-hair-treatment-iron-care-2026",
+      "title": "熱を使わない補修枠として、超音波トリートメントアイロン10選"
+    }
+  ],
+  "/features/feat-winter-high-performance-nanocare-hair-dryer-2026": [
+    {
+      "href": "/features/feat-winter-heat-brush-straightener-hair-iron-2026",
+      "title": "乾かした後のうねり直しに、とかすだけのヒートブラシ比較"
+    }
+  ],
+  "/features/feat-winter-sonic-vibration-reset-hair-brush-anti-static-2026": [
+    {
+      "href": "/features/feat-winter-heat-brush-straightener-hair-iron-2026",
+      "title": "音波ブラシでほどいた後の、ヒートブラシでのまとまり作り"
+    }
+  ],
+  "/features/feat-winter-scalp-hair-brush-paddle-massage-2026": [
+    {
+      "href": "/features/feat-winter-heat-brush-straightener-hair-iron-2026",
+      "title": "頭皮をほぐした朝に、毛先まで整えるヒートブラシ選び"
     }
   ]
 }

@@ -8,12 +8,18 @@ console.log('⚡ [Catalog Generator] 2,700+件の秋冬記事を2,000文字超�
 const projectRoot = process.cwd();
 const articlesJsonPath = path.join(projectRoot, 'src', 'data', 'articles.json');
 
-if (!fs.existsSync(articlesJsonPath)) {
-  console.error('articles.json not found');
-  process.exit(1);
+let articles;
+if (fs.existsSync(articlesJsonPath)) {
+  articles = JSON.parse(fs.readFileSync(articlesJsonPath, 'utf8'));
+} else {
+  // [2026-12-15] articles.json が GitHub 100MB 上限を超えたため2分割保存。
+  // 分割ファイルから結合し、後続スクリプト用に articles.json も書き戻す（gitignore対象）。
+  const part1 = JSON.parse(fs.readFileSync(path.join(projectRoot, 'src', 'data', 'articles-part1.json'), 'utf8'));
+  const part2 = JSON.parse(fs.readFileSync(path.join(projectRoot, 'src', 'data', 'articles-part2.json'), 'utf8'));
+  articles = [...part1, ...part2];
+  fs.writeFileSync(articlesJsonPath, JSON.stringify(articles));
+  console.log(`[Catalog Generator] articles-part1/2 から ${articles.length} 件を結合しました`);
 }
-
-const articles = JSON.parse(fs.readFileSync(articlesJsonPath, 'utf8'));
 
 // [2026-12-10] itemCode重複の再発防止: 有効itemCodeが重複する後発エントリを除外する
 {

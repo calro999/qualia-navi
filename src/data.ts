@@ -5292,7 +5292,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     "id": "feat-winter-heat-brush-straightener-hair-iron-2026",
     "slug": "winter-heat-brush-straightener-hair-iron-2026",
-    "title": "ヒートブラシおすすめ10選｜ストレートアイロンブラシ人気比較",
+    "title": "ヒートブラシの選び方｜おすすめ10選を髪の長さで比較",
     "subtitle": "11〜12月の寒さで頑固に固まった冬の寝癖やパサつき広がりを、普通のブラッシング感覚で熱ダメージを抑えつつマイナスイオンで一瞬のうるツヤストレートに整える！サロニア、アゲツヤ、ルピリーナなど朝の時短神ヒートブラシ10選！",
     "targetGender": "unisex",
     "authorId": "author-tachibana",
@@ -7989,7 +7989,7 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     "id": "feat-winter-holiday-coffret-makeup-collection-2026",
     "slug": "winter-holiday-coffret-makeup-collection-2026",
-    "title": "クリスマスコフレ2026｜ホリデーコフレ人気・年代別口コミ",
+    "title": "ホリデーコフレ ランキング2026｜年代別の人気と中身",
     "subtitle": "11〜12月の街が輝くホリデーシーズン！コスメデコルテ、ジルスチュアート、エレガンス、ルナソル、Dior、SUQQU、アディクション、RMK、YSL、MACなど即完売する憧れブランドの限定パレット・リップ・バニティポーチをプロが徹底比較！楽天市場でお得に確実にゲットする攻略法も公開！",
     "targetGender": "unisex",
     "authorId": "author-tachibana",

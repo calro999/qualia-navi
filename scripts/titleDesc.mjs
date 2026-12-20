@@ -173,7 +173,8 @@ export function extractCount(rawTitle, subtitle) {
 
 const TITLE_OVERRIDES = {
   'winter-amino-acid-shampoo-scalp-itch-2026': 'アミノ酸シャンプーで頭皮がかゆいとき｜洗い方の見直し',
-  'winter-holiday-coffret-makeup-collection-2026': 'クリスマスコフレ2026｜ホリデーコフレ人気・年代別口コミ',
+  'winter-holiday-coffret-makeup-collection-2026': 'ホリデーコフレ ランキング2026｜年代別の人気と中身',
+  'winter-heat-brush-straightener-hair-iron-2026': 'ヒートブラシの選び方｜おすすめ10選を髪の長さで比較',
   'winter-holiday-skincare-coffret-luxury-set-2026': 'ホリデースキンケアコフレ｜限定セット・クリスマスギフト比較',
   '2026-11-cleansing': 'クレンジング・洗顔ランキング｜キールズ乾燥・毛穴の選び方',
   'feat-furusato-tax-beauty': 'ふるさと納税の美容返礼品ガイド｜美顔器・コスメの選び方',
@@ -222,7 +223,11 @@ const DESC_OVERRIDES = {
   'winter-niacinamide-retinol-same-night-2026': 'ナイアシンアミドとレチノールを同じ夜に重ねていいか、濃度表示と肌の調子で判断する方法を整理しました。朝と夜で分ける組み立て方や、ピリつきが出たときの頻度の落とし方も解説します。',
   'winter-amino-acid-shampoo-scalp-itch-2026': 'アミノ酸シャンプーで頭皮がかゆくなる原因を、すすぎ残し・予洗いの不足・頭皮エッセンスのつけ方で整理しました。洗い方を見直す順番と、かゆみが続く場合の相談の目安もまとめています。',
   'winter-etvos-reputation-sensitive-skin-2026': 'ETVOSの口コミが割れる理由を、ミネラルコスメのカバー力・つけ方・落とし方の前提で整理しました。敏感肌の人が成分表示や色番で買う前に確認したいこともまとめています。',
-  'winter-holiday-coffret-makeup-collection-2026': 'ホリデーコフレとクリスマスコフレ2026のおすすめを20代・30代・40代・50代の年代別に整理。人気ランキングの見方、限定色と現品サイズの中身チェック、口コミで確認したい粉っぽさ・香り・容量まで、失敗を減らす視点をまとめました。',
+  'winter-holiday-coffret-makeup-collection-2026': 'ホリデーコフレ ランキング2026を20代・30代・40代・50代の年代別に整理。クリスマスコフレの限定色と現品サイズの中身、口コミで確認したい粉っぽさ・香り・容量まで比べます。',
+  'winter-heat-brush-straightener-hair-iron-2026': 'ヒートブラシの選び方を髪の長さと毛量、温度調整の段階、コードの有無と重さで整理。おすすめ10選の仕上がりの違いと、濡れた髪への使用可否など買う前の確認点を比べます。',
+  'art-autumn18-2026-clg-5-10000024': '洗い上がりのつっぱりが気になる乾燥肌向けに、キールズ ディープ クレンジング ジェル CLの口コミを整理。メイク落ちと泡立ち、230mlの価格と向かない肌の目安まで比べます。',
+  'art-sachiko-the-saem-concealer-package-renewal': 'ザセム カバーパーフェクションのパッケージが変わったのか、新旧の見分け方と色番・容量の確認方法を整理。クマや小鼻の赤みへの色選びと、厚塗り感を避ける量の目安もまとめました。',
+  'art-autumn15-2026-eye-9-te10007633': 'まぶたの重さや二重幅の狭さが気になるときに候補へ挙がるマブネールEX。レビュー集計3.96・357件の賛否、4.5gスティックの仕様と就寝前の塗り方、価格の見方を整理しました。',
   'winter-holiday-skincare-coffret-luxury-set-2026': '限定セットコスメとクリスマスギフト向けスキンケアコフレを、現品サイズ入りかミニサイズ中心かで見分けます。ホリデーコフレの口コミの読み方、色番で失敗しにくい贈り方、使い切れる量かどうかの確認ポイントを解説します。',
   '2026-11-cleansing': 'キールズのクレンジングジェル、クレンジングバー、メイク落とし洗顔を乾燥・毛穴・ざらつき・日やけ・シワ・たるみ・そばかす・くすみの悩み別に整理。20代〜50代の人気とおすすめの分かれ方、泡立てとすすぎの使い方まで比べます。',
   'winter-warm-fragrance-perfume-how-to-2026': '暖かい香りの香水を、バニラ・アンバー・ムスクなどの香調別に整理しました。冬に合う付け方、つける場所と量、香りを長持ちさせる重ね方まで、甘さの強さで失敗しない視点をまとめています。',
@@ -327,6 +332,7 @@ export function buildArticleDescription({ id, rawTitle, cleanProdName, categoryL
   if (isContentArticle) {
     return buildFeatureDescription({ theme: extractTheme(rawTitle), n: extractCount(rawTitle, subtitle || ''), subtitle: subtitle || '', slug: id, title: rawTitle, introText: introText || '', contentMarkdown: contentMarkdown || '' });
   }
+  if (id && DESC_OVERRIDES[id]) return DESC_OVERRIDES[id];
   const name = shortName(cleanProdName || rawTitle, 44, 14);
   const sub = String(categorySub || '').split('・')[0].trim();
   const cat = categoryLabel || 'コスメ';

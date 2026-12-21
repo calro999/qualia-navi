@@ -73,7 +73,7 @@
 ### ナイアシンアミドとレチノールのおすすめの選び方
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-niacinamide-retinol-serum-order-2026
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
-- **Summary**: ナイアシンアミドとレチノールの役割の違い、一緒に使う順番、使い始めの頻度の目安を整理しました。
+- **Summary**: ナイアシンアミドとレチノールは、朝と夜の使い分けと濃度の上げ方で刺激の出やすさが変わります。一緒に使う順番と、使い始めの頻度・注意点をまとめました。
 
 ### オルビス 薬用クリアフルシリーズの特徴と使い方
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-orbis-clearfull-guide-2026
@@ -118,7 +118,7 @@
 ### 美白美容液の選び方｜有効成分の確認
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-brightening-serum-how-to-choose-2026
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
-- **Summary**: 美白美容液は有効成分の確認と、継続できる価格帯で選ぶのが基本です。
+- **Summary**: 美白美容液は、有効成分の種類と医薬部外品かどうか、続けられる価格帯で選ぶのが基本です。シミ・くすみの悩み別に、成分表示の確認ポイントを整理しました。
 
 ### 保湿化粧水の重ねづけは何回が正解｜量の目安
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-moisturizing-lotion-layering-2026
@@ -1343,7 +1343,7 @@
 ### 家庭用IPL光美容器おすすめ10選｜価格と口コミを比較
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-ipl-hair-removal-device-smooth-skin-2026
 - **Author**: 高橋 凛 (Qualia Navi スキンケア研究コレクター)
-- **Summary**: 紫外線ゼロ期の冬こそ脱毛の絶対的ベストシーズン！ケノン、ブラウンPro5、ヤーマン、Ulikeサファイア氷感、JOVS、ReFaなど、来年夏にツルスベ肌を間に合わせる家庭用光美容器10選！
+- **Summary**: 家庭用IPL光美容器は、照射面積・冷却機能・使用できる部位で使いやすさが変わります。価格と口コミ、続けやすい使用頻度の目安を機種ごとに比べました。
 
 ### 高濃度ハイドロキノンおすすめ10選｜価格と口コミを比較
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-hydroquinone-retinol-spot-whitening-cream-2026
@@ -1448,7 +1448,7 @@
 ### 高機能レチノールおすすめ10選｜価格と口コミを比較
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-retinol-bakuchiol-wrinkle-eye-cream-2026
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
-- **Summary**: 暖房の温風で湿度20%の過酷な乾燥に直撃される目元・口元を救う！資生堂エリクシール純粋レチノール、コスメデコルテiP.Shot、なめらか本舗、VTシカレチ、トゥヴェールなど、ちりめんジワとほうれい線をピンと伸ばす神アイクリーム10選を徹底比較！
+- **Summary**: 目元・口元の乾燥小ジワが気になるときは、レチノールの濃度と刺激の出やすさ、保湿成分との組み合わせで選ぶのが基本です。価格と口コミを製品ごとに比べました。
 
 ### アゼライン酸美容液おすすめ｜ナイアシンアミド併用10選
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-azelaic-acid-serum-barrier-cream-redness-2026
@@ -1763,7 +1763,7 @@
 ### 冬のホリデー限定フレグランスおすすめ10選｜徹底比較
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-warm-holiday-fragrance-parfum-perfume-2026
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
-- **Summary**: 吐く息が白くなる11〜12月、凛とした冷気の中でこそ真価を発揮する重厚で甘美な冬の名香を確認！体温でじんわりと温まり、コートを脱いだ瞬間にふわりと漂うバニラ・ウッディ・アンバー・ホワイトムスク。ジョーマローン、マルジェラ（バイザファイヤープレイス）、ディプティック（オルフェオン）、SHIRO、イヴサンローラン、ディオール、シャネル、トムフォード、キリアン、バイレードなど厳選10選！
+- **Summary**: ホリデー限定フレグランスは、香りの系統と持続時間、贈る相手との距離感で選ぶと失敗が減ります。バニラ・ウッディ・ホワイトムスクなど冬向きの香調別に、価格と口コミを比べました。
 
 ### まとめ髪スティックおすすめ10選｜価格と口コミを比較
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-anti-frizz-hair-stick-point-repair-2026

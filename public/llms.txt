@@ -28,7 +28,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [ETVOSの口コミが気になる、敏感肌でも使えるか迷うとき](https://qualia-navi.vercel.app/features/feat-winter-etvos-reputation-sensitive-skin-2026): ミネラルコスメの評価が割れる理由と、敏感肌の人が買う前に確認したいことを整理しました。
 - [ヨガ初心者が続けられるか不安なとき](https://qualia-navi.vercel.app/features/feat-winter-zen-place-yoga-trial-guide-2026): 体験レッスンで確かめたい5つのことを、zen place yogaの体験を例に整理しました。
 - [肩こりがつらい日が続くとき](https://qualia-navi.vercel.app/features/feat-winter-shoulder-stiffness-daily-habits-2026): 姿勢と動かない時間の長さを見直す、日常でできる肩こり対策の考え方をまとめました。
-- [ナイアシンアミドとレチノールのおすすめの選び方](https://qualia-navi.vercel.app/features/feat-winter-niacinamide-retinol-serum-order-2026): ナイアシンアミドとレチノールの役割の違い、一緒に使う順番、使い始めの頻度の目安を整理しました。
+- [ナイアシンアミドとレチノールのおすすめの選び方](https://qualia-navi.vercel.app/features/feat-winter-niacinamide-retinol-serum-order-2026): ナイアシンアミドとレチノールは、朝と夜の使い分けと濃度の上げ方で刺激の出やすさが変わります。一緒に使う順番と、使い始めの頻度・注意点をまとめました。
 - [オルビス 薬用クリアフルシリーズの特徴と使い方](https://qualia-navi.vercel.app/features/feat-winter-orbis-clearfull-guide-2026): 大人のニキビ肌に着目した薬用スキンケアシリーズの特徴と使い方を整理しました。
 - [オルビス ザ クレンジング オイルの特徴と使い方](https://qualia-navi.vercel.app/features/feat-winter-orbis-cleansing-oil-guide-2026): メイク落ちと保湿感のバランスに着目したクレンジングオイルの特徴と使い方を整理しました。
 - [ORBIS AMBER（オルビス アンバー）の特徴と使い方](https://qualia-navi.vercel.app/features/feat-winter-orbis-amber-guide-2026): オルビスのエイジングケアシリーズの特徴と使い方、選ぶときの確認ポイントを整理しました。
@@ -37,7 +37,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [大人のニキビと乾燥のスキンケア｜順番と選び方](https://qualia-navi.vercel.app/features/feat-winter-adult-acne-dry-skincare-2026): 大人のニキビケアは、保湿を省かず両立させるのが基本です。順番と選び方を整理しました。
 - [クレンジングはオイルとクリームどっち｜違い](https://qualia-navi.vercel.app/features/feat-winter-cleansing-oil-cream-difference-2026): クレンジングはメイクの濃さと肌質でタイプを選ぶのが基本です。違いを整理しました。
 - [エイジングケアは何歳から始める｜始めどき](https://qualia-navi.vercel.app/features/feat-winter-aging-care-when-to-start-2026): エイジングケアは年齢ではなく、肌の変化のサインで始めるのが基本です。
-- [美白美容液の選び方｜有効成分の確認](https://qualia-navi.vercel.app/features/feat-winter-brightening-serum-how-to-choose-2026): 美白美容液は有効成分の確認と、継続できる価格帯で選ぶのが基本です。
+- [美白美容液の選び方｜有効成分の確認](https://qualia-navi.vercel.app/features/feat-winter-brightening-serum-how-to-choose-2026): 美白美容液は、有効成分の種類と医薬部外品かどうか、続けられる価格帯で選ぶのが基本です。シミ・くすみの悩み別に、成分表示の確認ポイントを整理しました。
 - [保湿化粧水の重ねづけは何回が正解｜量の目安](https://qualia-navi.vercel.app/features/feat-winter-moisturizing-lotion-layering-2026): 保湿化粧水は500円玉大を2〜3回重ね、クリームで閉じ込めるのが基本です。
 - [ハリッチ プレミアムリッチプラスの特徴と使い方](https://qualia-navi.vercel.app/features/feat-winter-haricchi-premium-rich-plus-guide-2026): ハリと潤いに着目した美容液の特徴と使い方、選ぶときの確認ポイントを整理しました。
 - [モイストパッチの特徴と使い方｜ニードルパッチ](https://qualia-navi.vercel.app/features/feat-winter-moist-patch-needle-guide-2026): 美容液成分を直接届けるニードルパッチの特徴と使い方、頻度の目安を整理しました。
@@ -282,7 +282,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [白玉グルタチオン美容液おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-glutathione-shiratama-brightening-serum-2026): 冬特有の寒冷血行不良とメラニン沈着による『冬ぐすみ』を打破！ナンバーズイン5番、メディキューブ、Anua、魔女工場、ダルバ、COSRXなど、黒色メラニンを明るいトーンへシフトさせる
 - [高純度エクソソーム美容液おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-exosome-stem-cell-serum-aging-repair-2026): 寒冷と暖房乾燥でしぼんだ大人の肌細胞に活力を！フラコラ、リジェンスキン、メディキューブ、DDS MATRIX、ステムボーテ、湘南美容クリニックなど、再生医療発想の最高峰エイジングケ
 - [超音波浸透美髪器おすすめ10選｜冬の集中ヘアパック格上げ](https://qualia-navi.vercel.app/features/feat-winter-ultrasonic-hair-treatment-iron-care-2026): 冬の乾燥と静電気で傷んだ髪を毎秒100万回振動でサロン級補修！CARE PRO DEEP、ヤーマン シャインプロ、Le ment、Kiboerなど、お風呂で使えるインバス美髪アイロ
-- [家庭用IPL光美容器おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-ipl-hair-removal-device-smooth-skin-2026): 紫外線ゼロ期の冬こそ脱毛の絶対的ベストシーズン！ケノン、ブラウンPro5、ヤーマン、Ulikeサファイア氷感、JOVS、ReFaなど、来年夏にツルスベ肌を間に合わせる家庭用光美容器
+- [家庭用IPL光美容器おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-ipl-hair-removal-device-smooth-skin-2026): 家庭用IPL光美容器は、照射面積・冷却機能・使用できる部位で使いやすさが変わります。価格と口コミ、続けやすい使用頻度の目安を機種ごとに比べました。
 - [高濃度ハイドロキノンおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-hydroquinone-retinol-spot-whitening-cream-2026): 紫外線量が年間最少の11-12月こそ攻めの美白ケア！旭研究所、ビーグレン、ポーラ、HAKU、オバジC25、アンプルールなど、頑固なシミ・肝斑を狙い撃つ高濃度スポット美白10選！
 - [高純度テラヘルツ・陶磁器かっさプレートおすすめ10選｜徹底比](https://qualia-navi.vercel.app/features/feat-winter-kassa-plate-warm-lift-massage-2026): 寒さで凝り固まった首筋・咬筋をほぐし冬の朝パンパンむくみをすっきりオフ！アユーラ、ReFa、Panasonicバイタリフト、テラヘルツ鉱石、SUQQUなど、温活カッサで引き締まった
 - [ukaケンザン・スカルプブラシおすすめ10選｜効果と硬度](https://qualia-navi.vercel.app/features/feat-winter-scalp-brush-head-spa-massage-2026): 寒冷で硬化した帽状腱膜をほぐし抜け毛・乾燥フケ・顔のたるみをリセット！ukaケンザン（黒・バリカタ・ソフト）、ReFa、エトヴォス、MARKS&WEB、AVEDAなど、自宅でサロン
@@ -303,7 +303,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [ヒト型セラミド原液おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-human-ceramide-skin-barrier-serum-2026): 寒冷と暖房で細胞間脂質がスカスカになった砂漠肌を皮膚科学発想で緊急すこやかに整える！エトヴォス、トゥヴェールナノエマルジョン、キュレル、松山油脂、KISO、チューンメーカーズ、アス
 - [PDRN美容液おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-pdrn-salmon-dna-serum-skin-repair-2026): 寒冷でしぼみ切った冬の砂漠肌を細胞レベルで押し返す！VT PDRN100、REJURANデュアルアンプル、メディキューブピンクペプチド、Anua水光カプセル、KISOなど、医療発想
 - [メルティングリップバームおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-melting-lip-balm-mucosa-plump-tint-2026): 木枯らしと暖房乾燥でカサつく唇を救う！体温でじゅわっと溶け出す極上のツヤ膜と多幸感血色！KANEBOルージュスター、ロムアンド、デイジーク、KATEツヤバース、オペラ、ラカ、ディオ
-- [高機能レチノールおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-retinol-bakuchiol-wrinkle-eye-cream-2026): 暖房の温風で湿度20%の過酷な乾燥に直撃される目元・口元を救う！資生堂エリクシール純粋レチノール、コスメデコルテiP.Shot、なめらか本舗、VTシカレチ、トゥヴェールなど、ちりめ
+- [高機能レチノールおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-retinol-bakuchiol-wrinkle-eye-cream-2026): 目元・口元の乾燥小ジワが気になるときは、レチノールの濃度と刺激の出やすさ、保湿成分との組み合わせで選ぶのが基本です。価格と口コミを製品ごとに比べました。
 - [アゼライン酸美容液おすすめ｜ナイアシンアミド併用10選](https://qualia-navi.vercel.app/features/feat-winter-azelaic-acid-serum-barrier-cream-redness-2026): 寒暖差の赤み・酒さ・大人ニキビ・冬の酸化毛穴詰まりをすっきりオフ！ロート製薬DRX、コスデバハ、KISO、トゥヴェール、ジオーディナリーなど、皮膚科学発想で冬のゆらぎ肌を鎮静する最
 - [発酵スキンケアおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-fermented-skincare-galactomyces-rice-biotech-2026): どれだけ塗っても浸透しない真冬の硬化角層を微生物の恵みで解きほぐす！SK-IIピテラ、魔女工場、アルビオンフローラドリップ、ONE BY KOSEライスパワー、ランコム美肌菌など、
 - [クレイエンス カラートリートメント口コミ｜おすすめ10選](https://qualia-navi.vercel.app/features/feat-winter-salon-color-treatment-shampoo-hair-repair-2026): 年末のサロン予約が取れない！忘年会やイベント直前の白髪・黄ばみ・褪色を自宅で傷めず艶やかに緊急リセット！クレイエンス、利尻ヘアカラー、クオルシア、ソマルカ、サイオス、N.など、真冬
@@ -366,7 +366,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [高保湿ネックおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-neck-decollete-firming-cream-care-2026): タートルネックのニットやウールマフラーの摩擦、冬の寒さによる姿勢の縮こまりで、首元の横ジワ・ちりめんジワ・たるみ・ざらつきが一気に表面化する11〜12月！顔用クリームでは服にベタつ
 - [薬用美白・シワケアハンドセラムおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-winter-medicated-hand-serum-aging-care-2026): 寒風と水仕事で手肌のコラーゲンが失われ、血管浮きやちりめんジワが急激に加速する11〜12月！単なる油膜のハンドクリームを塗り直すケアから卒業し、ナイアシンアミドやトラネキサム酸で真
 - [濡れた肌にそのまま塗るインバスボディミルクおすすめ10選](https://qualia-navi.vercel.app/features/feat-winter-in-bath-body-milk-barrier-lotion-2026): 浴室のドアを開けた瞬間、冷えと乾燥でわずか5分で水分蒸発がピークに達する11〜12月のバスタイム！寒さに震えながら脱衣所でクリームを塗る苦痛をゼロにし、濡れた肌に伸ばすだけで水分を
-- [冬のホリデー限定フレグランスおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-winter-warm-holiday-fragrance-parfum-perfume-2026): 吐く息が白くなる11〜12月、凛とした冷気の中でこそ真価を発揮する重厚で甘美な冬の名香を確認！体温でじんわりと温まり、コートを脱いだ瞬間にふわりと漂うバニラ・ウッディ・アンバー・ホ
+- [冬のホリデー限定フレグランスおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-winter-warm-holiday-fragrance-parfum-perfume-2026): ホリデー限定フレグランスは、香りの系統と持続時間、贈る相手との距離感で選ぶと失敗が減ります。バニラ・ウッディ・ホワイトムスクなど冬向きの香調別に、価格と口コミを比べました。
 - [まとめ髪スティックおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-anti-frizz-hair-stick-point-repair-2026): ウールコートやマフラーで静電気が発生し、頭頂部のアホ毛や前髪の割れが頻発する11〜12月！手を汚さず外出先でも数秒で浮き毛を整えるマスカラ型ブラシ＆固形バームを確認。プリュスオー（
 - [モアリップ級 医薬品リップクリームおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-winter-medicated-healing-lip-cream-cracked-lips-2026): 湿度が30%を下回る11〜12月、あくびや会話で口角が切れ、縦ジワから出血する深刻な唇トラブルを素早くすこやかに整える！アラントイン・ビタミンB6・ビタミンEを高濃度配合した第3類
 - [高保湿トナーパッドおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-hydrating-toner-pad-moisture-barrier-2026): 寒さで皮膚温が下がり化粧水が弾かれる11〜12月の朝、サッと貼るだけで角質柔軟と水分密閉を叶える大人気トナーパッドを確認！液だれせず髪も濡らさない朝5分の時短仕込みで、オフィス暖房

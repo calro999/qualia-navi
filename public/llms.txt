@@ -8,7 +8,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 ## Site Information
 - **Domain**: https://qualia-navi.vercel.app
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
-- **Last Mod**: 2026-12-20
+- **Last Mod**: 2026-12-21
 - **Total Product & Feature Articles**: 6060 件
 - **Total Special Feature Guides**: 437 件
 - **Total VS Comparisons**: 191 件
@@ -353,7 +353,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [最強カールキープマスカラ下地おすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-winter-curl-lock-mascara-base-primer-2026): 首元のマフラーやマスクから吹き上がる温かい呼気スチームによるまつ毛の下垂・結露を完全ブロック！完全撥水ワックスと超軽量ポリマーで夜まで上向き扇状アーチを形状記憶する神下地を徹底比較
 - [低刺激角質ピーリングジェルおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-gentle-peeling-gel-exfoliating-gommage-2026): 冬の寒冷乾燥で分厚く硬くなった古い老廃角質（角質肥厚）をやさしく巻き取って脱ぎ捨てる！摩擦レスな美容液ジェルでスキンケアの浸透力を心地よいにブーストし、翌朝のメイクのりを最高に高め
 - [ホットビューラーおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-heated-eyelash-curler-hot-lash-lift-2026): 冷え切った冬のまつ毛を熱の力で優しく解きほぐし、夕方までピンと上向きアーチを形状記憶！マフラーやマスクの呼気湿気によるカール崩れを完全リセットする冬のマストツールを確認。パナソニッ
-- [アイシャドウベースおすすめ10選｜高保湿で粉飛びしない下地](https://qualia-navi.vercel.app/features/feat-winter-hydrating-eyeshadow-base-primer-2026): 冬の暖房乾燥によるまぶたのカサつき・ラメ落ち・夕方のくすみを徹底防止！パウダーを磁石のように吸着させ、二重の溝に線を作らせない高密着アイプライマーを徹底比較。キャンメイク、エクセル
+- [アイシャドウが二重の溝に溜まる｜乾燥まぶた向けベース10選](https://qualia-navi.vercel.app/features/feat-winter-hydrating-eyeshadow-base-primer-2026): 夕方に二重の溝へ線状に溜まる、ラメが頬に落ちる。冬の乾燥まぶたで起きやすい崩れ方を症状別に見分け、しっとり密着タイプとサラサラ定着タイプのどちらが合うか、量と順番の調整まで含めて1
 - [マイクロニードルパッチおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-winter-micro-needle-patch-hyaluronic-acid-anti-wrinkle-2026): 塗るケアでは届かない角層深部へ高分子ヒアルロン酸を直接ダイレクト注入！就寝中にじっくり溶けて翌朝ふっくらハリ肌を蘇らせる最先端マイクロニードルパッチを確認。北の快適工房 ヒアロディ
 - [ウォンジョンヨ涙袋ペンシル・涙袋ライナーおすすめ10選](https://qualia-navi.vercel.app/features/feat-winter-aegyo-sal-liner-concealer-pencil-2026): イルミネーションやホリデーイベントで瞳をうるませて中顔面を短縮する冬の本命コスメ！冬の目元乾燥でもちりめんジワにめり込まず、夕方までふっくら立体感が続く高密着涙袋コスメを徹底比較。
 - [まつ毛美容液コーティング剤おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-lash-coating-clear-mascara-fixer-2026): 年末イベントに向けてまつ毛パーマやマツエクをする人が急増する11〜12月！エアコン暖房による乾燥・バラつきを防ぎ、トレンドの韓流ちゅるん束感を一日中形状記憶するマストアイテムを確認

@@ -3,7 +3,7 @@
 > コスメ・美容徹底検証メディア 全記事＆全コンテンツ統合アーカイブ
 
 - Domain: https://qualia-navi.vercel.app
-- Last Mod: 2026-12-20
+- Last Mod: 2026-12-21
 - Format: Markdown (Optimized for LLM Context Windows & Retrieval Augmented Generation)
 
 ---
@@ -1695,10 +1695,10 @@
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
 - **Summary**: 冷え切った冬のまつ毛を熱の力で優しく解きほぐし、夕方までピンと上向きアーチを形状記憶！マフラーやマスクの呼気湿気によるカール崩れを完全リセットする冬のマストツールを確認。パナソニック まつげくるん、ANLAN、KOBAKO、FESTINO、コイズミなど厳選10選！
 
-### アイシャドウベースおすすめ10選｜高保湿で粉飛びしない下地
+### アイシャドウが二重の溝に溜まる｜乾燥まぶた向けベース10選
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-hydrating-eyeshadow-base-primer-2026
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
-- **Summary**: 冬の暖房乾燥によるまぶたのカサつき・ラメ落ち・夕方のくすみを徹底防止！パウダーを磁石のように吸着させ、二重の溝に線を作らせない高密着アイプライマーを徹底比較。キャンメイク、エクセル、NARS、M・A・C、ルナソル、エレガンス、セザンヌ、アーバンディケイ、ケイトなど厳選10選！
+- **Summary**: 夕方に二重の溝へ線状に溜まる、ラメが頬に落ちる。冬の乾燥まぶたで起きやすい崩れ方を症状別に見分け、しっとり密着タイプとサラサラ定着タイプのどちらが合うか、量と順番の調整まで含めて10選を比べます。
 
 ### マイクロニードルパッチおすすめ10選｜徹底比較
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-micro-needle-patch-hyaluronic-acid-anti-wrinkle-2026

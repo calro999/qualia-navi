@@ -1399,8 +1399,8 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     "id": "feat-autumn-anti-aging-hand-serum-whitening-wrinkle-10",
     "slug": "autumn-anti-aging-hand-serum-whitening-wrinkle-10",
-    "title": "薬用美白＆高保湿ハンドセラムおすすめ10選｜徹底比較",
-    "subtitle": "クリームの前に仕込む手の美容液！ナイアシンアミド・ビタミンC誘導体・生プラセンタ配合で手肌のくすみ・骨っぽさ・乾燥シワを根本からふっくら若見えさせる名品完全比較",
+    "title": "ハンドクリームでも手の甲がくすむ｜薬用ハンドセラム10選",
+    "subtitle": "手の甲の血管浮きや関節の黒ずみ、塗ってもカサつく乾燥が気になるときの薬用ハンドセラム10選。ナイアシンアミド配合のミルキーセラムや2層式、ベタつきの少なさと香りで比べました。",
     "targetGender": "women",
     "authorId": "author-takahashi",
     "authorName": "高橋 凛",
@@ -10831,8 +10831,8 @@ export const INITIAL_BLOG_POSTS: BlogPost[] = [
   {
     "id": "feat-winter-holiday-fragrance-solid-perfume-2026",
     "slug": "winter-holiday-fragrance-solid-perfume-2026",
-    "title": "大人の冬フレグランスおすすめ10選｜失敗しない選び方",
-    "subtitle": "11〜12月の澄んだ冬空に寄り添う、大人の上質な温もりフレグランス決定版！メゾンマルジェラ、ジョーマローン、SHIRO、オゥパラディ、ディプティックなど、バニラ・ウッディ・ホワイトムスクの深みある名品香水＆高保湿練り香水10選を徹底レビュー。クリスマスギフトや自分へのご褒美にふさわしい至高の香りと纏い方の極意を解説。",
+    "title": "冬に香水がすぐ飛ぶ、夏の香りが浮く｜冬フレグランス10選",
+    "subtitle": "乾燥した肌で香りが1〜2時間で消える、夏のシトラスが冬服に浮く。バニラ・ウッディ・ホワイトムスクの冬向き香水と練り香水を、持続時間と価格、贈る相手との距離感で比べました。",
     "targetGender": "unisex",
     "coverImage": "https://shop.r10s.jp/kousuimonogatari/cabinet/52/mmg1052_1.jpg",
     "authorId": "author-tachibana",

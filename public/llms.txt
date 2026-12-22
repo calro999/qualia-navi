@@ -108,7 +108,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [高保湿クレンジングミルクおすすめ10選｜秋のバリアケア](https://qualia-navi.vercel.app/features/feat-autumn-hydrating-cleansing-milk-barrier-10): 夏と同じオイルで洗ってつっぱっていませんか？美容液成分80%以上・セラミド＆植物オイル高配合で摩擦レスにメイクオフし洗い上がりふっくらモチ肌を育む名品完全比較
 - [高密着スティックコンシーラーおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-autumn-creamy-stick-concealer-fine-lines-10): 外気乾燥と表情の動きでファンデが割れる秋の悩みを一撃解消！体温でとろけるオイルバーム処方でシミ・クマ・ほうれい線を夕方までしわ割れ知らずに鉄壁カバーする名品ガイド
 - [薬用高保湿かかとクリームおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-autumn-intensive-heel-care-urea-cream-10): 冷え込みでターンオーバーが停止し分厚く硬化した角質を尿素の力でふっくら柔軟化！エミューオイル・スクワラン・プロポリスがひび割れを防ぎ生まれたての素足を蘇らせる完全網羅
-- [薬用美白＆高保湿ハンドセラムおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-autumn-anti-aging-hand-serum-whitening-wrinkle-10): クリームの前に仕込む手の美容液！ナイアシンアミド・ビタミンC誘導体・生プラセンタ配合で手肌のくすみ・骨っぽさ・乾燥シワを根本からふっくら若見えさせる名品完全比較
+- [ハンドクリームでも手の甲がくすむ｜薬用ハンドセラム10選](https://qualia-navi.vercel.app/features/feat-autumn-anti-aging-hand-serum-whitening-wrinkle-10): 手の甲の血管浮きや関節の黒ずみ、塗ってもカサつく乾燥が気になるときの薬用ハンドセラム10選。ナイアシンアミド配合のミルキーセラムや2層式、ベタつきの少なさと香りで比べました。
 - [高濃度補修まつ毛美容液おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-autumn-eyelash-nourishing-serum-damage-repair-10): 紫外線ダメージと空気の乾燥で抜けやすくなった自まつ毛を集中ケア！幹細胞培養液・高濃度ペプチド・ケラチン配合でまつ毛パーマやマツエクを美しく保つ本格セラム完全ガイド
 - [高純度オーガニックホホバオイルおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-autumn-pure-jojoba-multi-organic-oil-dry-10): 人の皮脂に近いワックスエステルが全身のバリア機能を鉄壁ガード！ブースター・頭皮クレンジング・毛先オイル・お風呂上がりのボディケアまでこなす天然万能オイル完全網羅
 - [高保湿リップライナーおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-autumn-hydrating-lip-liner-plump-pencil-10): 気温低下で血色を失いぼやけたリップラインをなめらか補正！シアバター＆ヒアルロン酸配合で縦ジワにじみを防ぎ人中短縮ふっくらオーバーリップを叶える名品完全比較
@@ -435,7 +435,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [しっとり微粒子フェイスパウダーおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-winter-hydrating-face-powder-2026): 夏用パウダーで冬の顔面がひび割れていませんか？11〜12月の過酷な暖房乾燥でも絶対に粉浮きしない「しっとり微粒子フェイスパウダー」厳選10選を徹底比較！コスメデコルテ ルースパウダ
 - [オイルイン保湿メイクキープミストおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-winter-oil-in-mist-makeup-fixer-2026): 11〜12月の過酷な暖房乾燥と冷風に負けない！午後3時のファンデ砂漠化・粉ふき・ほうれい線めり込みを完全ブロックする「オイルイン保湿メイクキープミスト＆美容液ミスト」厳選10選を徹
 - [温感クレンジングバームおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-warm-cleansing-balm-pore-care-2026): 冬の寒さで冷え固まった頑固な角栓や黒ずみをじんわり溶かす！真冬の毛穴温活を叶える「温感ホットクレンジング＆高保湿クレンジングバーム」おすすめ人気10選を徹底比較。マナラ、DUO、ア
-- [大人の冬フレグランスおすすめ10選｜失敗しない選び方](https://qualia-navi.vercel.app/features/feat-winter-holiday-fragrance-solid-perfume-2026): 11〜12月の澄んだ冬空に寄り添う、大人の上質な温もりフレグランス決定版！メゾンマルジェラ、ジョーマローン、SHIRO、オゥパラディ、ディプティックなど、バニラ・ウッディ・ホワイト
+- [冬に香水がすぐ飛ぶ、夏の香りが浮く｜冬フレグランス10選](https://qualia-navi.vercel.app/features/feat-winter-holiday-fragrance-solid-perfume-2026): 乾燥した肌で香りが1〜2時間で消える、夏のシトラスが冬服に浮く。バニラ・ウッディ・ホワイトムスクの冬向き香水と練り香水を、持続時間と価格、贈る相手との距離感で比べました。
 - [憧れデパコスおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/blog-winter-beauty-advent-calendar-2026): 1年頑張った自分への最高のご褒美！11月から即完売が相次ぐ憧れデパコスのコスメアドベントカレンダー2026を徹底比較。定価換算で2〜3倍お得な名品美容液・リップ・香水の中身ネタバレ
 - [濡れツヤラメアイシャドウおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/blog-winter-glitter-eyeshadow-highlighter-2026): 冬の澄んだ空気と街のイルミネーション、暖色系ディナーに映える「大人の濡れツヤ生肌ハイライト」と「多色偏光ラメアイシャドウ」をプロが徹底厳選！粉飛びせず夜まで発光し続ける名品10選と
 - [薬用高保湿入浴剤おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/blog-winter-bath-body-care-spa-2026): 11〜12月の本格的な寒さと粉吹き乾燥をアプローチ！冷え切った身体を深部から温めて極上の睡眠へと誘う「中性重炭酸入浴剤」や、ガサつくひじ・かかとをシルク肌に磨き上げる「高保湿スクラ

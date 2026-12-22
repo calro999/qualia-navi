@@ -172,6 +172,8 @@ export function extractCount(rawTitle, subtitle) {
 }
 
 const TITLE_OVERRIDES = {
+  'autumn-anti-aging-hand-serum-whitening-wrinkle-10': 'ハンドクリームでも手の甲がくすむ｜薬用ハンドセラム10選',
+  'winter-holiday-fragrance-solid-perfume-2026': '冬に香水がすぐ飛ぶ、夏の香りが浮く｜冬フレグランス10選',
   'winter-amino-acid-shampoo-scalp-itch-2026': 'アミノ酸シャンプーで頭皮がかゆいとき｜洗い方の見直し',
   'winter-holiday-coffret-makeup-collection-2026': 'ホリデーコフレ ランキング2026｜年代別の人気と中身',
   'winter-heat-brush-straightener-hair-iron-2026': 'ヒートブラシの選び方｜おすすめ10選を髪の長さで比較',
@@ -219,6 +221,10 @@ const TITLE_OVERRIDES = {
 
 
 const DESC_OVERRIDES = {
+  'art-autumn25-2026-nck-4-10000175': 'リンクルアイピー薬用美白ゲルクリームは300g×2本と100g×1本のセット表示。レビュー★4.75・45件の評価、グリチルリチン酸ジカリウムとビタミンC誘導体の処方、6,980円という価格の読み方を整理しました。',
+  'art-eyebrow-pencil-sharpener-naginata-blade-10sen-2026': '硬芯の眉ペンシルをなぎなた型に削りたいのに、カッターでは芯が折れる。ガイド式シャープナーの軸径対応と削りカス収納、シュウ ウエムラのカートリッジ式との違いを10選で比べました。',
+  'autumn-anti-aging-hand-serum-whitening-wrinkle-10': '手の甲の血管浮きや関節の黒ずみ、塗ってもカサつく乾燥が気になるときの薬用ハンドセラム10選。ナイアシンアミド配合のミルキーセラムや2層式、ベタつきの少なさと香りで比べました。',
+  'winter-holiday-fragrance-solid-perfume-2026': '乾燥した肌で香りが1〜2時間で消える、夏のシトラスが冬服に浮く。バニラ・ウッディ・ホワイトムスクの冬向き香水と練り香水を、持続時間と価格、贈る相手との距離感で比べました。',
   'winter-yaman-ipl-review-conditions-2026': 'ヤーマンの脱毛器の口コミが割れる理由を、使う部位・冷却の有無・続けた回数で整理しました。対応部位や照射回数の上限、カートリッジ交換など、買う前に公式仕様で確かめる4点もまとめています。',
   'winter-warm-fragrance-heavy-feeling-2026': '暖かい香りの香水が重く感じる原因を、つける場所・量・暖房の室内での広がり方で整理しました。下半身につける方法や濃度の使い分けなど、軽くまとう工夫をまとめています。',
   'winter-niacinamide-retinol-same-night-2026': 'ナイアシンアミドとレチノールを同じ夜に重ねていいか、濃度表示と肌の調子で判断する方法を整理しました。朝と夜で分ける組み立て方や、ピリつきが出たときの頻度の落とし方も解説します。',

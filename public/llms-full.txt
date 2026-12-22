@@ -3,7 +3,7 @@
 > コスメ・美容徹底検証メディア 全記事＆全コンテンツ統合アーカイブ
 
 - Domain: https://qualia-navi.vercel.app
-- Last Mod: 2026-12-21
+- Last Mod: 2026-12-22
 - Format: Markdown (Optimized for LLM Context Windows & Retrieval Augmented Generation)
 
 ---
@@ -815,10 +815,10 @@
 - **Author**: 蓮見 拓真 (Qualia Navi 統括編集長 / メンズ＆ユニセックス美容担当)
 - **Summary**: 秋風が心地よい季節にまといたい！金木犀・アールグレイ紅茶・ほろ苦コーヒー・深みウッドの上質な香り完全ガイド
 
-### 夏の紫外線ダメージを集中リセットするおすすめ10選｜徹底比較
+### シートマスクを貼っても翌朝カサつく…冬の乾燥で見直す頻度と
 - **URL**: https://qualia-navi.vercel.app/features/feat-autumn-sheet-mask-dryness-rescue-10
 - **Author**: 高梨 葵 (Qualia Navi スキンケアスペシャリスト / 元化粧品開発)
-- **Summary**: 季節の変わり目のカサつき・毛穴・ハリ不足を救う！素早くうるおいチャージできる厳選シートマスク徹底比較
+- **Summary**: シートマスクを使ってもカサつきが戻る冬は、枚数より頻度と貼る時間、剥がした後の乳液・クリームの重ね方で差が出ます。大容量タイプと個包装タイプの使い分け、暖房や帰省で乾く日に休む判断まで、10選とあわせて整理しました。
 
 ### 秋の最新アイシャドウパレットおすすめ10選｜徹底比較
 - **URL**: https://qualia-navi.vercel.app/features/feat-autumn-best-eyeshadow-palette-10

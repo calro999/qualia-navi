@@ -8,7 +8,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 ## Site Information
 - **Domain**: https://qualia-navi.vercel.app
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
-- **Last Mod**: 2026-12-21
+- **Last Mod**: 2026-12-22
 - **Total Product & Feature Articles**: 6060 件
 - **Total Special Feature Guides**: 437 件
 - **Total VS Comparisons**: 191 件
@@ -177,7 +177,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [秋の濃厚リップマスクおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-autumn-lip-sleeping-mask-scrub-peeling-10): 秋風によるガサガサ唇・口紅が乗らない悩みを解消！就寝中の濃密ラップ保湿と角質オフでふっくら血色唇へ
 - [立体ツヤと小顔を叶える秋のハイライトおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-autumn-highlight-shading-dry-skin-10): 肌寒い秋の乾燥や顔の平坦感・くすみ悩みを吹き飛ばす！濡れツヤ生バームから自然な影色パウダーまで徹底解説
 - [金木犀や温もりウッディ香る秋の最新フおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-autumn-fragrance-chilly-season-10): 秋風が心地よい季節にまといたい！金木犀・アールグレイ紅茶・ほろ苦コーヒー・深みウッドの上質な香り完全ガイド
-- [夏の紫外線ダメージを集中リセットするおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-autumn-sheet-mask-dryness-rescue-10): 季節の変わり目のカサつき・毛穴・ハリ不足を救う！素早くうるおいチャージできる厳選シートマスク徹底比較
+- [シートマスクを貼っても翌朝カサつく…冬の乾燥で見直す頻度と](https://qualia-navi.vercel.app/features/feat-autumn-sheet-mask-dryness-rescue-10): シートマスクを使ってもカサつきが戻る冬は、枚数より頻度と貼る時間、剥がした後の乳液・クリームの重ね方で差が出ます。大容量タイプと個包装タイプの使い分け、暖房や帰省で乾く日に休む判断
 - [秋の最新アイシャドウパレットおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-autumn-best-eyeshadow-palette-10): 秋のシックな装いに溶け込み、琥珀ブラウンやテラコッタの温もりと濡れツヤラメを宿す秋の最新アイシャドウ10選！
 - [秋の最新ベースメイクおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-autumn-best-moist-basemake-foundation-10): 夏のダメージと秋の急激な乾燥・寒暖差を乗り越え、素肌が発光するような生ツヤを一日中キープする高保湿ベースメイク10選！
 - [秋の最新カラーマスカラ・極細アイライナーおすすめ10選｜徹底](https://qualia-navi.vercel.app/features/feat-autumn-best-nuance-eye-accent-mascara-10): 黒や濃い茶色から脱却！モーブ・バーガンディ・オリーブなどの秋色ニュアンスで目力を保ちつつ垢抜けるカラーアイメイク10選！

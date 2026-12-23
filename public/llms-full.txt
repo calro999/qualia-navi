@@ -3,7 +3,7 @@
 > コスメ・美容徹底検証メディア 全記事＆全コンテンツ統合アーカイブ
 
 - Domain: https://qualia-navi.vercel.app
-- Last Mod: 2026-12-22
+- Last Mod: 2026-12-23
 - Format: Markdown (Optimized for LLM Context Windows & Retrieval Augmented Generation)
 
 ---
@@ -1520,10 +1520,10 @@
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
 - **Summary**: 暖房乾燥やマフラー摩擦で傷んだパサつき髪を芯から救済！ケラスターゼ、オージュア、コタ、資生堂サブリミック、TOKIOインカラミなど、一年頑張った自分へのご褒美・冬ギフトにふさわしいサロン専売ヘアケア10選を確認！
 
-### 高保湿メイクキープミストおすすめ10選｜暖房乾燥でもヨレない
+### 夜の予定まで粉吹きが心配｜キープミスト10選
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-hydrating-makeup-setting-spray-fix-mist-2026
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
-- **Summary**: エアコン暖房の砂漠乾燥でも一日中つや玉キープ！コーセー限定モイスト、コスメデコルテ、M・A・C、シュウウエムラ、クラランスなど、マフラーへの色移りや夕方の粉ふきを完全ガードする高保湿セッティングミスト10選を徹底比較！
+- **Summary**: クリスマスや年末の予定で朝のメイクを夜まで保ちたい日は、粉吹き・ヨレ・マフラーへの色移りなど崩れ方で、ミストのタイプと吹きかける順番が変わります。2層式の振り方、顔との距離、触らず乾かす時間、化粧直しの手順まで、10選とあわせて整理しました。
 
 ### 限定アイシャドウパレットおすすめ10選｜価格と口コミを比較
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-holiday-eyeshadow-palette-jewel-glitter-2026

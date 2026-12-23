@@ -189,7 +189,7 @@ const TITLE_OVERRIDES = {
   'autumn-hydrating-cleansing-milk-barrier-10': '高保湿クレンジングミルクおすすめ10選｜秋のバリアケア',
   'winter-hydrating-cleansing-milk-cream-dry-skin-2026': 'クリームクレンジングおすすめ10選｜摩擦レスで落とす冬ケア',
   'autumn-moist-makeup-setting-spray-dry-skin-10': 'メイクキープミストおすすめ10選｜高保湿で乾燥崩れを防ぐ',
-  'winter-hydrating-makeup-setting-spray-fix-mist-2026': '高保湿メイクキープミストおすすめ10選｜暖房乾燥でもヨレない',
+  'winter-hydrating-makeup-setting-spray-fix-mist-2026': '夜の予定まで粉吹きが心配｜キープミスト10選',
   'autumn-body-milk-butter-flaky-skin-10': '高保湿ボディミルク＆濃厚バターおすすめ10選｜粉吹き乾燥対策',
   'winter-deep-moisture-body-milk-ceramide-lotion-2026': '高保湿ボディミルクおすすめ10選｜セラミド配合ローション比較',
   'winter-body-cream-butter-heel-repair-balm-2026': 'ボディバターおすすめ10選｜かかとの粉吹き・ひび割れケア',

@@ -3,7 +3,7 @@
 > コスメ・美容徹底検証メディア 全記事＆全コンテンツ統合アーカイブ
 
 - Domain: https://qualia-navi.vercel.app
-- Last Mod: 2026-12-23
+- Last Mod: 2026-12-25
 - Format: Markdown (Optimized for LLM Context Windows & Retrieval Augmented Generation)
 
 ---
@@ -245,10 +245,10 @@
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
 - **Summary**: ふるさと納税の返礼品として手に入る話題の美容アイテムを厳選。控除上限内なら実質負担2,000円の仕組みと、2026年12月31日までの寄付締切に向けた注目モデルをまとめました。
 
-### ポスポス（FACE POiNTER 7th）は実質2,000円？｜価格比較
+### ふるさと納税の枠が余ってる…ポスポスは12月31日までに間に合う？
 - **URL**: https://qualia-navi.vercel.app/features/feat-face-pointer-7th-furusato-2026
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
-- **Summary**: ふるさと納税で美顔器を手に入れる方法を解説。通常26,800円の充電不要の美顔器「The FACE POiNTER 7th（ポスポス）」は東京都大田区へのふるさと納税93,000円の返礼品。表情筋のコリ・ほうれい線ケアの使い方、口コミ集計、実質2,000円の条件までまとめました。
+- **Summary**: ふるさと納税の枠が余ったまま年末を迎えた人へ。通常26,800円のポスポス（FACE POiNTER 7th）は大田区への寄付93,000円の返礼品で、控除上限内なら実質2,000円。12月31日締切前に条件と在庫の確認先を整理しました。
 
 ### ふるさと納税で美容品おすすめ20選｜美顔器・コスメ返礼品
 - **URL**: https://qualia-navi.vercel.app/features/feat-furusato-tax-beauty-20

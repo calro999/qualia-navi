@@ -182,7 +182,7 @@ const TITLE_OVERRIDES = {
   '2026-11-cleansing': 'クレンジング・洗顔ランキング｜キールズ乾燥・毛穴の選び方',
   'feat-furusato-tax-beauty': 'ふるさと納税の美容返礼品ガイド｜美顔器・コスメの選び方',
   'feat-furusato-tax-beauty-20': 'ふるさと納税で美容品おすすめ20選｜美顔器・コスメ返礼品',
-  'feat-face-pointer-7th-furusato-2026': 'ポスポス（FACE POiNTER 7th）は実質2,000円？｜価格比較',
+  'feat-face-pointer-7th-furusato-2026': 'ふるさと納税の枠が余ってる…ポスポスは12月31日までに間に合う？',
   '2026-11-monthly-cosme-grand-hub': 'コスメ人気ランキング総合ハブ｜全24ジャンル【2026年11月】',
   'autumn-cosmetics-guide-45-series-hub': '秋コスメ特集87選｜乾燥・寒暖差の悩み別ガイド【2026】',
   'winter-beauty-advent-calendar-holiday-2026': 'アドベントカレンダーおすすめ10選｜デパコス豪華コフレ比較',

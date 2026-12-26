@@ -3,7 +3,7 @@
 > コスメ・美容徹底検証メディア 全記事＆全コンテンツ統合アーカイブ
 
 - Domain: https://qualia-navi.vercel.app
-- Last Mod: 2026-12-25
+- Last Mod: 2026-12-26
 - Format: Markdown (Optimized for LLM Context Windows & Retrieval Augmented Generation)
 
 ---
@@ -1930,10 +1930,10 @@
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
 - **Summary**: 紫外線照射量が年間最低となる11〜12月は、レチノール（ビタミンA）を始める絶好の黄金シーズン！皮剥け・A反応を抑えたマイクロカプセル処方から植物性バクチオールまで。キールズ（DS RTN）、イニスフリー（レチノールシカ）、トゥヴェール（グラナクティブレチノイド）、エリクシール（純粋レチノール）、ラロッシュポゼ、COSRXなど、毛穴レスな陶器肌へ導く神セラム10選！
 
-### 高保湿ハンドクリームおすすめ10選｜あかぎれ・ささくれ対策
+### 大掃除で指先が割れて痛い｜ハンドクリーム10選
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-hand-cream-nail-oil-repair-2026
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
-- **Summary**: 11〜12月は水仕事の冷水・空気の急激な乾燥・アルコール消毒で手の小ジワ・血管浮き・あかぎれ・ささくれが一年で最も深刻化！ロクシタン（シア20%）、Aesop（アロマバーム）、uka（オーガニックネイルオイル）、アトリックス（夜用美容液カプセル）、ユースキン、SHIROなど、手肌年齢を10歳若返らせる神アイテム10選を徹底比較！
+- **Summary**: 年末の大掃除やおせち準備の水仕事で指先が割れ、洗剤がしみる方へ。作業前は手袋と撥水タイプ、作業後は洗ってすぐ保湿、寝る前はワセリン系で保護する分け方と、尿素がしみる場合の切り替え、皮膚科を受診する目安をハンドクリーム10選とあわせて整理しました。
 
 ### 高濃度重炭酸入浴剤おすすめ10選｜価格と口コミを比較
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-bath-salt-bicarbonate-warming-care-2026

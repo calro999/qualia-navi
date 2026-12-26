@@ -8,7 +8,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 ## Site Information
 - **Domain**: https://qualia-navi.vercel.app
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
-- **Last Mod**: 2026-12-25
+- **Last Mod**: 2026-12-26
 - **Total Product & Feature Articles**: 6060 件
 - **Total Special Feature Guides**: 437 件
 - **Total VS Comparisons**: 191 件
@@ -400,7 +400,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [美容液リキッドファンデーションおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-winter-hydrating-serum-foundation-glow-2026): 外気とオフィスの湿度が20%台に落ち込む11〜12月、ファンデ割れ・粉ふき・毛穴落ちを根本から解決！美容液成分70〜93%配合でメイク中も1日中パック効果が持続。資生堂（エッセンス
 - [濃厚プレミアムヘアマスクおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-intensive-hair-mask-repair-pack-2026): 木枯らしの乾燥とマフラーの静電気で毛先が広がりパサつく11〜12月！傷んだ毛髪の深層コルテックスまで美容液成分を送り込み、キューティクルを濃密密閉。フィーノ（プレミアムタッチ）、T
 - [高濃度レチノール美容液おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-retinol-bakuchiol-night-serum-2026): 紫外線照射量が年間最低となる11〜12月は、レチノール（ビタミンA）を始める絶好の黄金シーズン！皮剥け・A反応を抑えたマイクロカプセル処方から植物性バクチオールまで。キールズ（DS
-- [高保湿ハンドクリームおすすめ10選｜あかぎれ・ささくれ対策](https://qualia-navi.vercel.app/features/feat-winter-hand-cream-nail-oil-repair-2026): 11〜12月は水仕事の冷水・空気の急激な乾燥・アルコール消毒で手の小ジワ・血管浮き・あかぎれ・ささくれが一年で最も深刻化！ロクシタン（シア20%）、Aesop（アロマバーム）、uk
+- [大掃除で指先が割れて痛い｜ハンドクリーム10選](https://qualia-navi.vercel.app/features/feat-winter-hand-cream-nail-oil-repair-2026): 年末の大掃除やおせち準備の水仕事で指先が割れ、洗剤がしみる方へ。作業前は手袋と撥水タイプ、作業後は洗ってすぐ保湿、寝る前はワセリン系で保護する分け方と、尿素がしみる場合の切り替え、
 - [高濃度重炭酸入浴剤おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-bath-salt-bicarbonate-warming-care-2026): 外気温が一桁台まで下がる11〜12月、頑固な冷え性・肩こり・むくみ・入浴後の粉ふき乾燥肌を根本から癒やす！BARTH（中性重炭酸）、クナイプ（ホップ＆バレリアン天然岩塩）、アユーラ
 - [濃密高保湿リップマスクおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-hydrating-lip-mask-balm-night-care-2026): 「唇の皮がむけて血がにじむ…縦ジワで口紅が綺麗に乗らない！」皮脂腺のない繊細な唇を真冬の過酷な乾燥から守り抜く。LANEIGE（リップスリーピングマスク）、タカミリップ（唇用美容液
 - [高級ヘアブラシおすすめ10選｜失敗しない選び方](https://qualia-navi.vercel.app/features/feat-winter-scalp-hair-brush-paddle-massage-2026): 乾燥と冷気の厳しい11〜12月は髪の静電気・広がり・頭皮の血行不良が深刻化！ReFa（ハートブラシ＆イオンケア）、AVEDA（名入れパドルブラシ）、uka（ケンザン）、メイソンピア

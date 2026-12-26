@@ -203,7 +203,7 @@ const TITLE_OVERRIDES = {
   'winter-deep-moist-hair-oil-anti-static-2026': '高保湿ヘアオイルおすすめ10選｜枝毛・パサつき集中補修',
   'winter-stick-serum-moisturizing-balm-2026': '高保湿スティック美容液おすすめ10選｜メイクの上から塗れる',
   'winter-hydrating-moisture-stick-rescue-balm-2026': 'マルチバームスティックおすすめ10選｜外出先の乾燥レスキュー',
-  'winter-hand-cream-nail-oil-repair-2026': '高保湿ハンドクリームおすすめ10選｜あかぎれ・ささくれ対策',
+  'winter-hand-cream-nail-oil-repair-2026': '大掃除で指先が割れて痛い｜ハンドクリーム10選',
   'winter-handcream-nail-care-2026': '高保湿ハンドクリームおすすめ10選｜デパコスギフトにも',
   'winter-ultrasonic-treatment-hair-iron-repair-2026': '超音波アイロンおすすめ10選｜トリートメント浸透力を高める',
   'winter-ultrasonic-hair-treatment-iron-care-2026': '超音波浸透美髪器おすすめ10選｜冬の集中ヘアパック格上げ',

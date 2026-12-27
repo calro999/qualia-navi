@@ -3,7 +3,7 @@
 > コスメ・美容徹底検証メディア 全記事＆全コンテンツ統合アーカイブ
 
 - Domain: https://qualia-navi.vercel.app
-- Last Mod: 2026-12-26
+- Last Mod: 2026-12-27
 - Format: Markdown (Optimized for LLM Context Windows & Retrieval Augmented Generation)
 
 ---
@@ -415,10 +415,10 @@
 - **Author**: 高橋 凛 (Qualia Navi スキンケア研究コレクター / 乾燥肌・バリア機能担当)
 - **Summary**: 気温低下で収縮した毛細血管をボーア効果で一気に拡張！濃密マイクロ炭酸泡とクレイが毛穴奥の酸化皮脂を溶かし出し内側からポッと上気した水光透明肌を呼び覚ます名品完全比較
 
-### 落ちない眉ティントおすすめ10選｜価格と口コミを比較
+### 温泉と初詣で眉が消えるのが怖い｜眉ティント10選
 - **URL**: https://qualia-navi.vercel.app/features/feat-autumn-eyebrow-tint-coat-smudge-proof-10
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長 / デパコス・スキンケア統括)
-- **Summary**: インナードライ皮脂と前髪・ニット着脱の摩擦で消える眉尻を最大7日間鉄壁ロック！セルフタンニング角質染色＆4Dフォーク筆で本物の毛並みを再現し朝のメイクを30秒に短縮する決定版ガイド
+- **Summary**: 年末年始の帰省・温泉・初詣・家族写真で眉尻が消えるのが心配な方へ。12月27日の試し塗りから本番前夜の仕込み、温泉とクレンジングで薄くなりにくい過ごし方、濃くなりすぎたときの直し方まで、眉ティント10選とあわせて日程別に整理しました。初めて使う色の試し方と放置時間の確認も含めます。
 
 ### 高保湿クレイおすすめ10選｜価格と口コミを比較
 - **URL**: https://qualia-navi.vercel.app/features/feat-autumn-clay-cream-shampoo-dry-scalp-10

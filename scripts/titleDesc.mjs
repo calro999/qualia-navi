@@ -172,6 +172,7 @@ export function extractCount(rawTitle, subtitle) {
 }
 
 const TITLE_OVERRIDES = {
+  'autumn-eyebrow-tint-coat-smudge-proof-10': '温泉と初詣で眉が消えるのが怖い｜眉ティント10選',
   'autumn-anti-aging-hand-serum-whitening-wrinkle-10': 'ハンドクリームでも手の甲がくすむ｜薬用ハンドセラム10選',
   'winter-holiday-fragrance-solid-perfume-2026': '冬に香水がすぐ飛ぶ、夏の香りが浮く｜冬フレグランス10選',
   'winter-amino-acid-shampoo-scalp-itch-2026': 'アミノ酸シャンプーで頭皮がかゆいとき｜洗い方の見直し',

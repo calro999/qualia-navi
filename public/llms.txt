@@ -10,12 +10,13 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
 - **Last Mod**: 2026-12-29
 - **Total Product & Feature Articles**: 6060 件
-- **Total Special Feature Guides**: 437 件
+- **Total Special Feature Guides**: 438 件
 - **Total VS Comparisons**: 191 件
 
 ## Main Content Direct Links
 
-### 1. Special Feature Blogs (特集・10選ガイド 全437件)
+### 1. Special Feature Blogs (特集・10選ガイド 全438件)
+- [デスクで白湯を飲みたいのに、給湯室まで行くのが面倒で冷たい水になる](https://qualia-navi.vercel.app/features/feat-winter-desk-hot-water-electric-bottle-kettle-2026): 仕事中に白湯や温かいお茶を飲みたいのに、給湯室まで行くのが面倒で冷たい水で済ませてしまう人へ。デスクに置けるボトル型から温度調節付き、折りたたみ、車載まで沸かせる水筒5種を電源・容
 - [美顔器を買っても続かない、置きっぱなしになるのが怖いとき](https://qualia-navi.vercel.app/features/feat-winter-led-mask-continue-worry-2026): 美顔器が続かない理由は意志の弱さではなく、1回の手間と時間の置き場所です。買う前に公式仕様で確かめる時間・頻度・使えない条件と、通常価格を1回あたりに直す見方を整理しました。
 - [20代女性へのホリデーギフト、何を選べば外さないか迷うとき](https://qualia-navi.vercel.app/features/feat-holiday-gift-20s-women-2026): 20代の彼女や友達へのホリデーギフトは、予算と色選びで失敗が決まります。友達は3,000円前後、彼女は5,000円前後を目安に、色の好みが分からない場合に安全なリップケアやハンドケ
 - [30代女性へのホリデーギフト、予算と関係性で迷うとき](https://qualia-navi.vercel.app/features/feat-holiday-gift-30s-women-2026): 30代女性へのホリデーギフトは、相手の生活リズムが見えていないと失敗しやすくなります。友達・彼女・妻・同僚の関係性別に予算目安を分け、忙しい日常でも使い切れるハンドケアやリップオイ

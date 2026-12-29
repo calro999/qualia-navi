@@ -172,6 +172,7 @@ export function extractCount(rawTitle, subtitle) {
 }
 
 const TITLE_OVERRIDES = {
+  'winter-refresh-dry-shampoo-scalp-powder-mist-2026': '帰省先で髪が洗えない朝｜ドライシャンプー10選',
   'autumn-eyebrow-tint-coat-smudge-proof-10': '温泉と初詣で眉が消えるのが怖い｜眉ティント10選',
   'autumn-anti-aging-hand-serum-whitening-wrinkle-10': 'ハンドクリームでも手の甲がくすむ｜薬用ハンドセラム10選',
   'winter-holiday-fragrance-solid-perfume-2026': '冬に香水がすぐ飛ぶ、夏の香りが浮く｜冬フレグランス10選',
@@ -222,6 +223,7 @@ const TITLE_OVERRIDES = {
 
 
 const DESC_OVERRIDES = {
+  'winter-refresh-dry-shampoo-scalp-powder-mist-2026': '年末年始の帰省・実家泊で髪を洗えない朝、前髪のベタつきと頭皮のにおいが気になる方へ。乾いた髪に使う順番、白く残りにくい量と距離、スプレー・パウダー・シートの場面別選び方、連日使わないための洗い流し方までドライシャンプー10選とあわせて整理しました。',
   'art-autumn25-2026-nck-4-10000175': 'リンクルアイピー薬用美白ゲルクリームは300g×2本と100g×1本のセット表示。レビュー★4.75・45件の評価、グリチルリチン酸ジカリウムとビタミンC誘導体の処方、6,980円という価格の読み方を整理しました。',
   'art-eyebrow-pencil-sharpener-naginata-blade-10sen-2026': '硬芯の眉ペンシルをなぎなた型に削りたいのに、カッターでは芯が折れる。ガイド式シャープナーの軸径対応と削りカス収納、シュウ ウエムラのカートリッジ式との違いを10選で比べました。',
   'autumn-anti-aging-hand-serum-whitening-wrinkle-10': '手の甲の血管浮きや関節の黒ずみ、塗ってもカサつく乾燥が気になるときの薬用ハンドセラム10選。ナイアシンアミド配合のミルキーセラムや2層式、ベタつきの少なさと香りで比べました。',

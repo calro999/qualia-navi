@@ -3,7 +3,7 @@
 > コスメ・美容徹底検証メディア 全記事＆全コンテンツ統合アーカイブ
 
 - Domain: https://qualia-navi.vercel.app
-- Last Mod: 2026-12-27
+- Last Mod: 2026-12-29
 - Format: Markdown (Optimized for LLM Context Windows & Retrieval Augmented Generation)
 
 ---
@@ -960,10 +960,10 @@
 - **Author**: 松本 結衣 (Qualia Navi ベースメイクコレクター)
 - **Summary**: 11〜12月の寒冷による青グマや暖房乾燥による目元の小じわ割れ・赤みを、美容液成分と高密着薄膜で夕方まで自然に消し去るコンシーラーパレット10選！
 
-### 高機能ドライシャンプーおすすめ10選｜価格と口コミを比較
+### 帰省先で髪が洗えない朝｜ドライシャンプー10選
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-refresh-dry-shampoo-scalp-powder-mist-2026
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
-- **Summary**: 11〜12月の厚着やマフラー・強暖房による頭皮ムレや夕方のペタンコ前髪を一瞬でリセットし、水なしで清潔感とうるおいを両立する高機能ドライシャンプー10選！
+- **Summary**: 年末年始の帰省・実家泊で髪を洗えない朝、前髪のベタつきと頭皮のにおいが気になる方へ。乾いた髪に使う順番、白く残りにくい量と距離、スプレー・パウダー・シートの場面別選び方、連日使わないための洗い流し方までドライシャンプー10選とあわせて整理しました。
 
 ### マスカラリムーバーおすすめ10選｜価格と口コミを比較
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-gentle-mascara-remover-point-makeup-cleanse-2026

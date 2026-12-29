@@ -109,7 +109,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [高保湿クレンジングミルクおすすめ10選｜秋のバリアケア](https://qualia-navi.vercel.app/features/feat-autumn-hydrating-cleansing-milk-barrier-10): 夏と同じオイルで洗ってつっぱっていませんか？美容液成分80%以上・セラミド＆植物オイル高配合で摩擦レスにメイクオフし洗い上がりふっくらモチ肌を育む名品完全比較
 - [高密着スティックコンシーラーおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-autumn-creamy-stick-concealer-fine-lines-10): 外気乾燥と表情の動きでファンデが割れる秋の悩みを一撃解消！体温でとろけるオイルバーム処方でシミ・クマ・ほうれい線を夕方までしわ割れ知らずに鉄壁カバーする名品ガイド
 - [薬用高保湿かかとクリームおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-autumn-intensive-heel-care-urea-cream-10): 冷え込みでターンオーバーが停止し分厚く硬化した角質を尿素の力でふっくら柔軟化！エミューオイル・スクワラン・プロポリスがひび割れを防ぎ生まれたての素足を蘇らせる完全網羅
-- [ハンドクリームでも手の甲がくすむ｜薬用ハンドセラム10選](https://qualia-navi.vercel.app/features/feat-autumn-anti-aging-hand-serum-whitening-wrinkle-10): 手の甲の血管浮きや関節の黒ずみ、塗ってもカサつく乾燥が気になるときの薬用ハンドセラム10選。ナイアシンアミド配合のミルキーセラムや2層式、ベタつきの少なさと香りで比べました。
+- [冬の水仕事で手の甲がくすむ｜薬用ハンドセラム10選](https://qualia-navi.vercel.app/features/feat-autumn-anti-aging-hand-serum-whitening-wrinkle-10): 冬の手洗いと水仕事で手の甲がくすみ、クリームを塗ってもカサつく人へ。薬用ハンドセラム10選を価格例・成分表示・ベタつきの少なさと香りで比べました。
 - [高濃度補修まつ毛美容液おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-autumn-eyelash-nourishing-serum-damage-repair-10): 紫外線ダメージと空気の乾燥で抜けやすくなった自まつ毛を集中ケア！幹細胞培養液・高濃度ペプチド・ケラチン配合でまつ毛パーマやマツエクを美しく保つ本格セラム完全ガイド
 - [高純度オーガニックホホバオイルおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-autumn-pure-jojoba-multi-organic-oil-dry-10): 人の皮脂に近いワックスエステルが全身のバリア機能を鉄壁ガード！ブースター・頭皮クレンジング・毛先オイル・お風呂上がりのボディケアまでこなす天然万能オイル完全網羅
 - [高保湿リップライナーおすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-autumn-hydrating-lip-liner-plump-pencil-10): 気温低下で血色を失いぼやけたリップラインをなめらか補正！シアバター＆ヒアルロン酸配合で縦ジワにじみを防ぎ人中短縮ふっくらオーバーリップを叶える名品完全比較
@@ -338,7 +338,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [高保湿・薬用集中美白美容液おすすめ10選｜価格と口コミを比較](https://qualia-navi.vercel.app/features/feat-winter-intensive-whitening-brightening-serum-2026): 紫外線量が年間最小になる11〜12月は夏の蓄積メラニンとシミ・くすみを一掃する美白のゴールデンタイム！乾燥で角層バリアを壊さず、4MSK・コウジ酸・ルシノール・ピュアビタミンC・ト
 - [高機能美髪ヘアコームおすすめ10選｜失敗しない選び方](https://qualia-navi.vercel.app/features/feat-winter-anti-static-hair-comb-love-chrome-2026): 11〜12月の木枯らしやエアコン暖房、ウールニット・マフラーによるバチバチ静電気と摩擦ダメージをアプローチ！特殊加工で静電気を吸着拡散し、キューティクルを引き締めてサロン帰りの濡れ
 - [ボディケアおすすめ10選｜失敗しない選び方](https://qualia-navi.vercel.app/features/feat-winter-holiday-bodycare-bath-gift-set-2026): パーソナルカラーを問わず誰もが喜ぶ冬の鉄板ギフト＆自分への至福のご褒美！冷え切った身体と乾燥した粉吹き肌を温め潤すSABON、ロクシタン、ジョーマローン、LUSH、ローラメルシエ、
-- [ホリデーコフレ ランキング2026｜年代別の人気と中身](https://qualia-navi.vercel.app/features/feat-winter-holiday-coffret-makeup-collection-2026): 11〜12月の街が輝くホリデーシーズン！コスメデコルテ、ジルスチュアート、エレガンス、ルナソル、Dior、SUQQU、アディクション、RMK、YSL、MACなど即完売する憧れブラン
+- [ホリデーコフレ、クリスマス後にまだ買える？在庫確認の順序](https://qualia-navi.vercel.app/features/feat-winter-holiday-coffret-makeup-collection-2026): 欲しかったホリデーコフレがクリスマス後にまだ買えるのか、定価より高い転売価格で買うべきか迷う人へ。公式と正規取扱での在庫確認の順序と、福袋や年明けセールへ切り替える判断、中身と価格
 - [高保湿ルースパウダーおすすめ10選｜粉吹きしない透明美肌](https://qualia-navi.vercel.app/features/feat-winter-hydrating-moist-loose-face-powder-2026): 11〜12月の過酷な外気乾燥＆エアコン暖房でパウダーを塗ると粉を吹く・目元がシワ割れする悩みを解決！アミノ酸コーティング・微粒子ヒアルロン酸・美容オイル練り込みパウダーでうるおいを
 - [高保湿ヘアオイルおすすめ10選｜枝毛・パサつき集中補修](https://qualia-navi.vercel.app/features/feat-winter-deep-moist-hair-oil-anti-static-2026): 11〜12月の木枯らしやエアコン暖房でパサつき、ニットやマフラーを脱ぐたびに爆発する静電気・摩擦ダメージをアプローチ！モロッカンオイル、ケラスターゼ、ミルボン、track oil 
 - [温感ホットクレンジングジェルおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-winter-warming-hot-cleansing-gel-pore-massage-2026): 11〜12月の気温低下で硬く閉じた毛穴・冷え固まった皮脂・血行不良のどんよりくすみをポカポカ温感スチームでじんわり緩めてとろかす！マナラ、スキンビル、DUO、ベネフィーク、アンレー
@@ -502,7 +502,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [エクセル ラスティング vs エリクシール デーケア｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-49): 保湿整肌成分を活かした「エクセル ラスティングタッチベ」と1,855円のバランスで選ぶなら『エクセル ラスティングタッチベース』、バリアサポート成分による「エリクシール デーケアレ
 - [グルタチオングロウアンプルと福光屋 すっぴん酒風呂、夜ルー](https://qualia-navi.vercel.app/comparisons/comp-mass-50): 顔のスキンケア工程を厚くしたい人はグルタチオングロウアンプル、入浴の時間を楽しみにしたい人は福光屋の酒風呂が先です。取り入れる順序は一方ずつが安全です。
 - [クレンジング、オイルとバームの剤型で迷う夜の落とす悩み](https://qualia-navi.vercel.app/comparisons/comp-mass-51): 結論は剤型の好みと生活への合い方です。オイルは手早く広げやすく、バームは手のひらでなじませてから使う分だけ工程に一手間あります。どちらも表示された使用方法と、洗顔の要否を確認するこ
-- [キュレル 潤浸保湿 vs アスタリフト オプミー｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-52): 保湿整肌成分を活かした「高保湿フェイスクリーム」と2,690円のバランスで選ぶなら『キュレル 潤浸保湿フェイスクリーム40g ／医薬部外品 セラミド 花王 乾燥性 敏感肌』、バリア
+- [キュレルとオプミー、乾燥肌の保湿はどっちが合う？](https://qualia-navi.vercel.app/comparisons/comp-mass-52): 乾燥性敏感肌でクリームが合わない不安がある人と、オールインワンで済ませたいけれど保湿不足が心配な人へ。キュレル潤浸保湿フェイスクリーム40gとアスタリフト オプミー ジェル60gレ
 - [超音波トリートメン vs シャンプートリートメント｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-53): 保湿整肌成分を活かした「超音波アイロン」と11,800円のバランスで選ぶなら『超音波トリートメントアイロン 超音波アイロン ヘアケア 髪ケア ホームケア ヘアアイロン』、バリアサポ
 - [ウカ スカルプブラシ vs レットブレミッシュシリ｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-54): 保湿整肌成分を活かした「スカルプブラシ」と2,420円のバランスで選ぶなら『ウカ スカルプブラシ ケンザン uka scalp brush kenzan 頭皮ケア スカルプケア』、
 - [KATE ケイト リップ vs オルビスユードット｜違いを比較](https://qualia-navi.vercel.app/comparisons/comp-mass-55): 保湿整肌成分を活かした「ベルベットマットリップ」と1,350円のバランスで選ぶなら『KATE ケイト リップモンスター スフレマット クリアトーン ツヤバース #01 #02 #0

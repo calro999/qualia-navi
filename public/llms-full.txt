@@ -3,7 +3,7 @@
 > コスメ・美容徹底検証メディア 全記事＆全コンテンツ統合アーカイブ
 
 - Domain: https://qualia-navi.vercel.app
-- Last Mod: 2026-12-29
+- Last Mod: 2026-12-31
 - Format: Markdown (Optimized for LLM Context Windows & Retrieval Augmented Generation)
 
 ---
@@ -2040,10 +2040,10 @@
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
 - **Summary**: 湿度20%のエアコン暖房による「就寝中の猛烈な水分蒸散」を物理密閉！ラネージュ、コスメデコルテ リポソームナイト、エリクシール つや玉ジェルパック、VT CICAなど、寝ている間に肌再生をブーストし翌朝の洗顔時に吸い付くハリ弾力をもたらす睡眠美容マスク10選を徹底比較。枕に付かないラッピング塗法も大公開！
 
-### 高密着クリームチークおすすめ10選｜価格と口コミを比較
+### 初詣の写真で顔色が悪く見える｜クリームチーク10選
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-cream-liquid-blush-cheek-2026
 - **Author**: 橘 えりか (Qualia Navi コスメ＆美容編集長)
-- **Summary**: 11〜12月の寒冷による青ぐすみ＆暖房乾燥による粉ふき・毛穴落ちを完全解決！NARS、コスメデコルテ、ジルスチュアート、キャンメイク、セザンヌなど、冬の暗色コートやニットに映える多幸感あふれる濡れツヤ生血色チーク10選を徹底比較。プロ直伝のスポンジ叩き込み塗法とマスクに付かない仕込みサンド技も完全公開！
+- **Summary**: 大晦日から元日の初詣・家族写真で、寒さと暖房乾燥で頬の血色が消えて顔色が悪く見える方へ。クリーム・リキッドチーク10選と、粉浮きしにくい量と順番、着物やニットに合わせる色の濃さ、マフラーで擦れたときと写真前の直し方まで、場面ごとに整理しました。
 
 ### 高保湿ボディウォッシュおすすめ10選｜価格と口コミを比較
 - **URL**: https://qualia-navi.vercel.app/features/feat-winter-hydrating-body-wash-soap-2026

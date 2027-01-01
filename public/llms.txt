@@ -8,7 +8,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 ## Site Information
 - **Domain**: https://qualia-navi.vercel.app
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
-- **Last Mod**: 2026-12-31
+- **Last Mod**: 2027-01-01
 - **Total Product & Feature Articles**: 6060 件
 - **Total Special Feature Guides**: 438 件
 - **Total VS Comparisons**: 191 件
@@ -339,7 +339,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [高機能美髪ヘアコームおすすめ10選｜失敗しない選び方](https://qualia-navi.vercel.app/features/feat-winter-anti-static-hair-comb-love-chrome-2026): 11〜12月の木枯らしやエアコン暖房、ウールニット・マフラーによるバチバチ静電気と摩擦ダメージをアプローチ！特殊加工で静電気を吸着拡散し、キューティクルを引き締めてサロン帰りの濡れ
 - [ボディケアおすすめ10選｜失敗しない選び方](https://qualia-navi.vercel.app/features/feat-winter-holiday-bodycare-bath-gift-set-2026): パーソナルカラーを問わず誰もが喜ぶ冬の鉄板ギフト＆自分への至福のご褒美！冷え切った身体と乾燥した粉吹き肌を温め潤すSABON、ロクシタン、ジョーマローン、LUSH、ローラメルシエ、
 - [ホリデーコフレ、クリスマス後にまだ買える？在庫確認の順序](https://qualia-navi.vercel.app/features/feat-winter-holiday-coffret-makeup-collection-2026): 欲しかったホリデーコフレがクリスマス後にまだ買えるのか、定価より高い転売価格で買うべきか迷う人へ。公式と正規取扱での在庫確認の順序と、福袋や年明けセールへ切り替える判断、中身と価格
-- [高保湿ルースパウダーおすすめ10選｜粉吹きしない透明美肌](https://qualia-navi.vercel.app/features/feat-winter-hydrating-moist-loose-face-powder-2026): 11〜12月の過酷な外気乾燥＆エアコン暖房でパウダーを塗ると粉を吹く・目元がシワ割れする悩みを解決！アミノ酸コーティング・微粒子ヒアルロン酸・美容オイル練り込みパウダーでうるおいを
+- [成人式の写真でテカるのに頬は粉を吹く｜ルースパウダー10選](https://qualia-navi.vercel.app/features/feat-winter-hydrating-moist-loose-face-powder-2026): 1月の成人式は朝の支度から夕方まで長く、Tゾーンのテカリと頬の粉吹きが同時に出やすい時期です。振袖の写真で白浮きしにくい粉の量と置く場所、夕方の同窓会前に重ね直す順番を分け、高保湿
 - [高保湿ヘアオイルおすすめ10選｜枝毛・パサつき集中補修](https://qualia-navi.vercel.app/features/feat-winter-deep-moist-hair-oil-anti-static-2026): 11〜12月の木枯らしやエアコン暖房でパサつき、ニットやマフラーを脱ぐたびに爆発する静電気・摩擦ダメージをアプローチ！モロッカンオイル、ケラスターゼ、ミルボン、track oil 
 - [温感ホットクレンジングジェルおすすめ10選｜徹底比較](https://qualia-navi.vercel.app/features/feat-winter-warming-hot-cleansing-gel-pore-massage-2026): 11〜12月の気温低下で硬く閉じた毛穴・冷え固まった皮脂・血行不良のどんよりくすみをポカポカ温感スチームでじんわり緩めてとろかす！マナラ、スキンビル、DUO、ベネフィーク、アンレー
 - [ペプチド・コラーゲン濃密弾力アンプル美容液おすすめ10選](https://qualia-navi.vercel.app/features/feat-winter-peptide-collagen-firming-ampoule-serum-2026): 11〜12月の急激な乾燥でしぼむ肌密度・頬のたるみ毛穴・ファンデが食い込むほうれい線を救済！アセチルヘキサペプチド-8、超低分子コラーゲン、微細針スピキュール、ボルフィリンでピンと

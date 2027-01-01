@@ -202,7 +202,7 @@ const TITLE_OVERRIDES = {
   'winter-medicinal-bicarbonate-bath-milk-warmth-moist-2026': '重炭酸入浴剤＆バスミルクおすすめ10選｜温活と保湿を両立',
   'winter-warming-bath-salt-epsom-bicarbonate-2026': 'エプソムソルト入浴剤おすすめ10選｜発汗・快眠のおうちスパ',
   'winter-hydrating-setting-loose-face-powder-2026': '高保湿フェイスパウダーおすすめ10選｜毛穴落ちしない名品比較',
-  'winter-hydrating-moist-loose-face-powder-2026': '高保湿ルースパウダーおすすめ10選｜粉吹きしない透明美肌',
+  'winter-hydrating-moist-loose-face-powder-2026': '成人式の写真でテカるのに頬は粉を吹く｜ルースパウダー10選',
   'winter-hair-oil-milk-anti-static-leave-in-treatment-2026': '高保湿ヘアオイル＆ミルクおすすめ10選｜静電気・広がり対策',
   'winter-deep-moist-hair-oil-anti-static-2026': '高保湿ヘアオイルおすすめ10選｜枝毛・パサつき集中補修',
   'winter-stick-serum-moisturizing-balm-2026': '高保湿スティック美容液おすすめ10選｜メイクの上から塗れる',
@@ -225,6 +225,7 @@ const TITLE_OVERRIDES = {
 
 
 const DESC_OVERRIDES = {
+  'winter-hydrating-moist-loose-face-powder-2026': '1月の成人式は朝の支度から夕方まで長く、Tゾーンのテカリと頬の粉吹きが同時に出やすい時期です。振袖の写真で白浮きしにくい粉の量と置く場所、夕方の同窓会前に重ね直す順番を分け、高保湿ルースパウダー10選の形状と仕上がりを比べます。',
   'art-cosme-gift-present-2026-best10': 'バレンタインにコスメを贈りたいのに、相手の好きな色も香りも分からず、色物を選んで外すのが怖い。そんなときは、色を知っているか・香りを知っているかの2つで贈るカテゴリを分けると、好みが分からなくても使い切ってもらえる一品に絞れます。',
   'winter-desk-hot-water-electric-bottle-kettle-2026': '仕事中に白湯や温かいお茶を飲みたいのに、給湯室まで行くのが面倒で冷たい水で済ませてしまう人へ。デスクに置けるボトル型から温度調節付き、折りたたみ、車載まで沸かせる水筒5種を電源・容量・温度・漏れ対策・価格で比べます。美容効果は断定せず、続けられる温度と置き場所で選ぶ比較です。',
   'winter-refresh-dry-shampoo-scalp-powder-mist-2026': '年末年始の帰省・実家泊で髪を洗えない朝、前髪のベタつきと頭皮のにおいが気になる方へ。乾いた髪に使う順番、白く残りにくい量と距離、スプレー・パウダー・シートの場面別選び方、連日使わないための洗い流し方までドライシャンプー10選とあわせて整理しました。',

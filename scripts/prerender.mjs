@@ -1163,8 +1163,9 @@ const seasonalRankingRoutes = [
   {
     path: ['ranking', 'holiday-coffret'],
     blogId: 'feat-winter-holiday-coffret-makeup-collection-2026',
-    title: 'クリスマスコフレ2026おすすめ10選｜限定メイクキット比較 | Qualia Navi',
-    desc: '年に一度の豪華デパコス限定クリスマスコフレ＆ホリデーメイクアップキットを徹底比較！完売前に手に入れるべき限定名品。'
+    title: 'ホリデーコフレ残り在庫の確認順序｜定価超えで買う前に見る10選の記録 | Qualia Navi',
+    dateModified: '2027-01-01',
+    desc: '欲しかったホリデーコフレが年明けにまだ買えるか迷う人へ。公式・正規取扱の在庫確認順序、定価より高い出品の見方、福袋や春コスメへ切り替える判断と来季の選び方を、10選の中身・価格記録とあわせて整理しました。'
   },
   {
     path: ['ranking', 'gift-selection'],
@@ -1193,7 +1194,7 @@ seasonalRankingRoutes.forEach(r => {
       "headline": r.title,
       "description": r.desc,
       "datePublished": "2026-10-15",
-      "dateModified": "2026-10-19",
+      "dateModified": r.dateModified || "2026-10-19",
       "mainEntityOfPage": `https://qualia-navi.vercel.app/${r.path.join('/')}`
     },
     bodyHtml: `<main style="max-width:1000px;margin:0 auto;padding:24px;"><h1>${escapeHtml(r.title)}</h1><p>${escapeHtml(r.desc)}</p><div class="article-content">${markdownToSemanticHtml(targetBlog.contentMarkdown || '')}</div></main>`

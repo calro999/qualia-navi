@@ -172,6 +172,7 @@ export function extractCount(rawTitle, subtitle) {
 }
 
 const TITLE_OVERRIDES = {
+  'winter-led-mask-continue-worry-2026': 'CurrentBodyセールは1月2日まで｜シリーズ3が85,000円、続くか先に決める',
   'winter-cleansing-oil-cream-difference-2026': '新年会の夜、落とすと頬がつっぱる｜クレンジングの分け方',
   'art-cosme-gift-present-2026-best10': 'バレンタインにコスメを贈りたいけど、相手の好みが分からない…色物で外さない選び方は？',
   'winter-desk-hot-water-electric-bottle-kettle-2026': 'デスクで白湯を飲みたいのに、給湯室まで行くのが面倒で冷たい水になる',
@@ -187,7 +188,7 @@ const TITLE_OVERRIDES = {
   '2026-11-cleansing': 'クレンジング・洗顔ランキング｜キールズ乾燥・毛穴の選び方',
   'feat-furusato-tax-beauty': 'ふるさと納税の美容返礼品ガイド｜2027年分を計画して選ぶ',
   'feat-furusato-tax-beauty-20': 'ふるさと納税で美容品おすすめ20選｜2027年分を寄付額帯で計画',
-  'feat-face-pointer-7th-furusato-2026': 'ポスポスをふるさと納税で選ぶ前に｜2027年分の寄付額と条件',
+  'feat-face-pointer-7th-furusato-2026': 'ポスポス21,976円は1月27日まで｜顔チャレ18%OFF・下取り18,800円',
   '2026-11-monthly-cosme-grand-hub': 'コスメ人気ランキング総合ハブ｜全24ジャンルを悩み別に探す',
   'autumn-cosmetics-guide-45-series-hub': '秋コスメ特集87選｜乾燥・寒暖差の悩み別ガイド【2026】',
   'winter-beauty-advent-calendar-holiday-2026': 'アドベントカレンダーおすすめ10選｜デパコス豪華コフレ比較',
@@ -250,6 +251,7 @@ const TITLE_OVERRIDES = {
 
 
 const DESC_OVERRIDES = {
+  'winter-led-mask-continue-worry-2026': 'CurrentBodyのセールは2027年1月2日まで延長され、クーポンFANCBで対象単品15%OFF、LEDマスク シリーズ3は85,000円、フェイス＆ネックキットは145,350円です。買う前に週何回使うかと使えない条件を確認する順番を整理します。',
   'winter-cleansing-oil-cream-difference-2026': '1月の新年会や仕事始めは、濃いメイクの日と日焼け止めだけの日が混ざり、暖房の乾燥で洗い上がりのつっぱりも出やすい時期です。オイルとクリームをその日のメイクと帰宅時間で分け、乳化とお湯の温度まで含めて落とし方を整理します。',
   'winter-hydrating-moist-loose-face-powder-2026': '1月の成人式は朝の支度から夕方まで長く、Tゾーンのテカリと頬の粉吹きが同時に出やすい時期です。振袖の写真で白浮きしにくい粉の量と置く場所、夕方の同窓会前に重ね直す順番を分け、高保湿ルースパウダー10選の形状と仕上がりを比べます。',
   'art-cosme-gift-present-2026-best10': 'バレンタインにコスメを贈りたいのに、相手の好きな色も香りも分からず、色物を選んで外すのが怖い。そんなときは、色を知っているか・香りを知っているかの2つで贈るカテゴリを分けると、好みが分からなくても使い切ってもらえる一品に絞れます。',
@@ -306,7 +308,7 @@ const DESC_OVERRIDES = {
   'winter-furusato-tax-beauty-device-guide-2026': '2027年分のふるさと納税で美容家電を計画する人へ。寄付額と通常価格から見る還元率、控除上限の試算、型番と保証条件の確認順序を整理しました。2026年分を寄付済みの人は、ワンストップ特例の申請期限もあわせて確認してください。',
   'feat-furusato-tax-beauty': '2027年分のふるさと納税で美顔器やコスメの返礼品を計画する人へ。控除上限の試算、寄付額帯の分け方、通常購入との比べ方を整理しました。2026年分を寄付済みの人は、ワンストップ特例の申請期限も確認してください。',
   'feat-furusato-tax-beauty-20': '2027年分のふるさと納税で美容品20選を計画する人へ。美顔器、コスメ、消耗品を寄付額帯と使い切れる確実さで分け、控除上限の試算と申込前の再確認ポイントを整理しました。寄付額と在庫は申込時点の表示で確認してください。',
-  'feat-face-pointer-7th-furusato-2026': 'FACE POiNTER 7th（ポスポス）をふるさと納税で選ぶか迷う人へ。通常価格26,800円は2026年12月28日に公式で確認し、大田区への寄付93,000円は同日の確認時点の表示です。2027年分の寄付額と在庫は申込前に各ポータルで再確認してください。',
+  'feat-face-pointer-7th-furusato-2026': 'FACE POiNTER 7thは2027年1月27日まで、公式LINEの顔チャレ申込で通常26,800円から18%OFFの21,976円、下取り対象なら18,800円です。18%OFFは通常購入では付かず、下取りと重ねられない条件を価格表で比べます。',
 };
 
 export function buildFeatureTitle({ rawTitle, subtitle, slug }) {

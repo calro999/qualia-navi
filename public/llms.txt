@@ -8,7 +8,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 ## Site Information
 - **Domain**: https://qualia-navi.vercel.app
 - **Sitemap**: https://qualia-navi.vercel.app/sitemap.xml
-- **Last Mod**: 2027-01-01
+- **Last Mod**: 2027-01-02
 - **Total Product & Feature Articles**: 6060 件
 - **Total Special Feature Guides**: 438 件
 - **Total VS Comparisons**: 191 件
@@ -36,7 +36,7 @@ Qualia Navi は、プチプラ・デパコス・韓国コスメ・美容家電�
 - [オルビス ブライトニング セラムの特徴と使い方](https://qualia-navi.vercel.app/features/feat-winter-orbis-brightening-serum-guide-2026): 美白美容液の特徴と使い方、選ぶときの確認ポイントを整理しました。
 - [オルビスアクアニストの特徴と使い方｜保湿ケア](https://qualia-navi.vercel.app/features/feat-winter-orbis-aquanist-guide-2026): 保湿に着目したスキンケアシリーズの特徴と使い方、体験セットの確認ポイントを整理しました。
 - [大人のニキビと乾燥のスキンケア｜順番と選び方](https://qualia-navi.vercel.app/features/feat-winter-adult-acne-dry-skincare-2026): 大人のニキビケアは、保湿を省かず両立させるのが基本です。順番と選び方を整理しました。
-- [クレンジングはオイルとクリームどっち｜違い](https://qualia-navi.vercel.app/features/feat-winter-cleansing-oil-cream-difference-2026): クレンジングはメイクの濃さと肌質でタイプを選ぶのが基本です。違いを整理しました。
+- [新年会の夜、落とすと頬がつっぱる｜クレンジングの分け方](https://qualia-navi.vercel.app/features/feat-winter-cleansing-oil-cream-difference-2026): 1月の新年会や仕事始めは、濃いメイクの日と日焼け止めだけの日が混ざり、暖房の乾燥で洗い上がりのつっぱりも出やすい時期です。オイルとクリームをその日のメイクと帰宅時間で分け、乳化とお
 - [エイジングケアは何歳から始める｜始めどき](https://qualia-navi.vercel.app/features/feat-winter-aging-care-when-to-start-2026): エイジングケアは年齢ではなく、肌の変化のサインで始めるのが基本です。
 - [美白美容液の選び方｜有効成分の確認](https://qualia-navi.vercel.app/features/feat-winter-brightening-serum-how-to-choose-2026): 美白美容液は、有効成分の種類と医薬部外品かどうか、続けられる価格帯で選ぶのが基本です。シミ・くすみの悩み別に、成分表示の確認ポイントを整理しました。
 - [保湿化粧水の重ねづけは何回が正解｜量の目安](https://qualia-navi.vercel.app/features/feat-winter-moisturizing-lotion-layering-2026): 保湿化粧水は500円玉大を2〜3回重ね、クリームで閉じ込めるのが基本です。

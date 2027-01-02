@@ -172,6 +172,7 @@ export function extractCount(rawTitle, subtitle) {
 }
 
 const TITLE_OVERRIDES = {
+  'winter-cleansing-oil-cream-difference-2026': '新年会の夜、落とすと頬がつっぱる｜クレンジングの分け方',
   'art-cosme-gift-present-2026-best10': 'バレンタインにコスメを贈りたいけど、相手の好みが分からない…色物で外さない選び方は？',
   'winter-desk-hot-water-electric-bottle-kettle-2026': 'デスクで白湯を飲みたいのに、給湯室まで行くのが面倒で冷たい水になる',
   'winter-refresh-dry-shampoo-scalp-powder-mist-2026': '帰省先で髪が洗えない朝｜ドライシャンプー10選',
@@ -249,6 +250,7 @@ const TITLE_OVERRIDES = {
 
 
 const DESC_OVERRIDES = {
+  'winter-cleansing-oil-cream-difference-2026': '1月の新年会や仕事始めは、濃いメイクの日と日焼け止めだけの日が混ざり、暖房の乾燥で洗い上がりのつっぱりも出やすい時期です。オイルとクリームをその日のメイクと帰宅時間で分け、乳化とお湯の温度まで含めて落とし方を整理します。',
   'winter-hydrating-moist-loose-face-powder-2026': '1月の成人式は朝の支度から夕方まで長く、Tゾーンのテカリと頬の粉吹きが同時に出やすい時期です。振袖の写真で白浮きしにくい粉の量と置く場所、夕方の同窓会前に重ね直す順番を分け、高保湿ルースパウダー10選の形状と仕上がりを比べます。',
   'art-cosme-gift-present-2026-best10': 'バレンタインにコスメを贈りたいのに、相手の好きな色も香りも分からず、色物を選んで外すのが怖い。そんなときは、色を知っているか・香りを知っているかの2つで贈るカテゴリを分けると、好みが分からなくても使い切ってもらえる一品に絞れます。',
   'winter-desk-hot-water-electric-bottle-kettle-2026': '仕事中に白湯や温かいお茶を飲みたいのに、給湯室まで行くのが面倒で冷たい水で済ませてしまう人へ。デスクに置けるボトル型から温度調節付き、折りたたみ、車載まで沸かせる水筒5種を電源・容量・温度・漏れ対策・価格で比べます。美容効果は断定せず、続けられる温度と置き場所で選ぶ比較です。',
